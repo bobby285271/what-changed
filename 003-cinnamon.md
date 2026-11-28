@@ -853,8 +853,12 @@
 - [ ] [<code>cs_gestures.py: Move Settings tab to the end, fix default button</code>](https://github.com/linuxmint/cinnamon/commit/2f255e61842a2ca251ab6d7ed7839d1652438b1f)
   - <sub>Keywords: <code>usr</code></sub>
 - [ ] [<code>keyboard@cinnamon.org: Calculate required width instead of hardcoding</code>](https://github.com/linuxmint/cinnamon/commit/171b8c7ba3e36080534a5208552cf20e14ce7154)
-  - <sub>Tags: <code>master.lmde7</code> <code>master.mint27</code></sub>
   - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
+- [ ] [<code>gwl/theme: Fix thumbnail container corners in default theme</code>](https://github.com/linuxmint/cinnamon/commit/17b3736128b295bef69b06642f733b57180a5975)
+  - <sub>Keywords: <code>usr</code></sub>
+- [ ] [<code>keyboard@cinnamon.org: Don't allow ellipsizing labels</code>](https://github.com/linuxmint/cinnamon/commit/3eeadb356514e6afa50ea59542698591602c5014)
+  - <sub>Tags: <code>master.lmde7</code> <code>master.mint27</code></sub>
+  - <sub>Keywords: <code>usr</code></sub>
 
 #### [cinnamon-control-center](https://github.com/linuxmint/cinnamon-control-center): [refs/tags/6.6.0 → HEAD](https://github.com/linuxmint/cinnamon-control-center/compare/refs/tags/6.6.0...HEAD)
 
@@ -1583,6 +1587,8 @@
 - [ ] [<code>bug_report.yaml: Add session-type question</code>](https://github.com/linuxmint/muffin/commit/1ec03af1755f3de2da2bdf97aa4572fae6b3a918)
 - [ ] [<code>x11: Honor window gravity when unframing a window</code>](https://github.com/linuxmint/muffin/commit/e2cb1fa6abd5f45d90643e8dd5df2602740899ea)
 - [ ] [<code>monitor-manager: Add meta_monitor_manager_get_monitor_rotation()</code>](https://github.com/linuxmint/muffin/commit/b4df2b0139ed9bffd9bf8198a9b78d5b9593ac7b)
+- [ ] [<code>backend: Hide the pointer cursor on tablet input on Wayland</code>](https://github.com/linuxmint/muffin/commit/afdfe70273735d0e9ab6f6a7679529c7ab1166e5)
+- [ ] [<code>meta-wayland-subsurface.c: Apply nested cached state on set_desync</code>](https://github.com/linuxmint/muffin/commit/72b74f60b135f4d55c10ac1d45d9381436f49b4b)
   - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
 #### [nemo](https://github.com/linuxmint/nemo): [6.6.4 → HEAD](https://github.com/linuxmint/nemo/compare/6.6.4...HEAD)
@@ -1791,6 +1797,7 @@
 - [ ] [<code>nemo-window-slot.c: Don't focus background tabs when loading</code>](https://github.com/linuxmint/nemo/commit/a2f30439565e69715f8ffe9383477cb67fbdd534)
 - [ ] [<code>bug_report.yaml: Add session type question</code>](https://github.com/linuxmint/nemo/commit/dfebf65a1d6da339154c02528b762aab28aa7efb)
 - [ ] [<code>nemo-ui-utilities.c: Fix double free in nemo_make_action_uuid_for_path() (#3905)</code>](https://github.com/linuxmint/nemo/commit/365c80e5d73b444c1d6b0977af2f04bad2acc026)
+- [ ] [<code>action-layout-editor: Fix actions-tree.md to match the current format (#3912)</code>](https://github.com/linuxmint/nemo/commit/f722aacc8e852e74495280e6d4b88f3beb79328a)
   - <sub>Tags: <code>master.mint27</code></sub>
 
 #### [nemo-emblems](https://github.com/linuxmint/nemo-extensions): [6.6.0 → HEAD](https://github.com/linuxmint/nemo-extensions/compare/6.6.0...HEAD)
