@@ -524,6 +524,8 @@
 - [ ] [<code>remove comments (#2857)</code>](https://github.com/alainm23/planify/commit/42d158a71181d15d1a7546179ddd2fcf51405b45)
   - <sub>Files: <code>meson.build</code> <code>meson_options.txt</code></sub>
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/f6dadf0f5d1571f00ac15e04afbe68bc8574bbfa)
+- [ ] [<code>SourceView: Remove duplicated 'account' (#2860)</code>](https://github.com/alainm23/planify/commit/7917faac7545cf0f23e76fdb8b869ac780f3d1f3)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/2d670d8d2a9d47f6b42b77d9928f8993d234a317)
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.3 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.3...HEAD)
 
