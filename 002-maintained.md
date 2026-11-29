@@ -499,6 +499,8 @@
 - [ ] [<code>Adding release notes for next version.</code>](https://github.com/phase1geo/minder/commit/ecc0700a53614ba5451f52f11205664470ce9662)
 - [ ] [<code>Fixing SVG height truncation.</code>](https://github.com/phase1geo/minder/commit/c04a342f889ddf7f79174d90b6d879bc26f3e170)
 - [ ] [<code>Merge pull request #767 from yangfl/master</code>](https://github.com/phase1geo/minder/commit/0e7e387b3e3f1b34c58a6ca6864c6c17f2c0a673)
+- [ ] [<code>Enhancing release notes parsing.</code>](https://github.com/phase1geo/minder/commit/ac63c1e5e365bf40cdcc1767e1671bcb2449723d)
+- [ ] [<code>Merge remote-tracking branch 'origin/master'</code>](https://github.com/phase1geo/minder/commit/5ff18c39dacac7761c92d74df6022d8c38d92b09)
 
 #### [pantheon-tweaks](https://github.com/pantheon-tweaks/pantheon-tweaks): [2.6.0 → HEAD](https://github.com/pantheon-tweaks/pantheon-tweaks/compare/2.6.0...HEAD)
 
