@@ -861,8 +861,12 @@
 - [ ] [<code>cinnamon-screenshot: Allow --clipboard and --file together</code>](https://github.com/linuxmint/cinnamon/commit/89ce8b28266a87d75b6d2f23ab5d7602d654ab29)
   - <sub>Keywords: <code>usr</code></sub>
 - [ ] [<code>backgrounds: Restart on delay change, other fixes</code>](https://github.com/linuxmint/cinnamon/commit/8df16598e1036fba8dac90e9c2dda9fd1a15a4ae)
-  - <sub>Tags: <code>master.lmde7</code> <code>master.mint27</code></sub>
   - <sub>Keywords: <code>usr</code></sub>
+- [ ] [<code>main.js: Don't show the video driver warning in seatless sessions</code>](https://github.com/linuxmint/cinnamon/commit/cf51623806a8cfa86f06f691aca018f8c1e20119)
+- [ ] [<code>cs_default: Fix preferred office apps and some mimetype lists</code>](https://github.com/linuxmint/cinnamon/commit/2c1c99b1265b8a6dd06e75ef3881f5952300381a)
+  - <sub>Keywords: <code>usr</code></sub>
+- [ ] [<code>automountManager.js: Don't play sounds on drive connect/disconnect</code>](https://github.com/linuxmint/cinnamon/commit/484cc6a136b051d71b06791e4bb3dd04c1518241)
+  - <sub>Tags: <code>master.lmde7</code> <code>master.mint27</code></sub>
 
 #### [cinnamon-control-center](https://github.com/linuxmint/cinnamon-control-center): [refs/tags/6.6.0 → HEAD](https://github.com/linuxmint/cinnamon-control-center/compare/refs/tags/6.6.0...HEAD)
 
@@ -1593,6 +1597,8 @@
 - [ ] [<code>monitor-manager: Add meta_monitor_manager_get_monitor_rotation()</code>](https://github.com/linuxmint/muffin/commit/b4df2b0139ed9bffd9bf8198a9b78d5b9593ac7b)
 - [ ] [<code>backend: Hide the pointer cursor on tablet input on Wayland</code>](https://github.com/linuxmint/muffin/commit/afdfe70273735d0e9ab6f6a7679529c7ab1166e5)
 - [ ] [<code>meta-wayland-subsurface.c: Apply nested cached state on set_desync</code>](https://github.com/linuxmint/muffin/commit/72b74f60b135f4d55c10ac1d45d9381436f49b4b)
+- [ ] [<code>meta-cursor-renderer-native.c: Allocate HW cursor buffers at the DRM</code>](https://github.com/linuxmint/muffin/commit/81826267c853bceef8b8a32ac802e913d45b51df)
+- [ ] [<code>xwayland: Terminate Xwayland on shutdown</code>](https://github.com/linuxmint/muffin/commit/20bb5cd40e0323f3268330150652df402292e693)
   - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
 #### [nemo](https://github.com/linuxmint/nemo): [6.6.4 → HEAD](https://github.com/linuxmint/nemo/compare/6.6.4...HEAD)
@@ -2183,6 +2189,8 @@
 
 #### [xed-editor](https://github.com/linuxmint/xed): [3.9.3 → HEAD](https://github.com/linuxmint/xed/compare/3.9.3...HEAD)
 
+- [ ] [<code>xed-plugins-engine.c: Add the private typelib dir to the search path</code>](https://github.com/linuxmint/xed/commit/90bca75ca4f595993c77376d05bf9302b146765a)
+  - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
 #### [xdg-desktop-portal-xapp](https://github.com/linuxmint/xdg-desktop-portal-xapp): [1.1.3 → HEAD](https://github.com/linuxmint/xdg-desktop-portal-xapp/compare/1.1.3...HEAD)
 
