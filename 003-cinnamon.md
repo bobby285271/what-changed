@@ -857,6 +857,10 @@
 - [ ] [<code>gwl/theme: Fix thumbnail container corners in default theme</code>](https://github.com/linuxmint/cinnamon/commit/17b3736128b295bef69b06642f733b57180a5975)
   - <sub>Keywords: <code>usr</code></sub>
 - [ ] [<code>keyboard@cinnamon.org: Don't allow ellipsizing labels</code>](https://github.com/linuxmint/cinnamon/commit/3eeadb356514e6afa50ea59542698591602c5014)
+  - <sub>Keywords: <code>usr</code></sub>
+- [ ] [<code>cinnamon-screenshot: Allow --clipboard and --file together</code>](https://github.com/linuxmint/cinnamon/commit/89ce8b28266a87d75b6d2f23ab5d7602d654ab29)
+  - <sub>Keywords: <code>usr</code></sub>
+- [ ] [<code>backgrounds: Restart on delay change, other fixes</code>](https://github.com/linuxmint/cinnamon/commit/8df16598e1036fba8dac90e9c2dda9fd1a15a4ae)
   - <sub>Tags: <code>master.lmde7</code> <code>master.mint27</code></sub>
   - <sub>Keywords: <code>usr</code></sub>
 
