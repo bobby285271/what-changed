@@ -617,6 +617,7 @@
 - [ ] [<code>Bump actions/checkout from 6 to 7</code>](https://github.com/elementary/settings-wacom/commit/cf7607601e9dcced383ba167327cca2a4adcabbb)
 - [ ] [<code>Actions: Update gettext-template (#86)</code>](https://github.com/elementary/settings-wacom/commit/e95f2310c70dd2eea1eeab45be1874c1c45b11e7)
 - [ ] [<code>Fix freeing of freed resource (#88)</code>](https://github.com/elementary/settings-wacom/commit/ad250bcb23249dc23913faa4b3e34c7f08adc9ae)
+- [ ] [<code>Update libwacom vapi (#89)</code>](https://github.com/elementary/settings-wacom/commit/3860610a7e861bbb66bd5d7222571479d2c4aed9)
 ## artwork
 
 #### [pantheon.elementary-gtk-theme](https://github.com/elementary/stylesheet): [8.2.2 → HEAD](https://github.com/elementary/stylesheet/compare/8.2.2...HEAD)
