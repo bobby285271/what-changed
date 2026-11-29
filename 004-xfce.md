@@ -374,6 +374,8 @@
 - [ ] [<code>Improve error handling/reporting for persisting clipboard state</code>](https://github.com/xfce-mirror/libxfce4ui/commit/2e15eac11a55b2d0e60c817ccd6aa23e763640d0)
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>build: Skip xfce_clipboard_manager_new in vala binding</code>](https://github.com/xfce-mirror/libxfce4ui/commit/469428387343c39aab1ce71c5e52544c210e57c1)
+- [ ] [<code>clipboard-manager: Automatically own org.xfce.ClipboardManager</code>](https://github.com/xfce-mirror/libxfce4ui/commit/474bb1d0160de8b04c76c3f945ba0b843ede50c7)
+- [ ] [<code>wayland: clear previous active offer when becoming selection owner</code>](https://github.com/xfce-mirror/libxfce4ui/commit/eb9f0ee31fb45c9614f89c9aba3483623c27adec)
 
 #### [libxfce4util](https://github.com/xfce-mirror/libxfce4util): [libxfce4util-4.20.0 → HEAD](https://github.com/xfce-mirror/libxfce4util/compare/libxfce4util-4.20.0...HEAD)
 
