@@ -308,6 +308,8 @@
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>dependency</code></sub>
 - [ ] [<code>Fix crash from adding priority (#585)</code>](https://github.com/elementary/monitor/commit/17bd28d8ee263912e782959a42e204551287a3f4)
+- [ ] [<code>Fix incorrect process application matching (#586)</code>](https://github.com/elementary/monitor/commit/b3027ea1f4f06b94fa94d8aea55b5d6175201e93)
+  - <sub>Keywords: <code>commandline</code></sub>
 
 #### [pantheon.elementary-music](https://github.com/elementary/music): [9.0.0 → HEAD](https://github.com/elementary/music/compare/9.0.0...HEAD)
 
@@ -891,6 +893,7 @@
 - [ ] [<code>CI: Don't lint nonexistent daemon-gtk3 dir</code>](https://github.com/elementary/gala/commit/64f897b876d8d1182e822ec8314ca6027119d1e0)
 - [ ] [<code>CI: Don't install some unused dependencies</code>](https://github.com/elementary/gala/commit/b155c82a12185d31e2532d7faa4319e44e138017)
 - [ ] [<code>CI/debian-sid: Sort dependencies alphabetically</code>](https://github.com/elementary/gala/commit/6c6e05ef753914146d8c5fd35ff58a53dd63ee43)
+- [ ] [<code>TouchpadSwipeBackend: Fix multi dimension gesture (#2989)</code>](https://github.com/elementary/gala/commit/b28d55372dc6b05722b2373ca86d160cd4845c10)
 
 #### [pantheon.wingpanel](https://github.com/elementary/wingpanel): [refs/tags/8.0.4 → HEAD](https://github.com/elementary/wingpanel/compare/refs/tags/8.0.4...HEAD)
 
