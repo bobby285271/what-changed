@@ -866,6 +866,7 @@
 - [ ] [<code>cs_default: Fix preferred office apps and some mimetype lists</code>](https://github.com/linuxmint/cinnamon/commit/2c1c99b1265b8a6dd06e75ef3881f5952300381a)
   - <sub>Keywords: <code>usr</code></sub>
 - [ ] [<code>automountManager.js: Don't play sounds on drive connect/disconnect</code>](https://github.com/linuxmint/cinnamon/commit/484cc6a136b051d71b06791e4bb3dd04c1518241)
+- [ ] [<code>panel.js: Allocate zones inside the panel's content box</code>](https://github.com/linuxmint/cinnamon/commit/d12a43fc88237c74c90d40bee0026bd4034af3a4)
   - <sub>Tags: <code>master.lmde7</code> <code>master.mint27</code></sub>
 
 #### [cinnamon-control-center](https://github.com/linuxmint/cinnamon-control-center): [refs/tags/6.6.0 → HEAD](https://github.com/linuxmint/cinnamon-control-center/compare/refs/tags/6.6.0...HEAD)
@@ -1263,10 +1264,14 @@
 
 - [ ] [<code>Add some missing office template links</code>](https://github.com/linuxmint/mint-x-icons/commit/13fb1b91e7ecaff88a91c71fe69482c324f7f869)
   - <sub>Keywords: <code>usr</code></sub>
+- [ ] [<code>Add mintsysadm-users and mintsysadm-settings-user links</code>](https://github.com/linuxmint/mint-x-icons/commit/e972d89df738d99234f7fa35d4d962fcc0fd3bcb)
+  - <sub>Keywords: <code>usr</code></sub>
 
 #### [mint-y-icons](https://github.com/linuxmint/mint-y-icons): [1.9.8 → HEAD](https://github.com/linuxmint/mint-y-icons/compare/1.9.8...HEAD)
 
 - [ ] [<code>Generate missing office template symlinks</code>](https://github.com/linuxmint/mint-y-icons/commit/9c07f0a7d0e84fee774c06024c942f244f1c5e09)
+  - <sub>Keywords: <code>usr</code></sub>
+- [ ] [<code>Add mintsysadm-users and mintsysadm-settings-user links</code>](https://github.com/linuxmint/mint-y-icons/commit/28edce982f70274ed57182eb226cf4d6a61db9f5)
   - <sub>Keywords: <code>usr</code></sub>
 
 #### [muffin](https://github.com/linuxmint/muffin): [6.6.3 → HEAD](https://github.com/linuxmint/muffin/compare/6.6.3...HEAD)
