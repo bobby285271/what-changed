@@ -526,6 +526,16 @@
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/f6dadf0f5d1571f00ac15e04afbe68bc8574bbfa)
 - [ ] [<code>SourceView: Remove duplicated 'account' (#2860)</code>](https://github.com/alainm23/planify/commit/7917faac7545cf0f23e76fdb8b869ac780f3d1f3)
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/2d670d8d2a9d47f6b42b77d9928f8993d234a317)
+- [ ] [<code>Fix crash when closing Quick Add (4.21.1) (#2863)</code>](https://github.com/alainm23/planify/commit/bfd5139596f55091226f1ead8cd28e8f2aa66aeb)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/0b1be1bdf4f6505da570ceb71b8830f7611c7e5f)
+  - <sub>Tags: <code>v4.21.1</code></sub>
+- [ ] [<code>Translations update from Hosted Weblate (#2823)</code>](https://github.com/alainm23/planify/commit/1d763a980a14d7b2111a2eff76d1e8d3014d42cb)
+- [ ] [<code>Translations update from Hosted Weblate (#2853)</code>](https://github.com/alainm23/planify/commit/7b4b1f9c8ac2557d9a1e89a5df38aebe1abb05da)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/d3cd77f01b4da009e78fd0822cc05b4b0c76a1f2)
+- [ ] [<code>test: integrate complete cross-feature memory regression coverage (#2777)</code>](https://github.com/alainm23/planify/commit/4f8fbb6e134452bd4d7aefaf0680f047daf19011)
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.3 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.3...HEAD)
 
