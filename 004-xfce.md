@@ -376,6 +376,13 @@
 - [ ] [<code>build: Skip xfce_clipboard_manager_new in vala binding</code>](https://github.com/xfce-mirror/libxfce4ui/commit/469428387343c39aab1ce71c5e52544c210e57c1)
 - [ ] [<code>clipboard-manager: Automatically own org.xfce.ClipboardManager</code>](https://github.com/xfce-mirror/libxfce4ui/commit/474bb1d0160de8b04c76c3f945ba0b843ede50c7)
 - [ ] [<code>wayland: clear previous active offer when becoming selection owner</code>](https://github.com/xfce-mirror/libxfce4ui/commit/eb9f0ee31fb45c9614f89c9aba3483623c27adec)
+- [ ] [<code>Updates for release</code>](https://github.com/xfce-mirror/libxfce4ui/commit/846af685657ced615f62af316c76427e90751c31)
+  - <sub>Tags: <code>libxfce4ui-4.21.10</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>bin</code> <code>usr</code> <code>dependency</code></sub>
+- [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/libxfce4ui/commit/d67eab1f57b35310803069c7b56c67869d204b18)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
 
 #### [libxfce4util](https://github.com/xfce-mirror/libxfce4util): [libxfce4util-4.20.0 → HEAD](https://github.com/xfce-mirror/libxfce4util/compare/libxfce4util-4.20.0...HEAD)
 
@@ -2158,6 +2165,9 @@
   - <sub>Keywords: <code>command</code></sub>
 - [ ] [<code>Close XSMP client on disconnect in all manager states</code>](https://github.com/xfce-mirror/xfce4-session/commit/61548120722600c1383b4488a023838c58bc6420)
 - [ ] [<code>Don't allow DBus UnregisterClient on an XSMP client</code>](https://github.com/xfce-mirror/xfce4-session/commit/e85b75a530cee3d2b6d3df1c1ee4a8322239c0ed)
+- [ ] [<code>wayland: Drop support for compositors other than xfwl4</code>](https://github.com/xfce-mirror/xfce4-session/commit/352bd90a208f8b5020512c777dd957abcdcdf0d7)
+  - <sub>Files: <code>meson.build</code> <code>meson_options.txt</code></sub>
+  - <sub>Keywords: <code>bin</code> <code>usr</code> <code>command</code> <code>exec</code></sub>
 
 #### [xfce4-settings](https://github.com/xfce-mirror/xfce4-settings): [xfce4-settings-4.20.0 → HEAD](https://github.com/xfce-mirror/xfce4-settings/compare/xfce4-settings-4.20.0...HEAD)
 
@@ -2442,6 +2452,8 @@
 - [ ] [<code>theme-schedule: Set the screen brightness at set times</code>](https://github.com/xfce-mirror/xfce4-settings/commit/a5e0d330bff4b239e717298b0e11422e84bd6a0e)
   - <sub>Keywords: <code>command</code></sub>
 - [ ] [<code>wayland: display-settings: Don't show dialog when screens come back</code>](https://github.com/xfce-mirror/xfce4-settings/commit/cd4bd8e737cfb4911e40097b4be451a8b08ef429)
+- [ ] [<code>xfsettingsd: Register org.xfce.ClipboardManager D-Bus interface</code>](https://github.com/xfce-mirror/xfce4-settings/commit/e66ab6462ccd5bcb095f342819fa923260d3f219)
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [xfconf](https://github.com/xfce-mirror/xfconf): [xfconf-4.20.0 → HEAD](https://github.com/xfce-mirror/xfconf/compare/xfconf-4.20.0...HEAD)
 
@@ -2756,3 +2768,6 @@
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>Remove G_GNUC_CONST</code>](https://github.com/xfce-mirror/xfwm4/commit/3da7da5cbd852091f41c07ffa7f13861e923d66b)
 - [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/xfwm4/commit/9c97690c4dacfd68f51351f6d1306f497588b4f9)
+- [ ] [<code>compositor: Initialize repaint regions before opaque culling</code>](https://github.com/xfce-mirror/xfwm4/commit/cc15489886d2ae43e62127049fc502a6417859fa)
+- [ ] [<code>client: Don't reconfigure fullscreen windows on WM_NORMAL_HINTS change.</code>](https://github.com/xfce-mirror/xfwm4/commit/5de209ef53c368f0bb5264785d6a25f3dae86759)
+- [ ] [<code>icons: Ensure positive dimensions</code>](https://github.com/xfce-mirror/xfwm4/commit/e792dd9a082c5c626135057e75eeeca4a4d174f1)
