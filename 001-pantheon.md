@@ -310,6 +310,7 @@
 - [ ] [<code>Fix crash from adding priority (#585)</code>](https://github.com/elementary/monitor/commit/17bd28d8ee263912e782959a42e204551287a3f4)
 - [ ] [<code>Fix incorrect process application matching (#586)</code>](https://github.com/elementary/monitor/commit/b3027ea1f4f06b94fa94d8aea55b5d6175201e93)
   - <sub>Keywords: <code>commandline</code></sub>
+- [ ] [<code>Fix issues with the height measure (#588)</code>](https://github.com/elementary/monitor/commit/f06d1770fe4dbda67d5ed8dde7ab60a526c6d5ec)
 
 #### [pantheon.elementary-music](https://github.com/elementary/music): [9.0.0 → HEAD](https://github.com/elementary/music/compare/9.0.0...HEAD)
 
@@ -1794,6 +1795,8 @@
 - [ ] [<code>Fix: Install recommended sdk packages (#944)</code>](https://github.com/elementary/os/commit/472719c4afcc85e0317d471d938661ca977199cd)
 - [ ] [<code>Remove desktop entries for demo apps (#945)</code>](https://github.com/elementary/os/commit/1b672433df406648f11de35bf3c055a40406121d)
   - <sub>Keywords: <code>usr</code></sub>
+- [ ] [<code>Add symlinks for cc and c++ (#949)</code>](https://github.com/elementary/os/commit/5c81fbe1440b86c6068c4ae007bce1daa992161e)
+  - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
 
 #### [seeds](https://github.com/elementary/seeds): [f235eee19c539d3ff73a8872ad5be98c81e8516b → HEAD](https://github.com/elementary/seeds/compare/f235eee19c539d3ff73a8872ad5be98c81e8516b...HEAD)
 
