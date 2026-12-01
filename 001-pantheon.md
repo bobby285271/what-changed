@@ -60,6 +60,7 @@
 - [ ] [<code>Fix event overflow in month view (#978)</code>](https://github.com/elementary/calendar/commit/6f0a89064e148c8ca159aead0f1f68f1a1b115e1)
   - <sub>Keywords: <code>bin</code></sub>
 - [ ] [<code>Grid: inline namespace, explicit scope, SPDX header (#984)</code>](https://github.com/elementary/calendar/commit/d50c4611f25218465ac68b1528ae669e83576d35)
+- [ ] [<code>evolution-data-server: Update evolution-data-server-3.62.1.tar.xz to 3.62.2 (#985)</code>](https://github.com/elementary/calendar/commit/de3d061e16b6f6ffc7da7ea813527f81a813c9c9)
 
 #### [pantheon.elementary-camera](https://github.com/elementary/camera): [9.0.0 → HEAD](https://github.com/elementary/camera/compare/9.0.0...HEAD)
 
