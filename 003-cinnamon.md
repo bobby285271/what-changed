@@ -867,7 +867,11 @@
   - <sub>Keywords: <code>usr</code></sub>
 - [ ] [<code>automountManager.js: Don't play sounds on drive connect/disconnect</code>](https://github.com/linuxmint/cinnamon/commit/484cc6a136b051d71b06791e4bb3dd04c1518241)
 - [ ] [<code>panel.js: Allocate zones inside the panel's content box</code>](https://github.com/linuxmint/cinnamon/commit/d12a43fc88237c74c90d40bee0026bd4034af3a4)
+- [ ] [<code>cinnamon-settings.py: Update icon names for mintsysadm.</code>](https://github.com/linuxmint/cinnamon/commit/f6a4c04bf5e45efab84fd5e41eef8a5b2dacb6c3)
+  - <sub>Keywords: <code>usr</code></sub>
+- [ ] [<code>l10n: Update POT</code>](https://github.com/linuxmint/cinnamon/commit/7d7c3b20605e954b6cd832694e186d830a15a803)
   - <sub>Tags: <code>master.lmde7</code> <code>master.mint27</code></sub>
+  - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
 
 #### [cinnamon-control-center](https://github.com/linuxmint/cinnamon-control-center): [refs/tags/6.6.0 → HEAD](https://github.com/linuxmint/cinnamon-control-center/compare/refs/tags/6.6.0...HEAD)
 
@@ -2187,6 +2191,8 @@
 
 #### [lightdm-slick-greeter](https://github.com/linuxmint/slick-greeter): [2.2.12 → HEAD](https://github.com/linuxmint/slick-greeter/compare/2.2.12...HEAD)
 
+- [ ] [<code>background: Start on the selected user's background</code>](https://github.com/linuxmint/slick-greeter/commit/d09a04768216e1b19ed2356529e74b56a322adcd)
+  - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
 #### [sticky](https://github.com/linuxmint/sticky): [1.35 → HEAD](https://github.com/linuxmint/sticky/compare/1.35...HEAD)
 
@@ -2248,6 +2254,13 @@
 
 #### [clockenstein](https://github.com/xapp-project/clockenstein): [refs/tags/2.0.5 → HEAD](https://github.com/xapp-project/clockenstein/compare/refs/tags/2.0.5...HEAD)
 
+- [ ] [<code>Fix window size not being saved on close (#31)</code>](https://github.com/xapp-project/clockenstein/commit/7a9d34c39b3887ca4162f6e17cfddf0583945f7e)
+- [ ] [<code>Reduce default window size (#32)</code>](https://github.com/xapp-project/clockenstein/commit/e90c97fbf40cbebab5b322a7c8ff12f2b90af5a8)
+- [ ] [<code>caldav: Also try "remote.php/dav" when getting an exception</code>](https://github.com/xapp-project/clockenstein/commit/7002682c265776a817fafb36c4142aac089f3872)
+- [ ] [<code>caldav: Same fix as previous commit but show the right error to user</code>](https://github.com/xapp-project/clockenstein/commit/e9921d301bba8ff795478214e76b9b8039e83e80)
+- [ ] [<code>2.0.6</code>](https://github.com/xapp-project/clockenstein/commit/f4a32ac0aca3459e4b8c236280f7366d8905e584)
+  - <sub>Tags: <code>2.0.6</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [gnome-online-accounts-gtk](https://github.com/xapp-project/gnome-online-accounts-gtk): [3.50.13 → HEAD](https://github.com/xapp-project/gnome-online-accounts-gtk/compare/3.50.13...HEAD)
 
