@@ -501,6 +501,10 @@
 - [ ] [<code>Merge pull request #767 from yangfl/master</code>](https://github.com/phase1geo/minder/commit/0e7e387b3e3f1b34c58a6ca6864c6c17f2c0a673)
 - [ ] [<code>Enhancing release notes parsing.</code>](https://github.com/phase1geo/minder/commit/ac63c1e5e365bf40cdcc1767e1671bcb2449723d)
 - [ ] [<code>Merge remote-tracking branch 'origin/master'</code>](https://github.com/phase1geo/minder/commit/5ff18c39dacac7761c92d74df6022d8c38d92b09)
+- [ ] [<code>Switching ReleaseNotes to use TextView.</code>](https://github.com/phase1geo/minder/commit/3a94cc0d211dc62e34174179e1afa9383c72c280)
+- [ ] [<code>Updating appdata</code>](https://github.com/phase1geo/minder/commit/d1f9d7b795861b90bbb49bbc204e9cc0038b970f)
+- [ ] [<code>Merge remote-tracking branch 'origin/master'</code>](https://github.com/phase1geo/minder/commit/d81a7be30d9e5d4b08fb55ae8f6d3a405a73e7d0)
+- [ ] [<code>Updating translation files.</code>](https://github.com/phase1geo/minder/commit/28d7f523a7d1e3243a52d4ef890c706db8ae100e)
 
 #### [pantheon-tweaks](https://github.com/pantheon-tweaks/pantheon-tweaks): [2.6.0 → HEAD](https://github.com/pantheon-tweaks/pantheon-tweaks/compare/2.6.0...HEAD)
 
@@ -536,6 +540,9 @@
   - <sub>Keywords: <code>command</code></sub>
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/d3cd77f01b4da009e78fd0822cc05b4b0c76a1f2)
 - [ ] [<code>test: integrate complete cross-feature memory regression coverage (#2777)</code>](https://github.com/alainm23/planify/commit/4f8fbb6e134452bd4d7aefaf0680f047daf19011)
+- [ ] [<code>caldav: Every WebDAV Server should support MOVE according to RFC (#2866)</code>](https://github.com/alainm23/planify/commit/d8f5dd25151d2ead0f71b3ee1da0af9bb98d5df8)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/24c0982f3ca79e7c21d8aa791e38bfd8f1cdbbc4)
+- [ ] [<code>fix: loading animation stuck for etag sync (#2867)</code>](https://github.com/alainm23/planify/commit/0a84639047197f63fd4edfa7c96925b6ed2e5a26)
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.3 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.3...HEAD)
 
