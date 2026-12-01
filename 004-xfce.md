@@ -2168,6 +2168,8 @@
 - [ ] [<code>wayland: Drop support for compositors other than xfwl4</code>](https://github.com/xfce-mirror/xfce4-session/commit/352bd90a208f8b5020512c777dd957abcdcdf0d7)
   - <sub>Files: <code>meson.build</code> <code>meson_options.txt</code></sub>
   - <sub>Keywords: <code>bin</code> <code>usr</code> <code>command</code> <code>exec</code></sub>
+- [ ] [<code>ice-layer: Escape command before passing it to system()</code>](https://github.com/xfce-mirror/xfce4-session/commit/1228fe670266cc95920cdfbe148e475e2ae5be0f)
+  - <sub>Keywords: <code>command</code></sub>
 
 #### [xfce4-settings](https://github.com/xfce-mirror/xfce4-settings): [xfce4-settings-4.20.0 → HEAD](https://github.com/xfce-mirror/xfce4-settings/compare/xfce4-settings-4.20.0...HEAD)
 
@@ -2771,3 +2773,14 @@
 - [ ] [<code>compositor: Initialize repaint regions before opaque culling</code>](https://github.com/xfce-mirror/xfwm4/commit/cc15489886d2ae43e62127049fc502a6417859fa)
 - [ ] [<code>client: Don't reconfigure fullscreen windows on WM_NORMAL_HINTS change.</code>](https://github.com/xfce-mirror/xfwm4/commit/5de209ef53c368f0bb5264785d6a25f3dae86759)
 - [ ] [<code>icons: Ensure positive dimensions</code>](https://github.com/xfce-mirror/xfwm4/commit/e792dd9a082c5c626135057e75eeeca4a4d174f1)
+- [ ] [<code>Use libxfce4windowing in the workspaces dialog</code>](https://github.com/xfce-mirror/xfwm4/commit/d530bb8e237eae122c4d8eecb57b5d0738de43ad)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>Use XfwMonitor to get screen dimensions</code>](https://github.com/xfce-mirror/xfwm4/commit/a8446f8e1f88f7460fecf87604f7f29571836050)
+- [ ] [<code>Support building without X11</code>](https://github.com/xfce-mirror/xfwm4/commit/51f5e0da5e98363d1dd7e4acac2c8dd05ef1ea22)
+  - <sub>Files: <code>meson.build</code> <code>meson_options.txt</code></sub>
+  - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>Suppress XfceSMClient deprecation warnings</code>](https://github.com/xfce-mirror/xfwm4/commit/67c0e1330c652b8aa10ae835b93c5abd3cdb17d6)
+- [ ] [<code>build: Bump requirements for Xfce 4.22</code>](https://github.com/xfce-mirror/xfwm4/commit/8db249c67c66fac2bb85067a63fadd506b8b8a25)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>dependency</code></sub>
