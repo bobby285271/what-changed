@@ -510,31 +510,8 @@
 
 - [ ] [<code>README: DRY supported table</code>](https://github.com/pantheon-tweaks/pantheon-tweaks/commit/e0097ab84be58964ffe40f14956b4eeea24e67c9)
 
-#### [planify](https://github.com/alainm23/planify): [refs/tags/v4.21.0 → HEAD](https://github.com/alainm23/planify/compare/refs/tags/v4.21.0...HEAD)
+#### [planify](https://github.com/alainm23/planify): [refs/tags/v4.21.1 → HEAD](https://github.com/alainm23/planify/compare/refs/tags/v4.21.1...HEAD)
 
-- [ ] [<code>build: don't install the Devel icon outside the development profile (#2851)</code>](https://github.com/alainm23/planify/commit/b6d207a3ecdfdc0c20ee7699b4c101365dc4d467)
-  - <sub>Files: <code>meson.build</code></sub>
-- [ ] [<code>feat(cli): add delete command for tasks, sections and projects (#2607)</code>](https://github.com/alainm23/planify/commit/09568bb18b1241ed1f48c80ca611496cc33ce9e3)
-  - <sub>Files: <code>meson.build</code></sub>
-  - <sub>Keywords: <code>command</code></sub>
-- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/76ddfa6274e46099f76044b8e3deecdb82146b60)
-- [ ] [<code>Translations update from Hosted Weblate (#2803)</code>](https://github.com/alainm23/planify/commit/0f230e08fe2682e8c3fce2d5f082c8a1f38edd63)
-- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/8f8fa23829884e6a9dff320bd10487e6b47f9fb7)
-- [ ] [<code>Add Google Tasks sign-in and account (#2854)</code>](https://github.com/alainm23/planify/commit/2d9b84a9b38051afb609905c0a15288373289555)
-  - <sub>Files: <code>meson.build</code></sub>
-- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/17e7c6a14b9e10c4d4ba023ba16b7e9e825ba99c)
-- [ ] [<code>Sync Google Tasks lists as projects (#2856)</code>](https://github.com/alainm23/planify/commit/bae56a5b7e19ade5c470f4ef76e2d8332ff1af8e)
-- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/0c2d37e382a7fb006c16b7eea1054d4688424828)
-- [ ] [<code>remove comments (#2857)</code>](https://github.com/alainm23/planify/commit/42d158a71181d15d1a7546179ddd2fcf51405b45)
-  - <sub>Files: <code>meson.build</code> <code>meson_options.txt</code></sub>
-- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/f6dadf0f5d1571f00ac15e04afbe68bc8574bbfa)
-- [ ] [<code>SourceView: Remove duplicated 'account' (#2860)</code>](https://github.com/alainm23/planify/commit/7917faac7545cf0f23e76fdb8b869ac780f3d1f3)
-- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/2d670d8d2a9d47f6b42b77d9928f8993d234a317)
-- [ ] [<code>Fix crash when closing Quick Add (4.21.1) (#2863)</code>](https://github.com/alainm23/planify/commit/bfd5139596f55091226f1ead8cd28e8f2aa66aeb)
-  - <sub>Files: <code>meson.build</code></sub>
-  - <sub>Keywords: <code>bin</code></sub>
-- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/0b1be1bdf4f6505da570ceb71b8830f7611c7e5f)
-  - <sub>Tags: <code>v4.21.1</code></sub>
 - [ ] [<code>Translations update from Hosted Weblate (#2823)</code>](https://github.com/alainm23/planify/commit/1d763a980a14d7b2111a2eff76d1e8d3014d42cb)
 - [ ] [<code>Translations update from Hosted Weblate (#2853)</code>](https://github.com/alainm23/planify/commit/7b4b1f9c8ac2557d9a1e89a5df38aebe1abb05da)
   - <sub>Keywords: <code>command</code></sub>
@@ -556,38 +533,12 @@
 - [ ] [<code>Google Tasks: create, rename and delete task lists (#2870)</code>](https://github.com/alainm23/planify/commit/5dc02a3331e89e47bdcb3e7c1e450c81ff7cae30)
   - <sub>Keywords: <code>bin</code></sub>
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/9649b37f4eb4f27dc86550345d92e4c8ac30386e)
+- [ ] [<code>remove comments (#2871)</code>](https://github.com/alainm23/planify/commit/b7e348e3f3d65ab95a00359a1d74692552d02182)
+  - <sub>Files: <code>meson_options.txt</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/839063a8d094ce1c71bb3f7f3fa2aaac39c675d5)
 
-#### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.3 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.3...HEAD)
+#### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.4 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.4...HEAD)
 
-- [ ] [<code>Merge pull request #77 from bytepixie/develop</code>](https://github.com/ianmjones/snippetpixie/commit/c584946e0cf66a45557fbddaf7dd771d1c1f218f)
-  - <sub>Tags: <code>1.4.1</code></sub>
-- [ ] [<code>Merge pull request #86 from bytepixie/develop</code>](https://github.com/ianmjones/snippetpixie/commit/25a3097e3ac6ceb31ba9f82b4148d7259cf01238)
-  - <sub>Files: <code>meson.build</code></sub>
-- [ ] [<code>Merge pull request #91 from bytepixie/develop</code>](https://github.com/ianmjones/snippetpixie/commit/16f498768fd30da4b69174723dfbe590fb75f199)
-  - <sub>Tags: <code>1.5.1</code></sub>
-- [ ] [<code>Merge pull request #92 from bytepixie/develop</code>](https://github.com/ianmjones/snippetpixie/commit/041391cefcaa7c504ea024324eb4776efe7e5432)
-- [ ] [<code>Merge branch 'develop'</code>](https://github.com/ianmjones/snippetpixie/commit/03c0b7488e0ec784dc45be32f300d517008a04d5)
-- [ ] [<code>Merge branch 'develop'</code>](https://github.com/ianmjones/snippetpixie/commit/52d24bf4288f13f74614c4ae7ffb120d1673e298)
-- [ ] [<code>Merge pull request #98 from bytepixie/develop</code>](https://github.com/ianmjones/snippetpixie/commit/74123fa074e25c07aa56d28d79731d618dec13b9)
-- [ ] [<code>Updated Dutch translation</code>](https://github.com/ianmjones/snippetpixie/commit/5c7bac6a2535dcd50675f4b74da7de2b9006c170)
-- [ ] [<code>Merge pull request #99 from Vistaus/develop</code>](https://github.com/ianmjones/snippetpixie/commit/da62e16d6e1e5b4c5200413dbb51684ce92199c0)
-- [ ] [<code>Merge branch 'develop'</code>](https://github.com/ianmjones/snippetpixie/commit/ceb62990337a4bd16a5842caeba96dad21e19f3e)
-- [ ] [<code>Add minor fix-ups for project description.</code>](https://github.com/ianmjones/snippetpixie/commit/62044370ce3ef948138799e7130c0ad478cb0735)
-- [ ] [<code>Add project status to README.md</code>](https://github.com/ianmjones/snippetpixie/commit/c0ef62440fe99a22ba030f047dcbe8cdea777957)
-- [ ] [<code>Remove TravisCI config</code>](https://github.com/ianmjones/snippetpixie/commit/ae1677cf5d8710091df26cabe8e9e0440601d422)
-- [ ] [<code>Enable build via workshop</code>](https://github.com/ianmjones/snippetpixie/commit/74c1b31fb1396cfb7f34ac23e053822577254e3f)
-  - <sub>Files: <code>meson.build</code></sub>
-  - <sub>Keywords: <code>usr</code></sub>
-- [ ] [<code>Update snap to work with core26 and snapcraft 9.x</code>](https://github.com/ianmjones/snippetpixie/commit/6f37f8786274c280431048dee41e8b43a4cc63df)
-  - <sub>Keywords: <code>usr</code></sub>
-- [ ] [<code>Remove armhf platform from snap</code>](https://github.com/ianmjones/snippetpixie/commit/13e7ac38e74729dbdc9cd670a3f1b76f39ca72b0)
-- [ ] [<code>Remove GitHub templates</code>](https://github.com/ianmjones/snippetpixie/commit/de5fe25abbcd4076ae3426af09698c18c1e38922)
-- [ ] [<code>Remove Debian packaging definition</code>](https://github.com/ianmjones/snippetpixie/commit/ad461ac5cac4cdb8de1a00e69a51417d2e45ff03)
-  - <sub>Keywords: <code>bin</code> <code>usr</code> <code>command</code></sub>
-- [ ] [<code>Fix license, copyright and author references</code>](https://github.com/ianmjones/snippetpixie/commit/f3ea65d876e67991f468c943ab6d74c709c32b27)
-- [ ] [<code>Fix website entry for snapcraft</code>](https://github.com/ianmjones/snippetpixie/commit/09750485adf79ec8144a82f99b0dc2b7a25614e3)
-- [ ] [<code>Remove email addresses from metadata to fix snap store issues</code>](https://github.com/ianmjones/snippetpixie/commit/fc46a64dac5e7b4106e249aa1cd3db6848d0bf0b)
-  - <sub>Tags: <code>1.5.4</code></sub>
 
 #### [spice-up](https://github.com/Philip-Scott/Spice-up): [refs/tags/1.9.1 → HEAD](https://github.com/Philip-Scott/Spice-up/compare/refs/tags/1.9.1...HEAD)
 
