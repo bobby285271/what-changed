@@ -1821,6 +1821,7 @@
 - [ ] [<code>Fix clicks being ignored on an auto-hidden panel on Wayland</code>](https://github.com/xfce-mirror/xfce4-panel/commit/bc42856c8ee639b798eac615582440a7cf7d5459)
 - [ ] [<code>libxfce4panel: Position menu on show signal or delayed, not both</code>](https://github.com/xfce-mirror/xfce4-panel/commit/efa663f69690ef49553390b469d0e49de23f5214)
 - [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/xfce4-panel/commit/039fb45aee1214d15ca4edf24d8d94a0879f9b7f)
+- [ ] [<code>applicationsmenu: Show tooltip only when the title is hidden</code>](https://github.com/xfce-mirror/xfce4-panel/commit/6b4d79d3fbb1ee6256d3d4b638899f744cd70de1)
 
 #### [xfce4-power-manager](https://github.com/xfce-mirror/xfce4-power-manager): [xfce4-power-manager-4.20.0 → HEAD](https://github.com/xfce-mirror/xfce4-power-manager/compare/xfce4-power-manager-4.20.0...HEAD)
 
@@ -2785,3 +2786,4 @@
 - [ ] [<code>build: Bump requirements for Xfce 4.22</code>](https://github.com/xfce-mirror/xfwm4/commit/8db249c67c66fac2bb85067a63fadd506b8b8a25)
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>Revert "compositor: Initialize repaint regions before opaque culling"</code>](https://github.com/xfce-mirror/xfwm4/commit/806d407e1c5e4139baea9a6a6fdbfbfaa3e5fa0c)
