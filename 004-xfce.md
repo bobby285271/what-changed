@@ -2739,6 +2739,7 @@
 - [ ] [<code>gobject-linter: Fix strcmp_explicit_comparison</code>](https://github.com/xfce-mirror/xfdesktop/commit/39ac64d93889a71676834b89823c006244d98f62)
 - [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/xfdesktop/commit/a5b5d749ea3e3cda49fb67fd1d5cf57b591d3b9d)
 - [ ] [<code>Remove unused unconditional `gdkx.h` include in `windowlist.c`</code>](https://github.com/xfce-mirror/xfdesktop/commit/04302d8fd670a33663dc14299fcdc6ffe002f1ab)
+- [ ] [<code>Fix dropping images on the desktop on Wayland</code>](https://github.com/xfce-mirror/xfdesktop/commit/fddc49faa600776730dba2da25c98d80887c06bb)
 
 #### [xfwm4](https://github.com/xfce-mirror/xfwm4): [xfwm4-4.20.0 → HEAD](https://github.com/xfce-mirror/xfwm4/compare/xfwm4-4.20.0...HEAD)
 
