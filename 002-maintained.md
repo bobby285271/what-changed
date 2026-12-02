@@ -543,6 +543,19 @@
 - [ ] [<code>caldav: Every WebDAV Server should support MOVE according to RFC (#2866)</code>](https://github.com/alainm23/planify/commit/d8f5dd25151d2ead0f71b3ee1da0af9bb98d5df8)
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/24c0982f3ca79e7c21d8aa791e38bfd8f1cdbbc4)
 - [ ] [<code>fix: loading animation stuck for etag sync (#2867)</code>](https://github.com/alainm23/planify/commit/0a84639047197f63fd4edfa7c96925b6ed2e5a26)
+- [ ] [<code>remove comments (#2865)</code>](https://github.com/alainm23/planify/commit/b91a2df57e66a0e88eff3d9cae7b9ba125d71584)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/94353d38d25d062f1f81d68d7cb7c4cba38e1985)
+- [ ] [<code>remove comments (#2868)</code>](https://github.com/alainm23/planify/commit/386629bbee523385712404bf54189600d5f3c528)
+  - <sub>Files: <code>meson_options.txt</code></sub>
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/dbe07eb3996b1cd64c047c7826b9b33ba47588b5)
+- [ ] [<code>Google Tasks: reorder, nest and move tasks (#2869)</code>](https://github.com/alainm23/planify/commit/7aaf7d305852321b6a8ab0589b3d577a8adb8149)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/c53c5762968f4d4ad359135fe66b2103f8eb77aa)
+- [ ] [<code>Google Tasks: create, rename and delete task lists (#2870)</code>](https://github.com/alainm23/planify/commit/5dc02a3331e89e47bdcb3e7c1e450c81ff7cae30)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/9649b37f4eb4f27dc86550345d92e4c8ac30386e)
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.3 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.3...HEAD)
 
