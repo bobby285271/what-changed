@@ -896,6 +896,11 @@
 - [ ] [<code>CI: Don't install some unused dependencies</code>](https://github.com/elementary/gala/commit/b155c82a12185d31e2532d7faa4319e44e138017)
 - [ ] [<code>CI/debian-sid: Sort dependencies alphabetically</code>](https://github.com/elementary/gala/commit/6c6e05ef753914146d8c5fd35ff58a53dd63ee43)
 - [ ] [<code>TouchpadSwipeBackend: Fix multi dimension gesture (#2989)</code>](https://github.com/elementary/gala/commit/b28d55372dc6b05722b2373ca86d160cd4845c10)
+- [ ] [<code>Use `meson.project_source_root()`</code>](https://github.com/elementary/gala/commit/6f994df60b38a1ec6eb7add7f0eacab01035240c)
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Lib: allow building as a subproject</code>](https://github.com/elementary/gala/commit/23c0c4c2f5726e04daf7563f8841431eb2e8726b)
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>AccessDialog: Don't get portal synchronous</code>](https://github.com/elementary/gala/commit/3c7204dd918d9a81f6fe137f9989c17d88f0b048)
 
 #### [pantheon.wingpanel](https://github.com/elementary/wingpanel): [refs/tags/8.0.4 → HEAD](https://github.com/elementary/wingpanel/compare/refs/tags/8.0.4...HEAD)
 
