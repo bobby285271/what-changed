@@ -1013,6 +1013,7 @@
 - [ ] [<code>SlingshotView: Fix activating search results with enter (#721)</code>](https://github.com/elementary/applications-menu/commit/0b152385a65de55b533fc13e406ee6d32910942a)
   - <sub>Keywords: <code>bin</code></sub>
 - [ ] [<code>Indicator: use Granite.Box for display widget (#727)</code>](https://github.com/elementary/applications-menu/commit/cd14bd318e57620972e7bede719dc926337b1019)
+- [ ] [<code>Fix keyboard navigation and focus handling in GridView (#723)</code>](https://github.com/elementary/applications-menu/commit/1d24efd1bf6c12e63f4567bd66d8b25ca908780b)
 
 #### [pantheon.wingpanel-indicator-a11y](https://github.com/elementary/wingpanel-indicator-a11y): [1.0.2 → HEAD](https://github.com/elementary/wingpanel-indicator-a11y/compare/1.0.2...HEAD)
 
