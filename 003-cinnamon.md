@@ -1257,6 +1257,8 @@
 
 #### [mint-l-icons](https://github.com/linuxmint/mint-l-icons): [9d3ea71d980fc9744c85c5e5b2dcb10bedbe0fc3 → HEAD](https://github.com/linuxmint/mint-l-icons/compare/9d3ea71d980fc9744c85c5e5b2dcb10bedbe0fc3...HEAD)
 
+- [ ] [<code>Restore window-*-symbolic icons removed in 13899a91d742</code>](https://github.com/linuxmint/mint-l-icons/commit/03cd10ca0295422e079e3bec58ecf80620a4da9c)
+  - <sub>Keywords: <code>usr</code></sub>
 
 #### [mint-l-theme](https://github.com/linuxmint/mint-l-theme): [refs/tags/2.0.11 → HEAD](https://github.com/linuxmint/mint-l-theme/compare/refs/tags/2.0.11...HEAD)
 
@@ -2275,3 +2277,6 @@
 
 #### [xepub](https://github.com/xapp-project/xepub): [refs/tags/1.0.6 → HEAD](https://github.com/xapp-project/xepub/compare/refs/tags/1.0.6...HEAD)
 
+- [ ] [<code>Rename desktop file to match the application id.</code>](https://github.com/xapp-project/xepub/commit/dad620b2e39c0764bb171e2c55730450e785cc85)
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Set icon for the window (#14)</code>](https://github.com/xapp-project/xepub/commit/634336da21ed7c7b6f3ca8bb320540f830450028)
