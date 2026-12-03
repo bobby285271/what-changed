@@ -1533,6 +1533,8 @@
 - [ ] [<code>Icons: add media-playlist-repeat-disabled (#1114)</code>](https://github.com/elementary/granite/commit/aaaf0fc314376eb8acba39a582798fd72fae3796)
 - [ ] [<code>Styles: add infobar</code>](https://github.com/elementary/granite/commit/7fe87a03204e6de13e3db4abe56b7452aabedb0d)
 - [ ] [<code>Styles: adjust header margins (#1106)</code>](https://github.com/elementary/granite/commit/2b7239eadbb7838409d3daf44747f14ee79dfa3a)
+- [ ] [<code>Build: allow building as a subproject</code>](https://github.com/elementary/granite/commit/fb86248e18291c21bcfc9d6efff5ac2505112190)
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [pantheon.pantheon-wayland](https://github.com/elementary/pantheon-wayland): [1.1.0 → HEAD](https://github.com/elementary/pantheon-wayland/compare/1.1.0...HEAD)
 
