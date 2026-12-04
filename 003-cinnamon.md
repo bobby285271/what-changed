@@ -56,6 +56,14 @@
   - <sub>Keywords: <code>usr</code> <code>subprocess</code></sub>
 - [ ] [<code>popupDialog.js: Keep centered dialogs centered when their size changes</code>](https://github.com/linuxmint/cinnamon/commit/ef3485c7e2116df9735a05f9fe15db9dd4e12497)
 - [ ] [<code>main.js: Add the driver manager button before notifying</code>](https://github.com/linuxmint/cinnamon/commit/257115f43ecf8ab466db25947a97be8318961bab)
+- [ ] [<code>gestures: Hold the pointer during touchscreen gestures on X11</code>](https://github.com/linuxmint/cinnamon/commit/f3b51e47e01526671b57c4284498121bf7c1cbac)
+- [ ] [<code>overview.js: Drop an unfinished drag when closing</code>](https://github.com/linuxmint/cinnamon/commit/750142c4cc94cdd65075880f8bea2af603116154)
+- [ ] [<code>overview.js: Judge a touch drag's throw by its speed</code>](https://github.com/linuxmint/cinnamon/commit/b86a62dff5a7ccf77de08094dad9a16906ffaceb)
+- [ ] [<code>workspacesView.js: Restore visibility after a gesture scroll</code>](https://github.com/linuxmint/cinnamon/commit/a2c3555371d523307509e41651c2bb57bfcb901f)
+- [ ] [<code>overview: Hide the empty placeholders while workspaces slide</code>](https://github.com/linuxmint/cinnamon/commit/beee1361fe3d473ebbd931e0f5a2f47140c15863)
+- [ ] [<code>st-widget.c: Don't allow adding/removing "" style class</code>](https://github.com/linuxmint/cinnamon/commit/16516b6d4ca943d0f936b3faf48a8af734bafad3)
+- [ ] [<code>st-theme-node: Disconnect from StTheme by handler id. (#14159)</code>](https://github.com/linuxmint/cinnamon/commit/7e58dc04489b099fab54663cadd92bd509daadc9)
+- [ ] [<code>popupDialog.js: Round the position when centering on the monitor</code>](https://github.com/linuxmint/cinnamon/commit/670c678c9e2720ac2721008a202021eab7ef4993)
   - <sub>Tags: <code>master.lmde7</code> <code>master.mint27</code></sub>
 
 #### [cinnamon-control-center](https://github.com/linuxmint/cinnamon-control-center): [refs/tags/6.8.1 → HEAD](https://github.com/linuxmint/cinnamon-control-center/compare/refs/tags/6.8.1...HEAD)
@@ -100,11 +108,13 @@
 
 - [ ] [<code>Restore window-*-symbolic icons removed in 13899a91d742</code>](https://github.com/linuxmint/mint-l-icons/commit/03cd10ca0295422e079e3bec58ecf80620a4da9c)
   - <sub>Keywords: <code>usr</code></sub>
+- [ ] [<code>Update user-desktop-symbolic to look like XSI</code>](https://github.com/linuxmint/mint-l-icons/commit/a3bafe6e8d1cec9d1704b41dc4134812a42bb81b)
+  - <sub>Keywords: <code>usr</code></sub>
 
 #### [mint-l-theme](https://github.com/linuxmint/mint-l-theme): [refs/tags/2.0.11 → HEAD](https://github.com/linuxmint/mint-l-theme/compare/refs/tags/2.0.11...HEAD)
 
 
-#### [mint-themes](https://github.com/linuxmint/mint-themes): [2.4.5 → HEAD](https://github.com/linuxmint/mint-themes/compare/2.4.5...HEAD)
+#### [mint-themes](https://github.com/linuxmint/mint-themes): [2.4.6 → HEAD](https://github.com/linuxmint/mint-themes/compare/2.4.6...HEAD)
 
 
 #### [mint-x-icons](https://github.com/linuxmint/mint-x-icons): [1.8.1 → HEAD](https://github.com/linuxmint/mint-x-icons/compare/1.8.1...HEAD)
@@ -113,12 +123,16 @@
   - <sub>Keywords: <code>usr</code></sub>
 - [ ] [<code>Add mintsysadm-users and mintsysadm-settings-user links</code>](https://github.com/linuxmint/mint-x-icons/commit/e972d89df738d99234f7fa35d4d962fcc0fd3bcb)
   - <sub>Keywords: <code>usr</code></sub>
+- [ ] [<code>Update user-desktop-symbolic to look like XSI</code>](https://github.com/linuxmint/mint-x-icons/commit/6e361f43a74bb3f4ed1ef9c948021321dbde3e0f)
+  - <sub>Keywords: <code>usr</code></sub>
 
 #### [mint-y-icons](https://github.com/linuxmint/mint-y-icons): [1.9.8 → HEAD](https://github.com/linuxmint/mint-y-icons/compare/1.9.8...HEAD)
 
 - [ ] [<code>Generate missing office template symlinks</code>](https://github.com/linuxmint/mint-y-icons/commit/9c07f0a7d0e84fee774c06024c942f244f1c5e09)
   - <sub>Keywords: <code>usr</code></sub>
 - [ ] [<code>Add mintsysadm-users and mintsysadm-settings-user links</code>](https://github.com/linuxmint/mint-y-icons/commit/28edce982f70274ed57182eb226cf4d6a61db9f5)
+  - <sub>Keywords: <code>usr</code></sub>
+- [ ] [<code>Update user-desktop-symbolic to look like XSI</code>](https://github.com/linuxmint/mint-y-icons/commit/9d8e85052df5f8d61731de28633b5c03c64bfae6)
   - <sub>Keywords: <code>usr</code></sub>
 
 #### [muffin](https://github.com/linuxmint/muffin): [6.8.6 → HEAD](https://github.com/linuxmint/muffin/compare/6.8.6...HEAD)
@@ -143,6 +157,10 @@
 - [ ] [<code>action-layout-editor: Fix actions-tree.md to match the current format (#3912)</code>](https://github.com/linuxmint/nemo/commit/f722aacc8e852e74495280e6d4b88f3beb79328a)
 - [ ] [<code>nemo-action.c: Fix action visibility on the desktop view</code>](https://github.com/linuxmint/nemo/commit/04f92dea5a7fb358e555aed4a05508efd89e68af)
 - [ ] [<code>actions: Fix a crash after closing a window or places sidebar</code>](https://github.com/linuxmint/nemo/commit/25cc317061d708171d79a0ae5b5b39e95562829d)
+- [ ] [<code>filter: Disable sorting controls while the filter bar is active</code>](https://github.com/linuxmint/nemo/commit/dc9a3c09ec07d5f418fb807309a7cf0d262bce07)
+- [ ] [<code>nemo-icon-canvas-item.c: Highlight the same match that was ranked</code>](https://github.com/linuxmint/nemo/commit/531f9d7d2e409d03c95a2d393f04580808d69111)
+- [ ] [<code>mime-actions: Only add the opened image to recent files</code>](https://github.com/linuxmint/nemo/commit/053f9580f7dc5b3e00583a841d5e351dcb3b1077)
+- [ ] [<code>icon-container: Stop desktop rubberbanding interfering with touch gestures</code>](https://github.com/linuxmint/nemo/commit/fe190fc7c5c0ceeb769c1f145222e24f1ab05ad1)
   - <sub>Tags: <code>master.mint27</code></sub>
 
 #### [nemo-emblems](https://github.com/linuxmint/nemo-extensions): [6.8.1 → HEAD](https://github.com/linuxmint/nemo-extensions/compare/6.8.1...HEAD)
@@ -222,20 +240,11 @@
 - [ ] [<code>xapp-icon-chooser-dialog.c: Hide the dialog on response</code>](https://github.com/linuxmint/xapp/commit/702292ac043781f73cf3468adafe65c9ad873e3c)
   - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
-#### [xreader](https://github.com/linuxmint/xreader): [4.6.11 → HEAD](https://github.com/linuxmint/xreader/compare/4.6.11...HEAD)
+#### [xreader](https://github.com/linuxmint/xreader): [4.6.12 → HEAD](https://github.com/linuxmint/xreader/compare/4.6.12...HEAD)
 
-- [ ] [<code>l10n: Update translations</code>](https://github.com/linuxmint/xreader/commit/5fe6123d47ea1df171b7265b114ace8c4b1b4b4a)
-  - <sub>Keywords: <code>command</code></sub>
-- [ ] [<code>4.6.12</code>](https://github.com/linuxmint/xreader/commit/1835317976a0b8cd66cce5b9a2adbceb789f01dc)
-  - <sub>Tags: <code>4.6.12</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
-  - <sub>Files: <code>meson.build</code></sub>
 
-#### [xviewer](https://github.com/linuxmint/xviewer): [3.4.19 → HEAD](https://github.com/linuxmint/xviewer/compare/3.4.19...HEAD)
+#### [xviewer](https://github.com/linuxmint/xviewer): [3.4.20 → HEAD](https://github.com/linuxmint/xviewer/compare/3.4.20...HEAD)
 
-- [ ] [<code>l10n: Update translations</code>](https://github.com/linuxmint/xviewer/commit/477b6b7d02c3e2f8060fda2c1a47768fc8200a6f)
-- [ ] [<code>3.4.20</code>](https://github.com/linuxmint/xviewer/commit/6e56f9e6522c0f2f3493d0baeb247899af33029c)
-  - <sub>Tags: <code>3.4.20</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
-  - <sub>Files: <code>meson.build</code></sub>
 ## random
 
 #### [hypnotix](https://github.com/linuxmint/hypnotix): [refs/tags/5.10 → HEAD](https://github.com/linuxmint/hypnotix/compare/refs/tags/5.10...HEAD)
@@ -270,6 +279,13 @@
 - [ ] [<code>2.0.6</code>](https://github.com/xapp-project/clockenstein/commit/f4a32ac0aca3459e4b8c236280f7366d8905e584)
   - <sub>Tags: <code>2.0.6</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>clocks: Fix window not opening when an alarm has no next trigger</code>](https://github.com/xapp-project/clockenstein/commit/ffe9f84e5b8318ae7bc5093ee150b27a7a5116a6)
+- [ ] [<code>clocks: Change name in .desktop file to Alarms</code>](https://github.com/xapp-project/clockenstein/commit/5af7386b4a54ebd4f823cbdcfa6d1adf54c54e75)
+- [ ] [<code>Add Ctrl+Q/W shortcuts to close the apps</code>](https://github.com/xapp-project/clockenstein/commit/8d5aaea87bea5c8c14083d25bb025e67acc80d44)
+- [ ] [<code>l10n: Update POT</code>](https://github.com/xapp-project/clockenstein/commit/b22b5642dccd94e74b621a4cde75811a792a38b1)
+- [ ] [<code>2.0.7</code>](https://github.com/xapp-project/clockenstein/commit/258a058806f9ead8c5a5a158e20afaed22d8a480)
+  - <sub>Tags: <code>2.0.7</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [gnome-online-accounts-gtk](https://github.com/xapp-project/gnome-online-accounts-gtk): [3.50.13 → HEAD](https://github.com/xapp-project/gnome-online-accounts-gtk/compare/3.50.13...HEAD)
 
@@ -280,6 +296,19 @@
 - [ ] [<code>app view: Ignore orphaned processes</code>](https://github.com/xapp-project/superlight/commit/376edb85baa0fbe5be498224e8369790016e577a)
 - [ ] [<code>1.0.5</code>](https://github.com/xapp-project/superlight/commit/b030678ec0b9b76cf2d95ef73f756b36af1f502f)
   - <sub>Tags: <code>1.0.5</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>l10n: Load the translation catalog once</code>](https://github.com/xapp-project/superlight/commit/be45285089d729bcf82db1453f7490477e756bb1)
+- [ ] [<code>graphs: Redraw once the lines have scrolled a pixel</code>](https://github.com/xapp-project/superlight/commit/d3a481078b4f4e09d405057cd8be1a629cc56ab6)
+- [ ] [<code>gpu: Count the RC6p sleep state of Ivy Bridge GPUs</code>](https://github.com/xapp-project/superlight/commit/e79b8ff34e85a42bb77821338c5421c781593296)
+- [ ] [<code>apps/processes: Larger icons, more padding</code>](https://github.com/xapp-project/superlight/commit/a41d97bafe6883bda396d9bc595090c570df6eae)
+- [ ] [<code>processes: Update only the rows that changed (#17)</code>](https://github.com/xapp-project/superlight/commit/598a6a2d571e8996e5bdacc2627c0d6556b06b21)
+- [ ] [<code>Small improvements to previous commit</code>](https://github.com/xapp-project/superlight/commit/1ba96f20ea98e67e3b6ceff283a43e103fff460c)
+- [ ] [<code>resources: Use vertical bars and stacked labels in graph legends (#15)</code>](https://github.com/xapp-project/superlight/commit/2b3a2766b8222731b9d61b3e45390bba6bc90a45)
+- [ ] [<code>resources: Keep section titles clickable after toggling (#16)</code>](https://github.com/xapp-project/superlight/commit/ee56e5c18644e5e2853a6f36f571a57b585c2974)
+- [ ] [<code>resources: Don't render the graph when it's not visible</code>](https://github.com/xapp-project/superlight/commit/c23ec60565bc7eaa6aa0a9bd3527b00761c8f139)
+- [ ] [<code>processes: Give all the rows the same height</code>](https://github.com/xapp-project/superlight/commit/069e8c6365034dca93e6bb0bb814620dbc806109)
+- [ ] [<code>1.0.6</code>](https://github.com/xapp-project/superlight/commit/25a0703beb09f2d7666a984e25a7add9eaf499b8)
+  - <sub>Tags: <code>1.0.6</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
 
 #### [xapp-symbolic-icons](https://github.com/xapp-project/xapp-symbolic-icons): [refs/tags/1.1.2 → HEAD](https://github.com/xapp-project/xapp-symbolic-icons/compare/refs/tags/1.1.2...HEAD)
