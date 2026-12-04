@@ -1394,6 +1394,11 @@
 - [ ] [<code>gobject-linter: Fix use_g_source_once</code>](https://github.com/xfce-mirror/xfce4-appfinder/commit/bdd66db42793bc84cdffbbd742cae774e3e0a5d4)
 - [ ] [<code>gobject-linter: Fix g_error_leak</code>](https://github.com/xfce-mirror/xfce4-appfinder/commit/5fd0035b5790b85403f08686c7a4a97169db1601)
 - [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/xfce4-appfinder/commit/bc4d8cffaa4903996d3e4eca13b9851d8bdb9f82)
+- [ ] [<code>Updates for release</code>](https://github.com/xfce-mirror/xfce4-appfinder/commit/14351de5c086a43caeb4253a48a346e5f7173a0c)
+  - <sub>Tags: <code>xfce4-appfinder-4.21.2</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/xfce4-appfinder/commit/bf727fa8c8ce1ac6d643edf03a1d6049425fac3b)
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [xfce4-dev-tools](https://github.com/xfce-mirror/xfce4-dev-tools): [xfce4-dev-tools-4.20.0 → HEAD](https://github.com/xfce-mirror/xfce4-dev-tools/compare/xfce4-dev-tools-4.20.0...HEAD)
 
@@ -1822,6 +1827,7 @@
 - [ ] [<code>libxfce4panel: Position menu on show signal or delayed, not both</code>](https://github.com/xfce-mirror/xfce4-panel/commit/efa663f69690ef49553390b469d0e49de23f5214)
 - [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/xfce4-panel/commit/039fb45aee1214d15ca4edf24d8d94a0879f9b7f)
 - [ ] [<code>applicationsmenu: Show tooltip only when the title is hidden</code>](https://github.com/xfce-mirror/xfce4-panel/commit/6b4d79d3fbb1ee6256d3d4b638899f744cd70de1)
+- [ ] [<code>actions: Check capabilities every time the menu is shown</code>](https://github.com/xfce-mirror/xfce4-panel/commit/4e3325f6095c3285d8f063e7ea3b4b0c34a465c9)
 
 #### [xfce4-power-manager](https://github.com/xfce-mirror/xfce4-power-manager): [xfce4-power-manager-4.20.0 → HEAD](https://github.com/xfce-mirror/xfce4-power-manager/compare/xfce4-power-manager-4.20.0...HEAD)
 
