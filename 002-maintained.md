@@ -536,6 +536,8 @@
 - [ ] [<code>remove comments (#2871)</code>](https://github.com/alainm23/planify/commit/b7e348e3f3d65ab95a00359a1d74692552d02182)
   - <sub>Files: <code>meson_options.txt</code></sub>
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/839063a8d094ce1c71bb3f7f3fa2aaac39c675d5)
+- [ ] [<code>Fix recurring reminders firing again and skipping occurrences (#2875)</code>](https://github.com/alainm23/planify/commit/b160e5db8feabb01a2ed138026e39debcc2910ad)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/f2d3179deb0bb26f4b50ffdd9152e0093b2620eb)
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.4 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.4...HEAD)
 
