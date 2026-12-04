@@ -1545,6 +1545,10 @@
 - [ ] [<code>xfce.cfg: Allow user to set full path instead of prefix</code>](https://github.com/xfce-mirror/xfce4-dev-tools/commit/636dd2ae8ecb7317b50d03752655e55fe7f88689)
   - <sub>Files: <code>meson.build</code> <code>meson_options.txt</code></sub>
 - [ ] [<code>ci: Make the potfile check functional</code>](https://github.com/xfce-mirror/xfce4-dev-tools/commit/8028d943159bb52ddc5ce020c2d1ae76d090291a)
+- [ ] [<code>ci: Use correct path of meson artifacts</code>](https://github.com/xfce-mirror/xfce4-dev-tools/commit/a865eb68e844f2c8333662a4d2a8b67e7eb9c917)
+- [ ] [<code>xfce-do-release: Drop xfce-test</code>](https://github.com/xfce-mirror/xfce4-dev-tools/commit/6ccb3d1ae720ed41856cdd7a13f4dcf41b40cc18)
+- [ ] [<code>xfce-build: Make it compatible with podman</code>](https://github.com/xfce-mirror/xfce4-dev-tools/commit/b82097ca3e8cf00a58d4c1704d1ae9e1f1cde90e)
+  - <sub>Keywords: <code>bin</code></sub>
 
 #### [xfce4-panel](https://github.com/xfce-mirror/xfce4-panel): [xfce4-panel-4.20.0 → HEAD](https://github.com/xfce-mirror/xfce4-panel/compare/xfce4-panel-4.20.0...HEAD)
 
@@ -2463,6 +2467,7 @@
 - [ ] [<code>wayland: display-settings: Don't show dialog when screens come back</code>](https://github.com/xfce-mirror/xfce4-settings/commit/cd4bd8e737cfb4911e40097b4be451a8b08ef429)
 - [ ] [<code>xfsettingsd: Register org.xfce.ClipboardManager D-Bus interface</code>](https://github.com/xfce-mirror/xfce4-settings/commit/e66ab6462ccd5bcb095f342819fa923260d3f219)
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/xfce4-settings/commit/3fe18c3c85caed5b8b037ee235df2ebab3e0ae31)
 
 #### [xfconf](https://github.com/xfce-mirror/xfconf): [xfconf-4.20.0 → HEAD](https://github.com/xfce-mirror/xfconf/compare/xfconf-4.20.0...HEAD)
 
