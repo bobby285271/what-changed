@@ -55,6 +55,7 @@
 - [ ] [<code>cs_screensaver.py: Update the strftime url</code>](https://github.com/linuxmint/cinnamon/commit/1152531540567df3d3449195f0be64ad4c01a7dd)
   - <sub>Keywords: <code>usr</code> <code>subprocess</code></sub>
 - [ ] [<code>popupDialog.js: Keep centered dialogs centered when their size changes</code>](https://github.com/linuxmint/cinnamon/commit/ef3485c7e2116df9735a05f9fe15db9dd4e12497)
+- [ ] [<code>main.js: Add the driver manager button before notifying</code>](https://github.com/linuxmint/cinnamon/commit/257115f43ecf8ab466db25947a97be8318961bab)
   - <sub>Tags: <code>master.lmde7</code> <code>master.mint27</code></sub>
 
 #### [cinnamon-control-center](https://github.com/linuxmint/cinnamon-control-center): [refs/tags/6.8.1 → HEAD](https://github.com/linuxmint/cinnamon-control-center/compare/refs/tags/6.8.1...HEAD)
@@ -149,30 +150,60 @@
 - [ ] [<code>Fix bump-versions</code>](https://github.com/linuxmint/nemo-extensions/commit/c2a6aa6c5dfc4ecd6533dd7b693b4792f0e39e65)
   - <sub>Keywords: <code>subprocess</code></sub>
 - [ ] [<code>Run generate_desktop_files</code>](https://github.com/linuxmint/nemo-extensions/commit/951733f6fe7fe12bdd7ffd8c7dc5621c7722c706)
+- [ ] [<code>nemo-preview: Don't relaunch/exit for every preview</code>](https://github.com/linuxmint/nemo-extensions/commit/de516c84859863900964726393dff08e76396220)
+- [ ] [<code>nemo-preview: Fix window placement</code>](https://github.com/linuxmint/nemo-extensions/commit/d882eee6ecdba9bbc92adcdeb40a06fc751bb6eb)
+- [ ] [<code>nemo-preview: Fix the window opening behind Nemo in Wayland</code>](https://github.com/linuxmint/nemo-extensions/commit/c4d2d10ed37b33d5feae692de6c384ab91f23c85)
+- [ ] [<code>nemo-preview: Avoid a multi-second startup delay with hybrid graphics</code>](https://github.com/linuxmint/nemo-extensions/commit/7bc98b6bd7413721765995f8b3683237944ec850)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>dependency</code></sub>
 
 #### [nemo-fileroller](https://github.com/linuxmint/nemo-extensions): [6.8.1 → HEAD](https://github.com/linuxmint/nemo-extensions/compare/6.8.1...HEAD)
 
 - [ ] [<code>Fix bump-versions</code>](https://github.com/linuxmint/nemo-extensions/commit/c2a6aa6c5dfc4ecd6533dd7b693b4792f0e39e65)
   - <sub>Keywords: <code>subprocess</code></sub>
 - [ ] [<code>Run generate_desktop_files</code>](https://github.com/linuxmint/nemo-extensions/commit/951733f6fe7fe12bdd7ffd8c7dc5621c7722c706)
+- [ ] [<code>nemo-preview: Don't relaunch/exit for every preview</code>](https://github.com/linuxmint/nemo-extensions/commit/de516c84859863900964726393dff08e76396220)
+- [ ] [<code>nemo-preview: Fix window placement</code>](https://github.com/linuxmint/nemo-extensions/commit/d882eee6ecdba9bbc92adcdeb40a06fc751bb6eb)
+- [ ] [<code>nemo-preview: Fix the window opening behind Nemo in Wayland</code>](https://github.com/linuxmint/nemo-extensions/commit/c4d2d10ed37b33d5feae692de6c384ab91f23c85)
+- [ ] [<code>nemo-preview: Avoid a multi-second startup delay with hybrid graphics</code>](https://github.com/linuxmint/nemo-extensions/commit/7bc98b6bd7413721765995f8b3683237944ec850)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>dependency</code></sub>
 
 #### [nemo-preview](https://github.com/linuxmint/nemo-extensions): [refs/tags/6.8.1 → HEAD](https://github.com/linuxmint/nemo-extensions/compare/refs/tags/6.8.1...HEAD)
 
 - [ ] [<code>Fix bump-versions</code>](https://github.com/linuxmint/nemo-extensions/commit/c2a6aa6c5dfc4ecd6533dd7b693b4792f0e39e65)
   - <sub>Keywords: <code>subprocess</code></sub>
 - [ ] [<code>Run generate_desktop_files</code>](https://github.com/linuxmint/nemo-extensions/commit/951733f6fe7fe12bdd7ffd8c7dc5621c7722c706)
+- [ ] [<code>nemo-preview: Don't relaunch/exit for every preview</code>](https://github.com/linuxmint/nemo-extensions/commit/de516c84859863900964726393dff08e76396220)
+- [ ] [<code>nemo-preview: Fix window placement</code>](https://github.com/linuxmint/nemo-extensions/commit/d882eee6ecdba9bbc92adcdeb40a06fc751bb6eb)
+- [ ] [<code>nemo-preview: Fix the window opening behind Nemo in Wayland</code>](https://github.com/linuxmint/nemo-extensions/commit/c4d2d10ed37b33d5feae692de6c384ab91f23c85)
+- [ ] [<code>nemo-preview: Avoid a multi-second startup delay with hybrid graphics</code>](https://github.com/linuxmint/nemo-extensions/commit/7bc98b6bd7413721765995f8b3683237944ec850)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>dependency</code></sub>
 
 #### [nemo-python](https://github.com/linuxmint/nemo-extensions): [6.8.1 → HEAD](https://github.com/linuxmint/nemo-extensions/compare/6.8.1...HEAD)
 
 - [ ] [<code>Fix bump-versions</code>](https://github.com/linuxmint/nemo-extensions/commit/c2a6aa6c5dfc4ecd6533dd7b693b4792f0e39e65)
   - <sub>Keywords: <code>subprocess</code></sub>
 - [ ] [<code>Run generate_desktop_files</code>](https://github.com/linuxmint/nemo-extensions/commit/951733f6fe7fe12bdd7ffd8c7dc5621c7722c706)
+- [ ] [<code>nemo-preview: Don't relaunch/exit for every preview</code>](https://github.com/linuxmint/nemo-extensions/commit/de516c84859863900964726393dff08e76396220)
+- [ ] [<code>nemo-preview: Fix window placement</code>](https://github.com/linuxmint/nemo-extensions/commit/d882eee6ecdba9bbc92adcdeb40a06fc751bb6eb)
+- [ ] [<code>nemo-preview: Fix the window opening behind Nemo in Wayland</code>](https://github.com/linuxmint/nemo-extensions/commit/c4d2d10ed37b33d5feae692de6c384ab91f23c85)
+- [ ] [<code>nemo-preview: Avoid a multi-second startup delay with hybrid graphics</code>](https://github.com/linuxmint/nemo-extensions/commit/7bc98b6bd7413721765995f8b3683237944ec850)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>dependency</code></sub>
 
 #### [nemo-seahorse](https://github.com/linuxmint/nemo-extensions): [refs/tags/6.8.1 → HEAD](https://github.com/linuxmint/nemo-extensions/compare/refs/tags/6.8.1...HEAD)
 
 - [ ] [<code>Fix bump-versions</code>](https://github.com/linuxmint/nemo-extensions/commit/c2a6aa6c5dfc4ecd6533dd7b693b4792f0e39e65)
   - <sub>Keywords: <code>subprocess</code></sub>
 - [ ] [<code>Run generate_desktop_files</code>](https://github.com/linuxmint/nemo-extensions/commit/951733f6fe7fe12bdd7ffd8c7dc5621c7722c706)
+- [ ] [<code>nemo-preview: Don't relaunch/exit for every preview</code>](https://github.com/linuxmint/nemo-extensions/commit/de516c84859863900964726393dff08e76396220)
+- [ ] [<code>nemo-preview: Fix window placement</code>](https://github.com/linuxmint/nemo-extensions/commit/d882eee6ecdba9bbc92adcdeb40a06fc751bb6eb)
+- [ ] [<code>nemo-preview: Fix the window opening behind Nemo in Wayland</code>](https://github.com/linuxmint/nemo-extensions/commit/c4d2d10ed37b33d5feae692de6c384ab91f23c85)
+- [ ] [<code>nemo-preview: Avoid a multi-second startup delay with hybrid graphics</code>](https://github.com/linuxmint/nemo-extensions/commit/7bc98b6bd7413721765995f8b3683237944ec850)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>dependency</code></sub>
 
 #### [pix](https://github.com/linuxmint/pix): [3.4.14 → HEAD](https://github.com/linuxmint/pix/compare/3.4.14...HEAD)
 
