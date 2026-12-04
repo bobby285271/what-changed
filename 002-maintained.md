@@ -505,6 +505,8 @@
 - [ ] [<code>Updating appdata</code>](https://github.com/phase1geo/minder/commit/d1f9d7b795861b90bbb49bbc204e9cc0038b970f)
 - [ ] [<code>Merge remote-tracking branch 'origin/master'</code>](https://github.com/phase1geo/minder/commit/d81a7be30d9e5d4b08fb55ae8f6d3a405a73e7d0)
 - [ ] [<code>Updating translation files.</code>](https://github.com/phase1geo/minder/commit/28d7f523a7d1e3243a52d4ef890c706db8ae100e)
+- [ ] [<code>Adding openSUSE Tumbleweed installation instructions.</code>](https://github.com/phase1geo/minder/commit/011f277efdb14facb971ad2fe1ef2eb464632d6b)
+- [ ] [<code>Merge pull request #768 from Avinesh/opensuse-instructions</code>](https://github.com/phase1geo/minder/commit/aada77e73cc34ebb5bb883cb9a2f7d514155bfbc)
 
 #### [pantheon-tweaks](https://github.com/pantheon-tweaks/pantheon-tweaks): [2.6.0 → HEAD](https://github.com/pantheon-tweaks/pantheon-tweaks/compare/2.6.0...HEAD)
 
@@ -538,6 +540,15 @@
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/839063a8d094ce1c71bb3f7f3fa2aaac39c675d5)
 - [ ] [<code>Fix recurring reminders firing again and skipping occurrences (#2875)</code>](https://github.com/alainm23/planify/commit/b160e5db8feabb01a2ed138026e39debcc2910ad)
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/f2d3179deb0bb26f4b50ffdd9152e0093b2620eb)
+- [ ] [<code>Planify 4.21.2 fixes reminders on recurring Todoist tasks and project creation on some CalDAV servers. (#2879)</code>](https://github.com/alainm23/planify/commit/ea3a6e61ce9783f768ba007f1b664e82064b171b)
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/2ffeceaedc5405551ecb496f72353026dbfe6bc8)
+  - <sub>Tags: <code>v4.21.2</code></sub>
+- [ ] [<code>Place duplicated tasks by the new task position setting (#2880)</code>](https://github.com/alainm23/planify/commit/3e105425bdcec403499568fb1bdcf07e09280577)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/809c44df9811acc4fe1c4694a8fe2af1bf450848)
+- [ ] [<code>Make heatmap weekday labels translatable (#2881)</code>](https://github.com/alainm23/planify/commit/0ef1aaabc02b98c66486461a0bf6072f282ab5dd)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/ec3aedc791efcffed91ed29c407157e3a31e7fe0)
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.4 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.4...HEAD)
 
