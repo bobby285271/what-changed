@@ -1653,6 +1653,7 @@
 - [ ] [<code>Actions: Migrate to ubuntu-latest (#197)</code>](https://github.com/elementary/portals/commit/cfc8c16fa7b419be2617b418db9d40c548292102)
 - [ ] [<code>Let Granite handle dark style loading (#200)</code>](https://github.com/elementary/portals/commit/3a8080ca8d42d09b34b2ef8d31dd53efcce5c65d)
 - [ ] [<code>Use Granite.Box (#199)</code>](https://github.com/elementary/portals/commit/d4b0ce85cf5a53df00d40905dc00f605ff009c26)
+- [ ] [<code>Update dependencies in README.md (#202)</code>](https://github.com/elementary/portals/commit/a3766f2b99824bb1b9932955cac0547df4921162)
 ## repos
 
 #### [os](https://github.com/elementary/os): [8.0.0-rc3 → HEAD](https://github.com/elementary/os/compare/8.0.0-rc3...HEAD)
