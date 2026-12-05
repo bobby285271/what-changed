@@ -703,6 +703,8 @@
 - [ ] [<code>Add missing XfwWorkspaceGroup:capabilities gobject property</code>](https://github.com/xfce-mirror/libxfce4windowing/commit/3dbd4effcadb1229179a304d1cd85fa4772fd9b8)
 - [ ] [<code>On workspace create, provide a default name if NULL was passed</code>](https://github.com/xfce-mirror/libxfce4windowing/commit/55131c4d9c6566ca2538aa13c2806d4f548c5fa7)
 - [ ] [<code>Call commit on the workspace manager when creating a workspace</code>](https://github.com/xfce-mirror/libxfce4windowing/commit/86a703520eb509dd9ec9947e76fbf85a77b05cf6)
+- [ ] [<code>window-list-menu: Destroy dialog when done with it</code>](https://github.com/xfce-mirror/libxfce4windowing/commit/ef2bc91ae7095a46f19d0ee7e80138d04d8b82bd)
+- [ ] [<code>po: Add missing strings to translate</code>](https://github.com/xfce-mirror/libxfce4windowing/commit/5ce9115ec9f42d45cbb22fe0cbfd900c07b4a50c)
 
 #### [thunar](https://github.com/xfce-mirror/thunar): [thunar-4.20.0 → HEAD](https://github.com/xfce-mirror/thunar/compare/thunar-4.20.0...HEAD)
 
@@ -2811,3 +2813,4 @@
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>dependency</code></sub>
 - [ ] [<code>Revert "compositor: Initialize repaint regions before opaque culling"</code>](https://github.com/xfce-mirror/xfwm4/commit/806d407e1c5e4139baea9a6a6fdbfbfaa3e5fa0c)
+- [ ] [<code>workspace-settings: Handle WORKSPACE_NAMES_PROP reset gracefully</code>](https://github.com/xfce-mirror/xfwm4/commit/271ad9aec2cac13e71bd7d3fea7ef2abecf9237f)
