@@ -549,6 +549,13 @@
 - [ ] [<code>Make heatmap weekday labels translatable (#2881)</code>](https://github.com/alainm23/planify/commit/0ef1aaabc02b98c66486461a0bf6072f282ab5dd)
   - <sub>Keywords: <code>bin</code></sub>
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/ec3aedc791efcffed91ed29c407157e3a31e7fe0)
+- [ ] [<code>remove comments (#2882)</code>](https://github.com/alainm23/planify/commit/ef10f4bae551ae56e3a6390bd8fe2eebad2cc33d)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/0269036b98d9d09243364b3cbfb2d2161e408c55)
+- [ ] [<code>update release (#2883)</code>](https://github.com/alainm23/planify/commit/01221b9554741345149ec7776b5c41606f549905)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/6f8822af30865404182b0e5a64f5ecdfefe42063)
+- [ ] [<code>remove comments (#2884)</code>](https://github.com/alainm23/planify/commit/fc1b7d96c08645bc3fb6c205cb8d2dc2c7b704c9)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/7b0b1d3f79450189fcbdff2e1de8e1b2cd0fc2a3)
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.4 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.4...HEAD)
 
