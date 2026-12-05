@@ -556,6 +556,7 @@
 - [ ] [<code>remove comments (#2884)</code>](https://github.com/alainm23/planify/commit/fc1b7d96c08645bc3fb6c205cb8d2dc2c7b704c9)
   - <sub>Keywords: <code>bin</code></sub>
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/7b0b1d3f79450189fcbdff2e1de8e1b2cd0fc2a3)
+- [ ] [<code>remove comments (#2886)</code>](https://github.com/alainm23/planify/commit/b7d7c46b05855c7b0a248fad15225f160ef1a8d5)
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.4 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.4...HEAD)
 
