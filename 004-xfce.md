@@ -700,6 +700,9 @@
 - [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/libxfce4windowing/commit/8a0632e21b7cc6a65846d4e9aa064a7f45404e59)
 - [ ] [<code>Use v2 of xfce-foreign-toplevel-management-v1</code>](https://github.com/xfce-mirror/libxfce4windowing/commit/5103f2f9e0fcb11f0af875646f21477ad614389e)
 - [ ] [<code>cppcheck: Remove duplicated cfg entries</code>](https://github.com/xfce-mirror/libxfce4windowing/commit/c480e65632c36c07e5037ed936bb7467406b55df)
+- [ ] [<code>Add missing XfwWorkspaceGroup:capabilities gobject property</code>](https://github.com/xfce-mirror/libxfce4windowing/commit/3dbd4effcadb1229179a304d1cd85fa4772fd9b8)
+- [ ] [<code>On workspace create, provide a default name if NULL was passed</code>](https://github.com/xfce-mirror/libxfce4windowing/commit/55131c4d9c6566ca2538aa13c2806d4f548c5fa7)
+- [ ] [<code>Call commit on the workspace manager when creating a workspace</code>](https://github.com/xfce-mirror/libxfce4windowing/commit/86a703520eb509dd9ec9947e76fbf85a77b05cf6)
 
 #### [thunar](https://github.com/xfce-mirror/thunar): [thunar-4.20.0 → HEAD](https://github.com/xfce-mirror/thunar/compare/thunar-4.20.0...HEAD)
 
@@ -1832,6 +1835,9 @@
 - [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/xfce4-panel/commit/039fb45aee1214d15ca4edf24d8d94a0879f9b7f)
 - [ ] [<code>applicationsmenu: Show tooltip only when the title is hidden</code>](https://github.com/xfce-mirror/xfce4-panel/commit/6b4d79d3fbb1ee6256d3d4b638899f744cd70de1)
 - [ ] [<code>actions: Check capabilities every time the menu is shown</code>](https://github.com/xfce-mirror/xfce4-panel/commit/4e3325f6095c3285d8f063e7ea3b4b0c34a465c9)
+- [ ] [<code>wayland: tasklist: Enable workspace related properties in xfwl4</code>](https://github.com/xfce-mirror/xfce4-panel/commit/38347a2e8c786f984336820509e40c694689f3bc)
+- [ ] [<code>wayland: pager: Show workspace settings in xfwl4</code>](https://github.com/xfce-mirror/xfce4-panel/commit/ca99315a771e142e85ce17117ccbbc24c7126674)
+- [ ] [<code>wayland: windowmenu: Enable workspace related properties in xfwl4</code>](https://github.com/xfce-mirror/xfce4-panel/commit/3d66e0b2f2d6ea098f61bd5a5585afd35c842c9f)
 
 #### [xfce4-power-manager](https://github.com/xfce-mirror/xfce4-power-manager): [xfce4-power-manager-4.20.0 → HEAD](https://github.com/xfce-mirror/xfce4-power-manager/compare/xfce4-power-manager-4.20.0...HEAD)
 
@@ -2752,6 +2758,13 @@
 - [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/xfdesktop/commit/a5b5d749ea3e3cda49fb67fd1d5cf57b591d3b9d)
 - [ ] [<code>Remove unused unconditional `gdkx.h` include in `windowlist.c`</code>](https://github.com/xfce-mirror/xfdesktop/commit/04302d8fd670a33663dc14299fcdc6ffe002f1ab)
 - [ ] [<code>Fix dropping images on the desktop on Wayland</code>](https://github.com/xfce-mirror/xfdesktop/commit/fddc49faa600776730dba2da25c98d80887c06bb)
+- [ ] [<code>Wayland: preserve icon positions at startup</code>](https://github.com/xfce-mirror/xfdesktop/commit/883afd41eec93c049141a1adb72eb812cab2de4e)
+- [ ] [<code>Fix thumbnail large size support test</code>](https://github.com/xfce-mirror/xfdesktop/commit/4be7bf0815408aa27e8c4c56816b4be46c6a4539)
+- [ ] [<code>Fix icons dropped on an empty spot landing in the wrong column</code>](https://github.com/xfce-mirror/xfdesktop/commit/92f18bc00b3cc7834cae7a951d856b894431de32)
+- [ ] [<code>Fix drops on the desktop doing nothing on Wayland</code>](https://github.com/xfce-mirror/xfdesktop/commit/36fc6abef16ce78dd3273a7224f67b7bfe0cdb26)
+- [ ] [<code>When assigning a monitor to a config, remove it from other configs</code>](https://github.com/xfce-mirror/xfdesktop/commit/294cae08553af0f49632e84b85d8771a0d780683)
+- [ ] [<code>Update geometry and display name when assigning monitor config</code>](https://github.com/xfce-mirror/xfdesktop/commit/4f4f1fe116869effcd99192d90caaedcf66b42f9)
+- [ ] [<code>Avoid multiple config chooser dialogs & guard against stale monitors</code>](https://github.com/xfce-mirror/xfdesktop/commit/d54df16bb5f15cbd88d64a2c9cc71960ca9cd3ae)
 
 #### [xfwm4](https://github.com/xfce-mirror/xfwm4): [xfwm4-4.20.0 → HEAD](https://github.com/xfce-mirror/xfwm4/compare/xfwm4-4.20.0...HEAD)
 
