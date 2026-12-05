@@ -64,7 +64,14 @@
 - [ ] [<code>st-widget.c: Don't allow adding/removing "" style class</code>](https://github.com/linuxmint/cinnamon/commit/16516b6d4ca943d0f936b3faf48a8af734bafad3)
 - [ ] [<code>st-theme-node: Disconnect from StTheme by handler id. (#14159)</code>](https://github.com/linuxmint/cinnamon/commit/7e58dc04489b099fab54663cadd92bd509daadc9)
 - [ ] [<code>popupDialog.js: Round the position when centering on the monitor</code>](https://github.com/linuxmint/cinnamon/commit/670c678c9e2720ac2721008a202021eab7ef4993)
+- [ ] [<code>themes: Update thumb for unknown themes</code>](https://github.com/linuxmint/cinnamon/commit/86f831a56e8f0bba2c3ee83d29168ebb2b1c2885)
+  - <sub>Keywords: <code>usr</code></sub>
+- [ ] [<code>appimage: Use the AppImage's own icon and name</code>](https://github.com/linuxmint/cinnamon/commit/e80f46580a18da1b7cc4aeaee4234e2929744042)
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>appimage: Use a separate window group</code>](https://github.com/linuxmint/cinnamon/commit/dc434950831fc0f7822851a54afa8b1d03653ca8)
+- [ ] [<code>network applet: don't list each VPN twice after a VPN switch (#14123)</code>](https://github.com/linuxmint/cinnamon/commit/b69eb013f08be718b7a95862d42d6cf1371f4e0d)
   - <sub>Tags: <code>master.lmde7</code> <code>master.mint27</code></sub>
+  - <sub>Keywords: <code>usr</code></sub>
 
 #### [cinnamon-control-center](https://github.com/linuxmint/cinnamon-control-center): [refs/tags/6.8.1 → HEAD](https://github.com/linuxmint/cinnamon-control-center/compare/refs/tags/6.8.1...HEAD)
 
@@ -116,6 +123,9 @@
 
 #### [mint-themes](https://github.com/linuxmint/mint-themes): [2.4.6 → HEAD](https://github.com/linuxmint/mint-themes/compare/2.4.6...HEAD)
 
+- [ ] [<code>cinnamon panel_bg: Don't apply the same color mix for Orange</code>](https://github.com/linuxmint/mint-themes/commit/103bf427a819d17242a603e92d8794be7f124f00)
+- [ ] [<code>2.4.7</code>](https://github.com/linuxmint/mint-themes/commit/b68a8b91459814cc742244ade38aff02c2db3de0)
+  - <sub>Tags: <code>2.4.7</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
 #### [mint-x-icons](https://github.com/linuxmint/mint-x-icons): [1.8.1 → HEAD](https://github.com/linuxmint/mint-x-icons/compare/1.8.1...HEAD)
 
@@ -238,6 +248,8 @@
 #### [xapp](https://github.com/linuxmint/xapp): [3.4.3 → HEAD](https://github.com/linuxmint/xapp/compare/3.4.3...HEAD)
 
 - [ ] [<code>xapp-icon-chooser-dialog.c: Hide the dialog on response</code>](https://github.com/linuxmint/xapp/commit/702292ac043781f73cf3468adafe65c9ad873e3c)
+- [ ] [<code>status-icon-monitor: Don't create a second object manager for a name</code>](https://github.com/linuxmint/xapp/commit/8f740cf5a22261ba99f81092f0b2f7a74e67ea9b)
+- [ ] [<code>status-icon: Only reference the object manager when exporting</code>](https://github.com/linuxmint/xapp/commit/bc3129088622f06206faf5196275f143ba095a47)
   - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
 #### [xreader](https://github.com/linuxmint/xreader): [4.6.12 → HEAD](https://github.com/linuxmint/xreader/compare/4.6.12...HEAD)
