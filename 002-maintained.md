@@ -512,38 +512,8 @@
 
 - [ ] [<code>README: DRY supported table</code>](https://github.com/pantheon-tweaks/pantheon-tweaks/commit/e0097ab84be58964ffe40f14956b4eeea24e67c9)
 
-#### [planify](https://github.com/alainm23/planify): [refs/tags/v4.21.1 → HEAD](https://github.com/alainm23/planify/compare/refs/tags/v4.21.1...HEAD)
+#### [planify](https://github.com/alainm23/planify): [refs/tags/v4.21.2 → HEAD](https://github.com/alainm23/planify/compare/refs/tags/v4.21.2...HEAD)
 
-- [ ] [<code>Translations update from Hosted Weblate (#2823)</code>](https://github.com/alainm23/planify/commit/1d763a980a14d7b2111a2eff76d1e8d3014d42cb)
-- [ ] [<code>Translations update from Hosted Weblate (#2853)</code>](https://github.com/alainm23/planify/commit/7b4b1f9c8ac2557d9a1e89a5df38aebe1abb05da)
-  - <sub>Keywords: <code>command</code></sub>
-- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/d3cd77f01b4da009e78fd0822cc05b4b0c76a1f2)
-- [ ] [<code>test: integrate complete cross-feature memory regression coverage (#2777)</code>](https://github.com/alainm23/planify/commit/4f8fbb6e134452bd4d7aefaf0680f047daf19011)
-- [ ] [<code>caldav: Every WebDAV Server should support MOVE according to RFC (#2866)</code>](https://github.com/alainm23/planify/commit/d8f5dd25151d2ead0f71b3ee1da0af9bb98d5df8)
-- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/24c0982f3ca79e7c21d8aa791e38bfd8f1cdbbc4)
-- [ ] [<code>fix: loading animation stuck for etag sync (#2867)</code>](https://github.com/alainm23/planify/commit/0a84639047197f63fd4edfa7c96925b6ed2e5a26)
-- [ ] [<code>remove comments (#2865)</code>](https://github.com/alainm23/planify/commit/b91a2df57e66a0e88eff3d9cae7b9ba125d71584)
-  - <sub>Keywords: <code>bin</code></sub>
-- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/94353d38d25d062f1f81d68d7cb7c4cba38e1985)
-- [ ] [<code>remove comments (#2868)</code>](https://github.com/alainm23/planify/commit/386629bbee523385712404bf54189600d5f3c528)
-  - <sub>Files: <code>meson_options.txt</code></sub>
-  - <sub>Keywords: <code>bin</code></sub>
-- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/dbe07eb3996b1cd64c047c7826b9b33ba47588b5)
-- [ ] [<code>Google Tasks: reorder, nest and move tasks (#2869)</code>](https://github.com/alainm23/planify/commit/7aaf7d305852321b6a8ab0589b3d577a8adb8149)
-  - <sub>Keywords: <code>bin</code></sub>
-- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/c53c5762968f4d4ad359135fe66b2103f8eb77aa)
-- [ ] [<code>Google Tasks: create, rename and delete task lists (#2870)</code>](https://github.com/alainm23/planify/commit/5dc02a3331e89e47bdcb3e7c1e450c81ff7cae30)
-  - <sub>Keywords: <code>bin</code></sub>
-- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/9649b37f4eb4f27dc86550345d92e4c8ac30386e)
-- [ ] [<code>remove comments (#2871)</code>](https://github.com/alainm23/planify/commit/b7e348e3f3d65ab95a00359a1d74692552d02182)
-  - <sub>Files: <code>meson_options.txt</code></sub>
-- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/839063a8d094ce1c71bb3f7f3fa2aaac39c675d5)
-- [ ] [<code>Fix recurring reminders firing again and skipping occurrences (#2875)</code>](https://github.com/alainm23/planify/commit/b160e5db8feabb01a2ed138026e39debcc2910ad)
-- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/f2d3179deb0bb26f4b50ffdd9152e0093b2620eb)
-- [ ] [<code>Planify 4.21.2 fixes reminders on recurring Todoist tasks and project creation on some CalDAV servers. (#2879)</code>](https://github.com/alainm23/planify/commit/ea3a6e61ce9783f768ba007f1b664e82064b171b)
-  - <sub>Files: <code>meson.build</code></sub>
-- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/2ffeceaedc5405551ecb496f72353026dbfe6bc8)
-  - <sub>Tags: <code>v4.21.2</code></sub>
 - [ ] [<code>Place duplicated tasks by the new task position setting (#2880)</code>](https://github.com/alainm23/planify/commit/3e105425bdcec403499568fb1bdcf07e09280577)
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/809c44df9811acc4fe1c4694a8fe2af1bf450848)
 - [ ] [<code>Make heatmap weekday labels translatable (#2881)</code>](https://github.com/alainm23/planify/commit/0ef1aaabc02b98c66486461a0bf6072f282ab5dd)
