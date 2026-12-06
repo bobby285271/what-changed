@@ -70,6 +70,8 @@
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>appimage: Use a separate window group</code>](https://github.com/linuxmint/cinnamon/commit/dc434950831fc0f7822851a54afa8b1d03653ca8)
 - [ ] [<code>network applet: don't list each VPN twice after a VPN switch (#14123)</code>](https://github.com/linuxmint/cinnamon/commit/b69eb013f08be718b7a95862d42d6cf1371f4e0d)
+  - <sub>Keywords: <code>usr</code></sub>
+- [ ] [<code>gwl: Don't re-add a window the tracker has dropped</code>](https://github.com/linuxmint/cinnamon/commit/66041debd88a38ea9c2411ebb7966bf8b8abae60)
   - <sub>Tags: <code>master.lmde7</code> <code>master.mint27</code></sub>
   - <sub>Keywords: <code>usr</code></sub>
 
@@ -117,6 +119,7 @@
   - <sub>Keywords: <code>usr</code></sub>
 - [ ] [<code>Update user-desktop-symbolic to look like XSI</code>](https://github.com/linuxmint/mint-l-icons/commit/a3bafe6e8d1cec9d1704b41dc4134812a42bb81b)
   - <sub>Keywords: <code>usr</code></sub>
+- [ ] [<code>1.8.7</code>](https://github.com/linuxmint/mint-l-icons/commit/c06125642fcd2286fa3c08c8576e9c12a045a4cf)
 
 #### [mint-l-theme](https://github.com/linuxmint/mint-l-theme): [refs/tags/2.0.11 → HEAD](https://github.com/linuxmint/mint-l-theme/compare/refs/tags/2.0.11...HEAD)
 
@@ -125,7 +128,10 @@
 
 - [ ] [<code>cinnamon panel_bg: Don't apply the same color mix for Orange</code>](https://github.com/linuxmint/mint-themes/commit/103bf427a819d17242a603e92d8794be7f124f00)
 - [ ] [<code>2.4.7</code>](https://github.com/linuxmint/mint-themes/commit/b68a8b91459814cc742244ade38aff02c2db3de0)
-  - <sub>Tags: <code>2.4.7</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
+  - <sub>Tags: <code>2.4.7</code></sub>
+- [ ] [<code>dialogs: Fix bottom corners</code>](https://github.com/linuxmint/mint-themes/commit/81464528476962ef963acf83c46f6d1741930897)
+- [ ] [<code>2.4.8</code>](https://github.com/linuxmint/mint-themes/commit/168c6f99aa9eaa0f7cfeca3d20bb2a1c4ec53c04)
+  - <sub>Tags: <code>2.4.8</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
 #### [mint-x-icons](https://github.com/linuxmint/mint-x-icons): [1.8.1 → HEAD](https://github.com/linuxmint/mint-x-icons/compare/1.8.1...HEAD)
 
@@ -135,6 +141,8 @@
   - <sub>Keywords: <code>usr</code></sub>
 - [ ] [<code>Update user-desktop-symbolic to look like XSI</code>](https://github.com/linuxmint/mint-x-icons/commit/6e361f43a74bb3f4ed1ef9c948021321dbde3e0f)
   - <sub>Keywords: <code>usr</code></sub>
+- [ ] [<code>1.8.2</code>](https://github.com/linuxmint/mint-x-icons/commit/c37445a7b79fb818d2c1dfa2e24baac6a472c039)
+  - <sub>Tags: <code>1.8.2</code></sub>
 
 #### [mint-y-icons](https://github.com/linuxmint/mint-y-icons): [1.9.8 → HEAD](https://github.com/linuxmint/mint-y-icons/compare/1.9.8...HEAD)
 
@@ -144,6 +152,8 @@
   - <sub>Keywords: <code>usr</code></sub>
 - [ ] [<code>Update user-desktop-symbolic to look like XSI</code>](https://github.com/linuxmint/mint-y-icons/commit/9d8e85052df5f8d61731de28633b5c03c64bfae6)
   - <sub>Keywords: <code>usr</code></sub>
+- [ ] [<code>1.9.9</code>](https://github.com/linuxmint/mint-y-icons/commit/fa18e7d92fd86a2b002d433018e86584d3f2e76f)
+  - <sub>Tags: <code>1.9.9</code></sub>
 
 #### [muffin](https://github.com/linuxmint/muffin): [6.8.6 → HEAD](https://github.com/linuxmint/muffin/compare/6.8.6...HEAD)
 
@@ -157,6 +167,7 @@
 - [ ] [<code>meta-wayland-subsurface.c: Apply nested cached state on set_desync</code>](https://github.com/linuxmint/muffin/commit/72b74f60b135f4d55c10ac1d45d9381436f49b4b)
 - [ ] [<code>meta-cursor-renderer-native.c: Allocate HW cursor buffers at the DRM</code>](https://github.com/linuxmint/muffin/commit/81826267c853bceef8b8a32ac802e913d45b51df)
 - [ ] [<code>xwayland: Terminate Xwayland on shutdown</code>](https://github.com/linuxmint/muffin/commit/20bb5cd40e0323f3268330150652df402292e693)
+- [ ] [<code>meta-wayland-pointer: Don't silently update the pointer actor on repick</code>](https://github.com/linuxmint/muffin/commit/1a8b8f6df31cf275f52f932adc4113954176442c)
   - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
 #### [nemo](https://github.com/linuxmint/nemo): [6.8.5 → HEAD](https://github.com/linuxmint/nemo/compare/6.8.5...HEAD)
@@ -171,6 +182,9 @@
 - [ ] [<code>nemo-icon-canvas-item.c: Highlight the same match that was ranked</code>](https://github.com/linuxmint/nemo/commit/531f9d7d2e409d03c95a2d393f04580808d69111)
 - [ ] [<code>mime-actions: Only add the opened image to recent files</code>](https://github.com/linuxmint/nemo/commit/053f9580f7dc5b3e00583a841d5e351dcb3b1077)
 - [ ] [<code>icon-container: Stop desktop rubberbanding interfering with touch gestures</code>](https://github.com/linuxmint/nemo/commit/fe190fc7c5c0ceeb769c1f145222e24f1ab05ad1)
+- [ ] [<code>icon-dnd: Fix the drag icon hotspot on HiDPI</code>](https://github.com/linuxmint/nemo/commit/3387d333006ea16c42496c03c253b7c24eff9e48)
+- [ ] [<code>icon-view-container: Snap to the nearest grid position</code>](https://github.com/linuxmint/nemo/commit/1253f324c771c5ed10e85de214550031089d26c1)
+- [ ] [<code>eel-editable-label.c: Use symbolic icons for the editable's menu.</code>](https://github.com/linuxmint/nemo/commit/093a3d31abb5595b19bc9229da593222e436a4d8)
   - <sub>Tags: <code>master.mint27</code></sub>
 
 #### [nemo-emblems](https://github.com/linuxmint/nemo-extensions): [6.8.1 → HEAD](https://github.com/linuxmint/nemo-extensions/compare/6.8.1...HEAD)
