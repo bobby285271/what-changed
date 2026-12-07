@@ -205,6 +205,7 @@
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>dependency</code></sub>
 - [ ] [<code>Flatpak: Port to libical v4 (#1096)</code>](https://github.com/elementary/mail/commit/bccf78bf76c59ebbce03f6b64f0c77caedf7e5cd)
+- [ ] [<code>Metainfo: add 8.0.2 (#1105)</code>](https://github.com/elementary/mail/commit/714236ff2d60c973cffe74f6af63b5e045bafbc3)
 
 #### [pantheon.elementary-maps](https://github.com/elementary/maps): [9.0.0 → HEAD](https://github.com/elementary/maps/compare/9.0.0...HEAD)
 
@@ -398,6 +399,7 @@
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>bin</code> <code>dependency</code></sub>
 - [ ] [<code>libshumate: Update libshumate-1.7.0.tar.xz to 1.7.1</code>](https://github.com/elementary/tasks/commit/eb9b18b405a184214ce15532b9f004e5b5403e66)
+- [ ] [<code>Metainfo: Update for 8.0.0 (#439)</code>](https://github.com/elementary/tasks/commit/bec07ce58c035f7276ba2ba525a4aeb74a6b3943)
 
 #### [pantheon.elementary-terminal](https://github.com/elementary/terminal): [refs/tags/8.1.0 → HEAD](https://github.com/elementary/terminal/compare/refs/tags/8.1.0...HEAD)
 
@@ -458,6 +460,7 @@
 - [ ] [<code>Styles/SettingsSidebar: strip margin from headerlabel in row (#401)</code>](https://github.com/elementary/switchboard/commit/e0a532f4ee1a7d9a0afeff9c1730a85d26d53f42)
 - [ ] [<code>SettingsPage.scss: modernize (#403)</code>](https://github.com/elementary/switchboard/commit/935bde19ed0a73b41a159508ac9b66c029b2a8df)
 - [ ] [<code>SettingsSidebarRow: use Granite.HeaderLabel (#409)</code>](https://github.com/elementary/switchboard/commit/f38c6b600fe7c713e22c81746d7996642353b636)
+- [ ] [<code>Metainfo: add 9.0.0 (#411)</code>](https://github.com/elementary/switchboard/commit/1bfd4e08cfa835afb0632e150e0bb0898726bb56)
 ## apps/switchboard-plugs
 
 #### [pantheon.switchboard-plug-about](https://github.com/elementary/settings-system): [refs/tags/8.2.3 → HEAD](https://github.com/elementary/settings-system/compare/refs/tags/8.2.3...HEAD)
@@ -501,6 +504,7 @@
 - [ ] [<code>Animate location icon (#142)</code>](https://github.com/elementary/switchboard-plug-datetime/commit/5b7c4e1aa29a033d4761c029ac5861e2fd64a6e8)
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>bin</code> <code>dependency</code></sub>
+- [ ] [<code>Metainfo: add 9.0.0 (#143)</code>](https://github.com/elementary/switchboard-plug-datetime/commit/983d98dd6ce272048eb0bdff2a8a36fec480c7ed)
 
 #### [pantheon.switchboard-plug-display](https://github.com/elementary/settings-display): [8.0.3 → HEAD](https://github.com/elementary/settings-display/compare/8.0.3...HEAD)
 
@@ -592,6 +596,7 @@
 - [ ] [<code>BatteryBox: Update RDNN of Power Panel (#295)</code>](https://github.com/elementary/settings-power/commit/9ba729c5f0bba621972e7988ed8a532a2c3c7c5f)
 - [ ] [<code>Icons: update for GTK 4.22 (#298)</code>](https://github.com/elementary/settings-power/commit/0c37ddfe683241bdbe43ad84ff73a5cd19f3587e)
 - [ ] [<code>Actions: Update gettext-template (#299)</code>](https://github.com/elementary/settings-power/commit/0e19f2b738e1c709f6008ac66273423a59a0ff70)
+- [ ] [<code>Metainfo: add 9.0.0 (#302)</code>](https://github.com/elementary/settings-power/commit/b59f596c61bb82ecaadfffbf48247d313c9182a6)
 
 #### [pantheon.switchboard-plug-printers](https://github.com/elementary/settings-printers): [refs/tags/8.0.2 → HEAD](https://github.com/elementary/settings-printers/compare/refs/tags/8.0.2...HEAD)
 
@@ -605,6 +610,7 @@
 - [ ] [<code>GResource icons (#195)</code>](https://github.com/elementary/settings-security-privacy/commit/9fd8f273a46c51ca6bdc16df1989469b459ed841)
 - [ ] [<code>Remove polkit-1 from deps (#197)</code>](https://github.com/elementary/settings-security-privacy/commit/388db07de13ab3a5e094a656f52bdde49ad3d282)
 - [ ] [<code>Bump actions/checkout from 6 to 7 (#200)</code>](https://github.com/elementary/settings-security-privacy/commit/1b6faa71fdb9dbf259ce0740bb9650ed25591b51)
+- [ ] [<code>Metainfo: add 8.0.3 (#202)</code>](https://github.com/elementary/settings-security-privacy/commit/4b297f836a9816556e18e626be82fd362e52a7f1)
 
 #### [pantheon.switchboard-plug-sharing](https://github.com/elementary/settings-sharing): [refs/tags/8.0.3 → HEAD](https://github.com/elementary/settings-sharing/compare/refs/tags/8.0.3...HEAD)
 
@@ -1573,6 +1579,7 @@
 - [ ] [<code>Port to GTK4 (#29)</code>](https://github.com/elementary/bluetooth-daemon/commit/50e94329792a4be23d118d3c2289c3ffeb3ff9fa)
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>Metainfo: add 8.0.0 (#55)</code>](https://github.com/elementary/bluetooth-daemon/commit/b4f676ff428707ee831d29ea2a32d8ea90b013dd)
 
 #### [pantheon.elementary-capnet-assist](https://github.com/elementary/capnet-assist): [9.0.0 → HEAD](https://github.com/elementary/capnet-assist/compare/9.0.0...HEAD)
 
@@ -1631,6 +1638,7 @@
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>Update check: Remove AC power condition (#253)</code>](https://github.com/elementary/settings-daemon/commit/c7873e24f4e0da8d5c9f814e7ce579a92cd5fdd9)
 - [ ] [<code>AccentColorManager: respect non-elementary GTK themes (#254)</code>](https://github.com/elementary/settings-daemon/commit/dc993d93cde633ba43e0df5f09f08b802426b030)
+- [ ] [<code>Metainfo: Add 9.0.0 (#255)</code>](https://github.com/elementary/settings-daemon/commit/e614284b1ffb2cd610de27a1d5f907622038f204)
 
 #### [pantheon.pantheon-agent-geoclue2](https://github.com/elementary/pantheon-agent-geoclue2): [1.0.6 → HEAD](https://github.com/elementary/pantheon-agent-geoclue2/compare/1.0.6...HEAD)
 
