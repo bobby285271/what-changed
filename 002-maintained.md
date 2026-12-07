@@ -527,6 +527,17 @@
   - <sub>Keywords: <code>bin</code></sub>
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/7b0b1d3f79450189fcbdff2e1de8e1b2cd0fc2a3)
 - [ ] [<code>remove comments (#2886)</code>](https://github.com/alainm23/planify/commit/b7d7c46b05855c7b0a248fad15225f160ef1a8d5)
+- [ ] [<code>Filters: exclude labels in Filter by Labels (#2887)</code>](https://github.com/alainm23/planify/commit/5f95e54ba9d2f359682d1f6fe7c587a186757b37)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/3e633adc657cb440a9a8e712d2087c87c952ad21)
+- [ ] [<code>remove comments (#2894)</code>](https://github.com/alainm23/planify/commit/c18d1ace9f67b2c4f57c0ae8481b55e0497f3d51)
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Fix reminders not showing after the computer wakes up (#2895)</code>](https://github.com/alainm23/planify/commit/e60f24aaf011d26b850b6729a433943ec53d5f33)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/8eda66e2f6dc778c1c7f14b31cee4c2af114ccd9)
+- [ ] [<code>remove comments (#2896)</code>](https://github.com/alainm23/planify/commit/c65df4924c1ae20248ffe71f0452648abefe493e)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/a421328052f72b503fbb92a1f817e78e19db37fd)
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.4 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.4...HEAD)
 
