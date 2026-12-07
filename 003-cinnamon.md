@@ -79,12 +79,20 @@
 - [ ] [<code>cinnamon-looking-glass: Don't lose the startup id when launched again</code>](https://github.com/linuxmint/cinnamon/commit/5b96c9d95b64eedb9170cdfa78a8529044f4ab1e)
   - <sub>Tags: <code>master.lmde7</code> <code>master.mint27</code></sub>
   - <sub>Keywords: <code>usr</code></sub>
+- [ ] [<code>6.8.5</code>](https://github.com/linuxmint/cinnamon/commit/20405194376f32b538914bb66d90683e926d66ea)
+  - <sub>Tags: <code>6.8.5</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>bin</code></sub>
 
 #### [cinnamon-control-center](https://github.com/linuxmint/cinnamon-control-center): [refs/tags/6.8.1 → HEAD](https://github.com/linuxmint/cinnamon-control-center/compare/refs/tags/6.8.1...HEAD)
 
 
 #### [cinnamon-desktop](https://github.com/linuxmint/cinnamon-desktop): [refs/tags/6.8.1 → HEAD](https://github.com/linuxmint/cinnamon-desktop/compare/refs/tags/6.8.1...HEAD)
 
+- [ ] [<code>gnome-desktop-utils.c: Don't take an inherited SUDO_UID/PKEXEC_UID as</code>](https://github.com/linuxmint/cinnamon-desktop/commit/7e4502e135a1eb5599cd3cfb6befddad2f28f392)
+- [ ] [<code>6.8.2</code>](https://github.com/linuxmint/cinnamon-desktop/commit/e97a4d9fd9efc0a579f6afe5ac73f4b4391a2895)
+  - <sub>Tags: <code>6.8.2</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [cinnamon-menus](https://github.com/linuxmint/cinnamon-menus): [refs/tags/6.8.0 → HEAD](https://github.com/linuxmint/cinnamon-menus/compare/refs/tags/6.8.0...HEAD)
 
@@ -94,7 +102,9 @@
 - [ ] [<code>Update bug report template to refer to Cinnamon for 6.8.</code>](https://github.com/linuxmint/cinnamon-screensaver/commit/297881d4c68a92efb31a1eb5d9d1f72503c56726)
 - [ ] [<code>Fix bug report title</code>](https://github.com/linuxmint/cinnamon-screensaver/commit/46945e405a207e2a174a0ef3022031eb7502e5ee)
 - [ ] [<code>pam-helper: exit when cancelled before or during a PAM conversation (#530)</code>](https://github.com/linuxmint/cinnamon-screensaver/commit/b7bf27fd369120e4e054406e944cd0625d0e8a0a)
-  - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
+- [ ] [<code>6.8.2</code>](https://github.com/linuxmint/cinnamon-screensaver/commit/057877d8d3791983dba240076e89073ad104a0da)
+  - <sub>Tags: <code>6.8.2</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [cinnamon-session](https://github.com/linuxmint/cinnamon-session): [refs/tags/6.8.0 → HEAD](https://github.com/linuxmint/cinnamon-session/compare/refs/tags/6.8.0...HEAD)
 
@@ -103,7 +113,9 @@
 
 - [ ] [<code>csd-media-keys-manager.c: Fix touchpad toggle when no mouse is present (#484)</code>](https://github.com/linuxmint/cinnamon-settings-daemon/commit/fdcc00809acc240b72b01556f9e3ac18ab87e8f7)
 - [ ] [<code>power: Re-check lid and idle policy when the battery state changes</code>](https://github.com/linuxmint/cinnamon-settings-daemon/commit/eaa91c3010bafe44c9cdf9e5e3a83da8b403a908)
-  - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
+- [ ] [<code>6.8.3</code>](https://github.com/linuxmint/cinnamon-settings-daemon/commit/8e4d2a65a86230e3e27ab2d6d4bdb505e6587466)
+  - <sub>Tags: <code>6.8.3</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [cinnamon-translations](https://github.com/linuxmint/cinnamon-translations): [refs/tags/6.8.2 → HEAD](https://github.com/linuxmint/cinnamon-translations/compare/refs/tags/6.8.2...HEAD)
 
@@ -130,6 +142,11 @@
 #### [mint-l-theme](https://github.com/linuxmint/mint-l-theme): [refs/tags/2.0.11 → HEAD](https://github.com/linuxmint/mint-l-theme/compare/refs/tags/2.0.11...HEAD)
 
 - [ ] [<code>Gtk3: Add theme_unfocused_selected_bg|fg_color</code>](https://github.com/linuxmint/mint-l-theme/commit/50756cfe2b1551cfe42b224f9dcf48a4a383c14b)
+- [ ] [<code>2.0.12</code>](https://github.com/linuxmint/mint-l-theme/commit/f575abd23061213a5506010722264bb81ef88a6e)
+  - <sub>Tags: <code>2.0.12</code></sub>
+- [ ] [<code>Fix dim-label, popover etc.. in headerbar</code>](https://github.com/linuxmint/mint-l-theme/commit/7ea42949fd4fc24489a50a0e793ba4524576989e)
+- [ ] [<code>2.0.13</code>](https://github.com/linuxmint/mint-l-theme/commit/b2b07b1e8ce8bbe197f7535803f3a5c3337a5654)
+  - <sub>Tags: <code>2.0.13</code></sub>
 
 #### [mint-themes](https://github.com/linuxmint/mint-themes): [2.4.6 → HEAD](https://github.com/linuxmint/mint-themes/compare/2.4.6...HEAD)
 
@@ -140,7 +157,8 @@
 - [ ] [<code>2.4.8</code>](https://github.com/linuxmint/mint-themes/commit/168c6f99aa9eaa0f7cfeca3d20bb2a1c4ec53c04)
   - <sub>Tags: <code>2.4.8</code></sub>
 - [ ] [<code>Mint-Y/gtk3: Add theme_unfocused_selected_bg|fg_color</code>](https://github.com/linuxmint/mint-themes/commit/a8163614b532b54e196f5b78bc5ca14badcf62ef)
-  - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
+- [ ] [<code>2.4.9</code>](https://github.com/linuxmint/mint-themes/commit/7e627dc0fab7cd5473c26fe8bf89cd2fac9db6b8)
+  - <sub>Tags: <code>2.4.9</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
 #### [mint-x-icons](https://github.com/linuxmint/mint-x-icons): [1.8.1 → HEAD](https://github.com/linuxmint/mint-x-icons/compare/1.8.1...HEAD)
 
@@ -178,7 +196,9 @@
 - [ ] [<code>xwayland: Terminate Xwayland on shutdown</code>](https://github.com/linuxmint/muffin/commit/20bb5cd40e0323f3268330150652df402292e693)
 - [ ] [<code>meta-wayland-pointer: Don't silently update the pointer actor on repick</code>](https://github.com/linuxmint/muffin/commit/1a8b8f6df31cf275f52f932adc4113954176442c)
 - [ ] [<code>sound-player: Don't gate sounds on the event-sounds key</code>](https://github.com/linuxmint/muffin/commit/d122caf0df8ad0c1c0b3370dfcdd8f09facaa013)
-  - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
+- [ ] [<code>6.8.7</code>](https://github.com/linuxmint/muffin/commit/e2b93260f11c27c4e876a3d6050291dd6fd25128)
+  - <sub>Tags: <code>6.8.7</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [nemo](https://github.com/linuxmint/nemo): [6.8.5 → HEAD](https://github.com/linuxmint/nemo/compare/6.8.5...HEAD)
 
@@ -195,7 +215,9 @@
 - [ ] [<code>icon-dnd: Fix the drag icon hotspot on HiDPI</code>](https://github.com/linuxmint/nemo/commit/3387d333006ea16c42496c03c253b7c24eff9e48)
 - [ ] [<code>icon-view-container: Snap to the nearest grid position</code>](https://github.com/linuxmint/nemo/commit/1253f324c771c5ed10e85de214550031089d26c1)
 - [ ] [<code>eel-editable-label.c: Use symbolic icons for the editable's menu.</code>](https://github.com/linuxmint/nemo/commit/093a3d31abb5595b19bc9229da593222e436a4d8)
-  - <sub>Tags: <code>master.mint27</code></sub>
+- [ ] [<code>6.8.6</code>](https://github.com/linuxmint/nemo/commit/6bb23eaa66f51a6dbc1d38b27e8dcde963a5e704)
+  - <sub>Tags: <code>6.8.6</code> <code>master.mint27</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [nemo-emblems](https://github.com/linuxmint/nemo-extensions): [6.8.1 → HEAD](https://github.com/linuxmint/nemo-extensions/compare/6.8.1...HEAD)
 
@@ -208,6 +230,9 @@
 - [ ] [<code>nemo-preview: Avoid a multi-second startup delay with hybrid graphics</code>](https://github.com/linuxmint/nemo-extensions/commit/7bc98b6bd7413721765995f8b3683237944ec850)
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>6.8.2</code>](https://github.com/linuxmint/nemo-extensions/commit/e75162262b60a68e11e5c2f919e90f0f863a00cf)
+  - <sub>Tags: <code>6.8.2</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [nemo-fileroller](https://github.com/linuxmint/nemo-extensions): [6.8.1 → HEAD](https://github.com/linuxmint/nemo-extensions/compare/6.8.1...HEAD)
 
@@ -220,6 +245,9 @@
 - [ ] [<code>nemo-preview: Avoid a multi-second startup delay with hybrid graphics</code>](https://github.com/linuxmint/nemo-extensions/commit/7bc98b6bd7413721765995f8b3683237944ec850)
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>6.8.2</code>](https://github.com/linuxmint/nemo-extensions/commit/e75162262b60a68e11e5c2f919e90f0f863a00cf)
+  - <sub>Tags: <code>6.8.2</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [nemo-preview](https://github.com/linuxmint/nemo-extensions): [refs/tags/6.8.1 → HEAD](https://github.com/linuxmint/nemo-extensions/compare/refs/tags/6.8.1...HEAD)
 
@@ -232,6 +260,9 @@
 - [ ] [<code>nemo-preview: Avoid a multi-second startup delay with hybrid graphics</code>](https://github.com/linuxmint/nemo-extensions/commit/7bc98b6bd7413721765995f8b3683237944ec850)
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>6.8.2</code>](https://github.com/linuxmint/nemo-extensions/commit/e75162262b60a68e11e5c2f919e90f0f863a00cf)
+  - <sub>Tags: <code>6.8.2</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [nemo-python](https://github.com/linuxmint/nemo-extensions): [6.8.1 → HEAD](https://github.com/linuxmint/nemo-extensions/compare/6.8.1...HEAD)
 
@@ -244,6 +275,9 @@
 - [ ] [<code>nemo-preview: Avoid a multi-second startup delay with hybrid graphics</code>](https://github.com/linuxmint/nemo-extensions/commit/7bc98b6bd7413721765995f8b3683237944ec850)
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>6.8.2</code>](https://github.com/linuxmint/nemo-extensions/commit/e75162262b60a68e11e5c2f919e90f0f863a00cf)
+  - <sub>Tags: <code>6.8.2</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [nemo-seahorse](https://github.com/linuxmint/nemo-extensions): [refs/tags/6.8.1 → HEAD](https://github.com/linuxmint/nemo-extensions/compare/refs/tags/6.8.1...HEAD)
 
@@ -256,6 +290,9 @@
 - [ ] [<code>nemo-preview: Avoid a multi-second startup delay with hybrid graphics</code>](https://github.com/linuxmint/nemo-extensions/commit/7bc98b6bd7413721765995f8b3683237944ec850)
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>6.8.2</code>](https://github.com/linuxmint/nemo-extensions/commit/e75162262b60a68e11e5c2f919e90f0f863a00cf)
+  - <sub>Tags: <code>6.8.2</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [pix](https://github.com/linuxmint/pix): [3.4.14 → HEAD](https://github.com/linuxmint/pix/compare/3.4.14...HEAD)
 
@@ -267,14 +304,18 @@
   - <sub>Keywords: <code>bin</code> <code>usr</code> <code>exec</code> <code>subprocess</code></sub>
 - [ ] [<code>Update .gitignore</code>](https://github.com/linuxmint/warpinator/commit/9ccbcf93a81652c38d0cb4dda4082a94277b79a5)
 - [ ] [<code>util.py: Fix TypeError when a received path cannot be resolved (#266)</code>](https://github.com/linuxmint/warpinator/commit/f79520b955071479d3390c1a6608cafbd0b14ac1)
-  - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
+- [ ] [<code>2.0.9</code>](https://github.com/linuxmint/warpinator/commit/c0e6662d4092df0a1c35720fde4a0161678bce79)
+  - <sub>Tags: <code>2.0.9</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [xapp](https://github.com/linuxmint/xapp): [3.4.3 → HEAD](https://github.com/linuxmint/xapp/compare/3.4.3...HEAD)
 
 - [ ] [<code>xapp-icon-chooser-dialog.c: Hide the dialog on response</code>](https://github.com/linuxmint/xapp/commit/702292ac043781f73cf3468adafe65c9ad873e3c)
 - [ ] [<code>status-icon-monitor: Don't create a second object manager for a name</code>](https://github.com/linuxmint/xapp/commit/8f740cf5a22261ba99f81092f0b2f7a74e67ea9b)
 - [ ] [<code>status-icon: Only reference the object manager when exporting</code>](https://github.com/linuxmint/xapp/commit/bc3129088622f06206faf5196275f143ba095a47)
-  - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
+- [ ] [<code>3.4.4</code>](https://github.com/linuxmint/xapp/commit/a06793d951ee1844227a16ab1eaf0580ef73c4c3)
+  - <sub>Tags: <code>3.4.4</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [xreader](https://github.com/linuxmint/xreader): [4.6.12 → HEAD](https://github.com/linuxmint/xreader/compare/4.6.12...HEAD)
 
@@ -289,7 +330,9 @@
 #### [lightdm-slick-greeter](https://github.com/linuxmint/slick-greeter): [2.2.12 → HEAD](https://github.com/linuxmint/slick-greeter/compare/2.2.12...HEAD)
 
 - [ ] [<code>background: Start on the selected user's background</code>](https://github.com/linuxmint/slick-greeter/commit/d09a04768216e1b19ed2356529e74b56a322adcd)
-  - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
+- [ ] [<code>2.2.13</code>](https://github.com/linuxmint/slick-greeter/commit/86722539a181b33f5aebe0a253c5a6d578398105)
+  - <sub>Tags: <code>2.2.13</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [sticky](https://github.com/linuxmint/sticky): [1.35 → HEAD](https://github.com/linuxmint/sticky/compare/1.35...HEAD)
 
@@ -302,21 +345,17 @@
 - [ ] [<code>xed-plugins-engine.c: Add the private typelib dir to the search path</code>](https://github.com/linuxmint/xed/commit/90bca75ca4f595993c77376d05bf9302b146765a)
 - [ ] [<code>xed-app.c: Don't lose the startup id when opening files remotely</code>](https://github.com/linuxmint/xed/commit/d0a32cfce81f2ac3e93503c6709a922486a75954)
 - [ ] [<code>xed-app.c: Skip the workspace and viewport checks outside of X11</code>](https://github.com/linuxmint/xed/commit/9d427869ac3053bf2caac09835cd0889c97cbaaf)
-  - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
+  - <sub>Tags: <code>master.lmde7</code> <code>master.mint27</code></sub>
+- [ ] [<code>3.9.4</code>](https://github.com/linuxmint/xed/commit/3ca2ac0a0b7e0273367535f86f112386d31e2415)
+  - <sub>Tags: <code>3.9.4</code> <code>master.mint22</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [xdg-desktop-portal-xapp](https://github.com/linuxmint/xdg-desktop-portal-xapp): [1.2.3 → HEAD](https://github.com/linuxmint/xdg-desktop-portal-xapp/compare/1.2.3...HEAD)
 
 ## xapp-project
 
-#### [clockenstein](https://github.com/xapp-project/clockenstein): [refs/tags/2.0.5 → HEAD](https://github.com/xapp-project/clockenstein/compare/refs/tags/2.0.5...HEAD)
+#### [clockenstein](https://github.com/xapp-project/clockenstein): [refs/tags/2.0.6 → HEAD](https://github.com/xapp-project/clockenstein/compare/refs/tags/2.0.6...HEAD)
 
-- [ ] [<code>Fix window size not being saved on close (#31)</code>](https://github.com/xapp-project/clockenstein/commit/7a9d34c39b3887ca4162f6e17cfddf0583945f7e)
-- [ ] [<code>Reduce default window size (#32)</code>](https://github.com/xapp-project/clockenstein/commit/e90c97fbf40cbebab5b322a7c8ff12f2b90af5a8)
-- [ ] [<code>caldav: Also try "remote.php/dav" when getting an exception</code>](https://github.com/xapp-project/clockenstein/commit/7002682c265776a817fafb36c4142aac089f3872)
-- [ ] [<code>caldav: Same fix as previous commit but show the right error to user</code>](https://github.com/xapp-project/clockenstein/commit/e9921d301bba8ff795478214e76b9b8039e83e80)
-- [ ] [<code>2.0.6</code>](https://github.com/xapp-project/clockenstein/commit/f4a32ac0aca3459e4b8c236280f7366d8905e584)
-  - <sub>Tags: <code>2.0.6</code></sub>
-  - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>clocks: Fix window not opening when an alarm has no next trigger</code>](https://github.com/xapp-project/clockenstein/commit/ffe9f84e5b8318ae7bc5093ee150b27a7a5116a6)
 - [ ] [<code>clocks: Change name in .desktop file to Alarms</code>](https://github.com/xapp-project/clockenstein/commit/5af7386b4a54ebd4f823cbdcfa6d1adf54c54e75)
 - [ ] [<code>Add Ctrl+Q/W shortcuts to close the apps</code>](https://github.com/xapp-project/clockenstein/commit/8d5aaea87bea5c8c14083d25bb025e67acc80d44)
@@ -349,6 +388,9 @@
   - <sub>Tags: <code>1.0.6</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>application.py: Don't lose the startup id when launched again.</code>](https://github.com/xapp-project/superlight/commit/127079436d8db281ab6a64195b20451ff4ba4bb7)
+- [ ] [<code>1.0.7</code>](https://github.com/xapp-project/superlight/commit/6d83eed7e8814638d3b0f8d45951565bb7e9ef36)
+  - <sub>Tags: <code>1.0.7</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [xapp-symbolic-icons](https://github.com/xapp-project/xapp-symbolic-icons): [refs/tags/1.1.2 → HEAD](https://github.com/xapp-project/xapp-symbolic-icons/compare/refs/tags/1.1.2...HEAD)
 
@@ -359,3 +401,6 @@
 - [ ] [<code>Rename desktop file to match the application id.</code>](https://github.com/xapp-project/xepub/commit/dad620b2e39c0764bb171e2c55730450e785cc85)
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>Set icon for the window (#14)</code>](https://github.com/xapp-project/xepub/commit/634336da21ed7c7b6f3ca8bb320540f830450028)
+- [ ] [<code>1.0.7</code>](https://github.com/xapp-project/xepub/commit/f5816758eece1803557bc19eb7f441789e4f0dab)
+  - <sub>Tags: <code>1.0.7</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
