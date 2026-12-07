@@ -383,6 +383,7 @@
 - [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/libxfce4ui/commit/d67eab1f57b35310803069c7b56c67869d204b18)
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
+- [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/libxfce4ui/commit/d9ae2f456e1eea7dde61c5749fbcdeb28e9acb0a)
 
 #### [libxfce4util](https://github.com/xfce-mirror/libxfce4util): [libxfce4util-4.20.0 → HEAD](https://github.com/xfce-mirror/libxfce4util/compare/libxfce4util-4.20.0...HEAD)
 
@@ -705,6 +706,7 @@
 - [ ] [<code>Call commit on the workspace manager when creating a workspace</code>](https://github.com/xfce-mirror/libxfce4windowing/commit/86a703520eb509dd9ec9947e76fbf85a77b05cf6)
 - [ ] [<code>window-list-menu: Destroy dialog when done with it</code>](https://github.com/xfce-mirror/libxfce4windowing/commit/ef2bc91ae7095a46f19d0ee7e80138d04d8b82bd)
 - [ ] [<code>po: Add missing strings to translate</code>](https://github.com/xfce-mirror/libxfce4windowing/commit/5ce9115ec9f42d45cbb22fe0cbfd900c07b4a50c)
+- [ ] [<code>XfwWindowWayland: Invalidate the cached window icon on changes</code>](https://github.com/xfce-mirror/libxfce4windowing/commit/4efd517009bcd0d0f71f86c81188a71da35f8a14)
 
 #### [thunar](https://github.com/xfce-mirror/thunar): [thunar-4.20.0 → HEAD](https://github.com/xfce-mirror/thunar/compare/thunar-4.20.0...HEAD)
 
@@ -1404,6 +1406,7 @@
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/xfce4-appfinder/commit/bf727fa8c8ce1ac6d643edf03a1d6049425fac3b)
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>fuzzy search: Cache compiled patterns</code>](https://github.com/xfce-mirror/xfce4-appfinder/commit/17a49c1923c0d40634083958b6b1ba664c9b5b41)
 
 #### [xfce4-dev-tools](https://github.com/xfce-mirror/xfce4-dev-tools): [xfce4-dev-tools-4.20.0 → HEAD](https://github.com/xfce-mirror/xfce4-dev-tools/compare/xfce4-dev-tools-4.20.0...HEAD)
 
@@ -2773,6 +2776,9 @@
 - [ ] [<code>Update background settings when the window changes monitors</code>](https://github.com/xfce-mirror/xfdesktop/commit/a36f502e550487caad540c3d04d8e3b1f9b86757)
 - [ ] [<code>Use the monitor description instead of index in the settings dialog</code>](https://github.com/xfce-mirror/xfdesktop/commit/0d2faa8e3971627f5c610e6f996265c85cd2427c)
 - [ ] [<code>Make the "always auto-assign" checkbox work properly</code>](https://github.com/xfce-mirror/xfdesktop/commit/03de6c937009995b5f941d69442fdc96e694c364)
+- [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/xfdesktop/commit/8b353e098cc8fb32e62c6f244972d6642b402091)
+- [ ] [<code>Fix computing monitor area from wrong geometry</code>](https://github.com/xfce-mirror/xfdesktop/commit/95067caab819748c698346ded3c8e73a0532d1e3)
+- [ ] [<code>Add clang-format config</code>](https://github.com/xfce-mirror/xfdesktop/commit/0be72d866fc03ecb3438247ada2c2c076199d384)
 
 #### [xfwm4](https://github.com/xfce-mirror/xfwm4): [xfwm4-4.20.0 → HEAD](https://github.com/xfce-mirror/xfwm4/compare/xfwm4-4.20.0...HEAD)
 
