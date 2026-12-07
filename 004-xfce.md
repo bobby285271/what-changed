@@ -1554,6 +1554,9 @@
 - [ ] [<code>xfce-do-release: Drop xfce-test</code>](https://github.com/xfce-mirror/xfce4-dev-tools/commit/6ccb3d1ae720ed41856cdd7a13f4dcf41b40cc18)
 - [ ] [<code>xfce-build: Make it compatible with podman</code>](https://github.com/xfce-mirror/xfce4-dev-tools/commit/b82097ca3e8cf00a58d4c1704d1ae9e1f1cde90e)
   - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Add gettext 1.0 to the build container</code>](https://github.com/xfce-mirror/xfce4-dev-tools/commit/0f7ab450b81431f1ad7d5712668d7b0af28ca2dc)
+- [ ] [<code>Install transifex CLI tool into the build container</code>](https://github.com/xfce-mirror/xfce4-dev-tools/commit/63b333fc4a501f256e4657545a324fcc5ca0abdf)
+  - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
 
 #### [xfce4-panel](https://github.com/xfce-mirror/xfce4-panel): [xfce4-panel-4.20.0 → HEAD](https://github.com/xfce-mirror/xfce4-panel/compare/xfce4-panel-4.20.0...HEAD)
 
@@ -2767,6 +2770,9 @@
 - [ ] [<code>When assigning a monitor to a config, remove it from other configs</code>](https://github.com/xfce-mirror/xfdesktop/commit/294cae08553af0f49632e84b85d8771a0d780683)
 - [ ] [<code>Update geometry and display name when assigning monitor config</code>](https://github.com/xfce-mirror/xfdesktop/commit/4f4f1fe116869effcd99192d90caaedcf66b42f9)
 - [ ] [<code>Avoid multiple config chooser dialogs & guard against stale monitors</code>](https://github.com/xfce-mirror/xfdesktop/commit/d54df16bb5f15cbd88d64a2c9cc71960ca9cd3ae)
+- [ ] [<code>Update background settings when the window changes monitors</code>](https://github.com/xfce-mirror/xfdesktop/commit/a36f502e550487caad540c3d04d8e3b1f9b86757)
+- [ ] [<code>Use the monitor description instead of index in the settings dialog</code>](https://github.com/xfce-mirror/xfdesktop/commit/0d2faa8e3971627f5c610e6f996265c85cd2427c)
+- [ ] [<code>Make the "always auto-assign" checkbox work properly</code>](https://github.com/xfce-mirror/xfdesktop/commit/03de6c937009995b5f941d69442fdc96e694c364)
 
 #### [xfwm4](https://github.com/xfce-mirror/xfwm4): [xfwm4-4.20.0 → HEAD](https://github.com/xfce-mirror/xfwm4/compare/xfwm4-4.20.0...HEAD)
 
