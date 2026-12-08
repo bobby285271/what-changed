@@ -544,6 +544,10 @@
 - [ ] [<code>remove comments (#2898)</code>](https://github.com/alainm23/planify/commit/410d81c50b5a511751f93bb84d5c6780fea5255f)
   - <sub>Tags: <code>v4.21.3</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>remove comments (#2902)</code>](https://github.com/alainm23/planify/commit/22a9a002add7c3f11434d27699c9dd100b64bd82)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/08eb3fa11bd38ce9b28bf90a17c1e609e66ef14a)
+- [ ] [<code>remove comments (#2903)</code>](https://github.com/alainm23/planify/commit/d21b2acbcf01903a7513bf65714679b4022535d3)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/5eccea84b507b04eba3c72c4edeff33479ed3446)
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.4 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.4...HEAD)
 
