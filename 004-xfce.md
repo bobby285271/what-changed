@@ -2779,6 +2779,7 @@
 - [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/xfdesktop/commit/8b353e098cc8fb32e62c6f244972d6642b402091)
 - [ ] [<code>Fix computing monitor area from wrong geometry</code>](https://github.com/xfce-mirror/xfdesktop/commit/95067caab819748c698346ded3c8e73a0532d1e3)
 - [ ] [<code>Add clang-format config</code>](https://github.com/xfce-mirror/xfdesktop/commit/0be72d866fc03ecb3438247ada2c2c076199d384)
+- [ ] [<code>Move monitors-changed handling into an idle function</code>](https://github.com/xfce-mirror/xfdesktop/commit/754a0d715113afe77a30d9f1aecc243d56022f34)
 
 #### [xfwm4](https://github.com/xfce-mirror/xfwm4): [xfwm4-4.20.0 → HEAD](https://github.com/xfce-mirror/xfwm4/compare/xfwm4-4.20.0...HEAD)
 
