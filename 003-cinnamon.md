@@ -85,6 +85,8 @@
 - [ ] [<code>power applet/settings: Refresh devices on DevicesChanged signal</code>](https://github.com/linuxmint/cinnamon/commit/b87f5f811776421e404dd4936034de7b81c6d47e)
   - <sub>Keywords: <code>usr</code></sub>
 - [ ] [<code>power applet: Name devices in the tooltip the same way as the menu</code>](https://github.com/linuxmint/cinnamon/commit/7d50e09eab716ae7fd7cd041f9f866caea615511)
+  - <sub>Keywords: <code>usr</code></sub>
+- [ ] [<code>calendar applet: Don't add an empty pseudo class to the countdown label</code>](https://github.com/linuxmint/cinnamon/commit/d2679fbb2e8d68b64ae1bc84527ac85e414a2688)
   - <sub>Tags: <code>master.lmde7</code> <code>master.mint27</code></sub>
   - <sub>Keywords: <code>usr</code></sub>
 
@@ -95,8 +97,10 @@
 
 - [ ] [<code>gnome-desktop-utils.c: Don't take an inherited SUDO_UID/PKEXEC_UID as</code>](https://github.com/linuxmint/cinnamon-desktop/commit/7e4502e135a1eb5599cd3cfb6befddad2f28f392)
 - [ ] [<code>6.8.2</code>](https://github.com/linuxmint/cinnamon-desktop/commit/e97a4d9fd9efc0a579f6afe5ac73f4b4391a2895)
-  - <sub>Tags: <code>6.8.2</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
+  - <sub>Tags: <code>6.8.2</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Update Korean date/time format to use abbreviated weekday (#284)</code>](https://github.com/linuxmint/cinnamon-desktop/commit/c03745ee406fa6a908c96b3185b8f342497629bb)
+  - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
 #### [cinnamon-menus](https://github.com/linuxmint/cinnamon-menus): [refs/tags/6.8.0 → HEAD](https://github.com/linuxmint/cinnamon-menus/compare/refs/tags/6.8.0...HEAD)
 
@@ -166,27 +170,11 @@
 - [ ] [<code>2.4.9</code>](https://github.com/linuxmint/mint-themes/commit/7e627dc0fab7cd5473c26fe8bf89cd2fac9db6b8)
   - <sub>Tags: <code>2.4.9</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
-#### [mint-x-icons](https://github.com/linuxmint/mint-x-icons): [1.8.1 → HEAD](https://github.com/linuxmint/mint-x-icons/compare/1.8.1...HEAD)
+#### [mint-x-icons](https://github.com/linuxmint/mint-x-icons): [1.8.2 → HEAD](https://github.com/linuxmint/mint-x-icons/compare/1.8.2...HEAD)
 
-- [ ] [<code>Add some missing office template links</code>](https://github.com/linuxmint/mint-x-icons/commit/13fb1b91e7ecaff88a91c71fe69482c324f7f869)
-  - <sub>Keywords: <code>usr</code></sub>
-- [ ] [<code>Add mintsysadm-users and mintsysadm-settings-user links</code>](https://github.com/linuxmint/mint-x-icons/commit/e972d89df738d99234f7fa35d4d962fcc0fd3bcb)
-  - <sub>Keywords: <code>usr</code></sub>
-- [ ] [<code>Update user-desktop-symbolic to look like XSI</code>](https://github.com/linuxmint/mint-x-icons/commit/6e361f43a74bb3f4ed1ef9c948021321dbde3e0f)
-  - <sub>Keywords: <code>usr</code></sub>
-- [ ] [<code>1.8.2</code>](https://github.com/linuxmint/mint-x-icons/commit/c37445a7b79fb818d2c1dfa2e24baac6a472c039)
-  - <sub>Tags: <code>1.8.2</code></sub>
 
-#### [mint-y-icons](https://github.com/linuxmint/mint-y-icons): [1.9.8 → HEAD](https://github.com/linuxmint/mint-y-icons/compare/1.9.8...HEAD)
+#### [mint-y-icons](https://github.com/linuxmint/mint-y-icons): [1.9.9 → HEAD](https://github.com/linuxmint/mint-y-icons/compare/1.9.9...HEAD)
 
-- [ ] [<code>Generate missing office template symlinks</code>](https://github.com/linuxmint/mint-y-icons/commit/9c07f0a7d0e84fee774c06024c942f244f1c5e09)
-  - <sub>Keywords: <code>usr</code></sub>
-- [ ] [<code>Add mintsysadm-users and mintsysadm-settings-user links</code>](https://github.com/linuxmint/mint-y-icons/commit/28edce982f70274ed57182eb226cf4d6a61db9f5)
-  - <sub>Keywords: <code>usr</code></sub>
-- [ ] [<code>Update user-desktop-symbolic to look like XSI</code>](https://github.com/linuxmint/mint-y-icons/commit/9d8e85052df5f8d61731de28633b5c03c64bfae6)
-  - <sub>Keywords: <code>usr</code></sub>
-- [ ] [<code>1.9.9</code>](https://github.com/linuxmint/mint-y-icons/commit/fa18e7d92fd86a2b002d433018e86584d3f2e76f)
-  - <sub>Tags: <code>1.9.9</code></sub>
 
 #### [muffin](https://github.com/linuxmint/muffin): [6.8.6 → HEAD](https://github.com/linuxmint/muffin/compare/6.8.6...HEAD)
 
@@ -203,8 +191,11 @@
 - [ ] [<code>meta-wayland-pointer: Don't silently update the pointer actor on repick</code>](https://github.com/linuxmint/muffin/commit/1a8b8f6df31cf275f52f932adc4113954176442c)
 - [ ] [<code>sound-player: Don't gate sounds on the event-sounds key</code>](https://github.com/linuxmint/muffin/commit/d122caf0df8ad0c1c0b3370dfcdd8f09facaa013)
 - [ ] [<code>6.8.7</code>](https://github.com/linuxmint/muffin/commit/e2b93260f11c27c4e876a3d6050291dd6fd25128)
-  - <sub>Tags: <code>6.8.7</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
+  - <sub>Tags: <code>6.8.7</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>meta-shaped-texture.c: Reset pipelines when the texture size changes</code>](https://github.com/linuxmint/muffin/commit/8cd9339435ec770c465febaad0bfdb12583444b8)
+- [ ] [<code>place.c: Ignore off-screen requested positions on scaled X11 clients</code>](https://github.com/linuxmint/muffin/commit/45d9883e7653f057537b04420e20ca245c7f7806)
+  - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
 #### [nemo](https://github.com/linuxmint/nemo): [6.8.5 → HEAD](https://github.com/linuxmint/nemo/compare/6.8.5...HEAD)
 
@@ -332,6 +323,9 @@
 
 #### [hypnotix](https://github.com/linuxmint/hypnotix): [refs/tags/5.10 → HEAD](https://github.com/linuxmint/hypnotix/compare/refs/tags/5.10...HEAD)
 
+- [ ] [<code>hypnotix.py: Unset WAYLAND_DISPLAY so mpv embeds in a Wayland session.</code>](https://github.com/linuxmint/hypnotix/commit/bd519afaf26d72a41c82b2a22dde9eb799c833ff)
+  - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
+  - <sub>Keywords: <code>usr</code></sub>
 
 #### [lightdm-slick-greeter](https://github.com/linuxmint/slick-greeter): [2.2.12 → HEAD](https://github.com/linuxmint/slick-greeter/compare/2.2.12...HEAD)
 
