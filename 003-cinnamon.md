@@ -77,12 +77,16 @@
   - <sub>Keywords: <code>usr</code></sub>
 - [ ] [<code>screensaver/pam-helper: Exit when cancelled before the PAM prompt</code>](https://github.com/linuxmint/cinnamon/commit/c8368fa7ea043b89043a3377b944491d75094175)
 - [ ] [<code>cinnamon-looking-glass: Don't lose the startup id when launched again</code>](https://github.com/linuxmint/cinnamon/commit/5b96c9d95b64eedb9170cdfa78a8529044f4ab1e)
-  - <sub>Tags: <code>master.lmde7</code> <code>master.mint27</code></sub>
   - <sub>Keywords: <code>usr</code></sub>
 - [ ] [<code>6.8.5</code>](https://github.com/linuxmint/cinnamon/commit/20405194376f32b538914bb66d90683e926d66ea)
   - <sub>Tags: <code>6.8.5</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>power applet/settings: Refresh devices on DevicesChanged signal</code>](https://github.com/linuxmint/cinnamon/commit/b87f5f811776421e404dd4936034de7b81c6d47e)
+  - <sub>Keywords: <code>usr</code></sub>
+- [ ] [<code>power applet: Name devices in the tooltip the same way as the menu</code>](https://github.com/linuxmint/cinnamon/commit/7d50e09eab716ae7fd7cd041f9f866caea615511)
+  - <sub>Tags: <code>master.lmde7</code> <code>master.mint27</code></sub>
+  - <sub>Keywords: <code>usr</code></sub>
 
 #### [cinnamon-control-center](https://github.com/linuxmint/cinnamon-control-center): [refs/tags/6.8.1 → HEAD](https://github.com/linuxmint/cinnamon-control-center/compare/refs/tags/6.8.1...HEAD)
 
@@ -114,8 +118,10 @@
 - [ ] [<code>csd-media-keys-manager.c: Fix touchpad toggle when no mouse is present (#484)</code>](https://github.com/linuxmint/cinnamon-settings-daemon/commit/fdcc00809acc240b72b01556f9e3ac18ab87e8f7)
 - [ ] [<code>power: Re-check lid and idle policy when the battery state changes</code>](https://github.com/linuxmint/cinnamon-settings-daemon/commit/eaa91c3010bafe44c9cdf9e5e3a83da8b403a908)
 - [ ] [<code>6.8.3</code>](https://github.com/linuxmint/cinnamon-settings-daemon/commit/8e4d2a65a86230e3e27ab2d6d4bdb505e6587466)
-  - <sub>Tags: <code>6.8.3</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
+  - <sub>Tags: <code>6.8.3</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>csd-power: Emit DevicesChanged when the device list changes</code>](https://github.com/linuxmint/cinnamon-settings-daemon/commit/d8389bd50a1f1d49e7edf23b2deb5db94767caa7)
+  - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
 #### [cinnamon-translations](https://github.com/linuxmint/cinnamon-translations): [refs/tags/6.8.2 → HEAD](https://github.com/linuxmint/cinnamon-translations/compare/refs/tags/6.8.2...HEAD)
 
