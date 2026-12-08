@@ -19,6 +19,7 @@
 - [ ] [<code>Introduce ComponentStore (#2457)</code>](https://github.com/elementary/appcenter/commit/4241077d1748d15a3661a3abc2ed4f0cb40e7bc2)
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>AppListUpdateView: Use one list view instead of multiple listboxes (#2458)</code>](https://github.com/elementary/appcenter/commit/5dc1f4bcbb969dfec02b8786a886932c928cde4b)
+- [ ] [<code>Metainfo: Update 8.4.1 (#2459)</code>](https://github.com/elementary/appcenter/commit/1c99de40b1f2c4d8a10c563a75adfe1c657e00d9)
 
 #### [pantheon.elementary-calculator](https://github.com/elementary/calculator): [9.0.0 → HEAD](https://github.com/elementary/calculator/compare/9.0.0...HEAD)
 
@@ -61,6 +62,7 @@
   - <sub>Keywords: <code>bin</code></sub>
 - [ ] [<code>Grid: inline namespace, explicit scope, SPDX header (#984)</code>](https://github.com/elementary/calendar/commit/d50c4611f25218465ac68b1528ae669e83576d35)
 - [ ] [<code>evolution-data-server: Update evolution-data-server-3.62.1.tar.xz to 3.62.2 (#985)</code>](https://github.com/elementary/calendar/commit/de3d061e16b6f6ffc7da7ea813527f81a813c9c9)
+- [ ] [<code>Metainfo: add 9.0.0 (#986)</code>](https://github.com/elementary/calendar/commit/8fdb36819c2c413d52cd23f7c5644565904237b9)
 
 #### [pantheon.elementary-camera](https://github.com/elementary/camera): [9.0.0 → HEAD](https://github.com/elementary/camera/compare/9.0.0...HEAD)
 
@@ -106,6 +108,10 @@
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>dependency</code></sub>
 - [ ] [<code>BaseItem: Fix tooltips appearing on touchscreen (#624)</code>](https://github.com/elementary/dock/commit/5673a4426444204e7316966d6effac936131f399)
+- [ ] [<code>Metainfo: add 9.0.0 (#629)</code>](https://github.com/elementary/dock/commit/9c41741ea46044ade3eac89aec4a5e508aa17ea0)
+- [ ] [<code>Release 9.0.0 (#630)</code>](https://github.com/elementary/dock/commit/c7becc59031e3b0d40d8dfd98ab3bab0ec5f84fe)
+  - <sub>Tags: <code>9.0.0</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [pantheon.elementary-feedback](https://github.com/elementary/feedback): [refs/tags/8.1.1 → HEAD](https://github.com/elementary/feedback/compare/refs/tags/8.1.1...HEAD)
 
@@ -118,6 +124,7 @@
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>dependency</code></sub>
 - [ ] [<code>Only show in Pantheon (#143)</code>](https://github.com/elementary/feedback/commit/a3e6fe313d1761b0c25e1bea362a28104f02b39f)
+- [ ] [<code>Metainfo: add 9.0.0 (#144)</code>](https://github.com/elementary/feedback/commit/30ee8b3064ba970f4f19b42315e74902282bf9ed)
 
 #### [pantheon.elementary-files](https://github.com/elementary/files): [7.3.3 → HEAD](https://github.com/elementary/files/compare/7.3.3...HEAD)
 
@@ -134,6 +141,7 @@
 - [ ] [<code>SidebarListInterface: simplify (#2860)</code>](https://github.com/elementary/files/commit/88102d941b98a2393d80fa6d4da035ea19ac1773)
 - [ ] [<code>Miller: Truncate after when column becomes active (#2845)</code>](https://github.com/elementary/files/commit/defe6e64c6d50a9f7069680ece7ca720c6735409)
 - [ ] [<code>Gresource: add radio-mixed (#2866)</code>](https://github.com/elementary/files/commit/e9854b1c169c42e494aa30cabd71cc5458699357)
+- [ ] [<code>Metainfo: Add 7.3.4 (#2867)</code>](https://github.com/elementary/files/commit/767f18c213100639646f33e7d55c51e99550b665)
 
 #### [pantheon.elementary-iconbrowser](https://github.com/elementary/iconbrowser): [8.1.0 → HEAD](https://github.com/elementary/iconbrowser/compare/8.1.0...HEAD)
 
@@ -206,6 +214,9 @@
   - <sub>Keywords: <code>dependency</code></sub>
 - [ ] [<code>Flatpak: Port to libical v4 (#1096)</code>](https://github.com/elementary/mail/commit/bccf78bf76c59ebbce03f6b64f0c77caedf7e5cd)
 - [ ] [<code>Metainfo: add 8.0.2 (#1105)</code>](https://github.com/elementary/mail/commit/714236ff2d60c973cffe74f6af63b5e045bafbc3)
+- [ ] [<code>Release 8.0.2 (#1106)</code>](https://github.com/elementary/mail/commit/7206303f3863c0a1085b2b8c85ed59c3e3728db6)
+  - <sub>Tags: <code>8.0.2</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [pantheon.elementary-maps](https://github.com/elementary/maps): [9.0.0 → HEAD](https://github.com/elementary/maps/compare/9.0.0...HEAD)
 
@@ -411,6 +422,7 @@
   - <sub>Keywords: <code>bin</code> <code>command</code> <code>commandline</code></sub>
 - [ ] [<code>Fix transparent tab bar background (#1024)</code>](https://github.com/elementary/terminal/commit/e209a5d104e8f3407ff7a57383f4ddaf03f94729)
 - [ ] [<code>Fix: open in terminal if there is already a tab open (#1022)</code>](https://github.com/elementary/terminal/commit/cd6b5d80745a12b6a96489a7ea036a9000348855)
+- [ ] [<code>Metainfo: add 8.1.1 (#1025)</code>](https://github.com/elementary/terminal/commit/1d995036a4ca7b197679c488b2e8d346336cf5ab)
 
 #### [pantheon.elementary-videos](https://github.com/elementary/videos): [9.0.0 → HEAD](https://github.com/elementary/videos/compare/9.0.0...HEAD)
 
@@ -461,6 +473,9 @@
 - [ ] [<code>SettingsPage.scss: modernize (#403)</code>](https://github.com/elementary/switchboard/commit/935bde19ed0a73b41a159508ac9b66c029b2a8df)
 - [ ] [<code>SettingsSidebarRow: use Granite.HeaderLabel (#409)</code>](https://github.com/elementary/switchboard/commit/f38c6b600fe7c713e22c81746d7996642353b636)
 - [ ] [<code>Metainfo: add 9.0.0 (#411)</code>](https://github.com/elementary/switchboard/commit/1bfd4e08cfa835afb0632e150e0bb0898726bb56)
+- [ ] [<code>Require Gtk 4.20 (#412)</code>](https://github.com/elementary/switchboard/commit/0381af7c534f3b9c50bcf4ba413235d7a9c850eb)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>dependency</code></sub>
 ## apps/switchboard-plugs
 
 #### [pantheon.switchboard-plug-about](https://github.com/elementary/settings-system): [refs/tags/8.2.3 → HEAD](https://github.com/elementary/settings-system/compare/refs/tags/8.2.3...HEAD)
@@ -478,6 +493,10 @@
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>dependency</code></sub>
 - [ ] [<code>Replace deprecated STYLE_CLASS labels (#268)</code>](https://github.com/elementary/settings-applications/commit/e271be8f306b5da06ac2a471c6b534fdde9b0a68)
+- [ ] [<code>Metainfo: add 8.3.1 (#283)</code>](https://github.com/elementary/settings-applications/commit/304fd8b55ef485f3a2d133aa0c8785bd9e2aef9b)
+- [ ] [<code>Release 8.3.1 (#284)</code>](https://github.com/elementary/settings-applications/commit/acac1554a6df04c01681a2ac5d482cc0fe1e7feb)
+  - <sub>Tags: <code>8.3.1</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [pantheon.switchboard-plug-bluetooth](https://github.com/elementary/settings-bluetooth): [8.0.2 → HEAD](https://github.com/elementary/settings-bluetooth/compare/8.0.2...HEAD)
 
@@ -518,6 +537,7 @@
 - [ ] [<code>Use protocol for monitor labels (#401)</code>](https://github.com/elementary/settings-display/commit/bfbba0d20ddf83cf3989e4dafc22bec0db70959c)
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>Metainfo: Add 9.0.0 (#463)</code>](https://github.com/elementary/settings-display/commit/14fd50089685fd3dcd86e8f85db40110ab7dff2d)
 
 #### [pantheon.switchboard-plug-keyboard](https://github.com/elementary/settings-keyboard): [8.1.1 → HEAD](https://github.com/elementary/settings-keyboard/compare/8.1.1...HEAD)
 
@@ -527,6 +547,7 @@
 - [ ] [<code>Actions: Update gettext-template (#577)</code>](https://github.com/elementary/settings-keyboard/commit/d22826ee0645756c4e76894967c6c2f073be3517)
 - [ ] [<code>Actions: Migrate to ubuntu-latest (#578)</code>](https://github.com/elementary/settings-keyboard/commit/991383a303f6517eaa63ea010c68673980b88561)
 - [ ] [<code>Properly construct custom PopoverMenu items (#579)</code>](https://github.com/elementary/settings-keyboard/commit/22923c2a0cdb5da1344351527012cc1b3272a387)
+- [ ] [<code>Metainfo: add 9.0.0 (#580)</code>](https://github.com/elementary/settings-keyboard/commit/82aa682feff0f5e58ae663ca2f6ed3320d893769)
 
 #### [pantheon.switchboard-plug-mouse-touchpad](https://github.com/elementary/settings-mouse-touchpad): [refs/tags/8.1.0 → HEAD](https://github.com/elementary/settings-mouse-touchpad/compare/refs/tags/8.1.0...HEAD)
 
@@ -539,6 +560,7 @@
 - [ ] [<code>Drop Touchegg (#283)</code>](https://github.com/elementary/settings-mouse-touchpad/commit/d299ea7f3598883f429c617149350707e5dd7b97)
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>usr</code></sub>
+- [ ] [<code>Metainfo: add 9.0.0 (#285)</code>](https://github.com/elementary/settings-mouse-touchpad/commit/bb65b1c5c6a021c063a81c62acdb0e4c82666645)
 
 #### [pantheon.switchboard-plug-network](https://github.com/elementary/switchboard-plug-network): [8.2.0 → HEAD](https://github.com/elementary/switchboard-plug-network/compare/8.2.0...HEAD)
 
@@ -585,6 +607,7 @@
 - [ ] [<code>Wallpaper: Use Gtk.GridView (#470)</code>](https://github.com/elementary/settings-desktop/commit/5c4b6bedf794a75d7dcd5bf7dae318661376a607)
   - <sub>Keywords: <code>bin</code></sub>
 - [ ] [<code>Appearance: Fix reduced motion binding (#504)</code>](https://github.com/elementary/settings-desktop/commit/5eed51dd12028a1a8b7d68c699ccbcc475ea00db)
+- [ ] [<code>Metainfo: Add 9.0.0 (#506)</code>](https://github.com/elementary/settings-desktop/commit/cefb5686e3fee16a1571c15ddead9169bcd27719)
 
 #### [pantheon.switchboard-plug-power](https://github.com/elementary/settings-power): [refs/tags/8.1.0 → HEAD](https://github.com/elementary/settings-power/compare/refs/tags/8.1.0...HEAD)
 
@@ -611,6 +634,9 @@
 - [ ] [<code>Remove polkit-1 from deps (#197)</code>](https://github.com/elementary/settings-security-privacy/commit/388db07de13ab3a5e094a656f52bdde49ad3d282)
 - [ ] [<code>Bump actions/checkout from 6 to 7 (#200)</code>](https://github.com/elementary/settings-security-privacy/commit/1b6faa71fdb9dbf259ce0740bb9650ed25591b51)
 - [ ] [<code>Metainfo: add 8.0.3 (#202)</code>](https://github.com/elementary/settings-security-privacy/commit/4b297f836a9816556e18e626be82fd362e52a7f1)
+- [ ] [<code>Release 8.0.3 (#203)</code>](https://github.com/elementary/settings-security-privacy/commit/503bc5702d54d2531fac44fbb60bac134f3ffac9)
+  - <sub>Tags: <code>8.0.3</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [pantheon.switchboard-plug-sharing](https://github.com/elementary/settings-sharing): [refs/tags/8.0.3 → HEAD](https://github.com/elementary/settings-sharing/compare/refs/tags/8.0.3...HEAD)
 
@@ -628,6 +654,13 @@
 - [ ] [<code>Actions: Update gettext-template (#86)</code>](https://github.com/elementary/settings-wacom/commit/e95f2310c70dd2eea1eeab45be1874c1c45b11e7)
 - [ ] [<code>Fix freeing of freed resource (#88)</code>](https://github.com/elementary/settings-wacom/commit/ad250bcb23249dc23913faa4b3e34c7f08adc9ae)
 - [ ] [<code>Update libwacom vapi (#89)</code>](https://github.com/elementary/settings-wacom/commit/3860610a7e861bbb66bd5d7222571479d2c4aed9)
+- [ ] [<code>Drop X11 support (#87)</code>](https://github.com/elementary/settings-wacom/commit/ecaf8edda9817928757a82e2ebd2f803e1e0267a)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>Metainfo: add 9.0.0 (#90)</code>](https://github.com/elementary/settings-wacom/commit/2ec850d805de66641b0412c663ddf52143d36d60)
+- [ ] [<code>Release 9.0.0 (#91)</code>](https://github.com/elementary/settings-wacom/commit/175752870a4452530700886b037903302e0df9d6)
+  - <sub>Tags: <code>9.0.0</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 ## artwork
 
 #### [pantheon.elementary-gtk-theme](https://github.com/elementary/stylesheet): [8.2.2 → HEAD](https://github.com/elementary/stylesheet/compare/8.2.2...HEAD)
@@ -907,6 +940,8 @@
 - [ ] [<code>Lib: allow building as a subproject</code>](https://github.com/elementary/gala/commit/23c0c4c2f5726e04daf7563f8841431eb2e8726b)
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>AccessDialog: Don't get portal synchronous</code>](https://github.com/elementary/gala/commit/3c7204dd918d9a81f6fe137f9989c17d88f0b048)
+- [ ] [<code>Metainfo: add 9.0.0 (#2999)</code>](https://github.com/elementary/gala/commit/e7d0278fbd05b89de0430b1deb3513e9f5f53f77)
+- [ ] [<code>Update release.yml</code>](https://github.com/elementary/gala/commit/acdaf5cd8d408972e9865745a602675a80f17646)
 
 #### [pantheon.wingpanel](https://github.com/elementary/wingpanel): [refs/tags/8.0.4 → HEAD](https://github.com/elementary/wingpanel/compare/refs/tags/8.0.4...HEAD)
 
@@ -1662,6 +1697,11 @@
 - [ ] [<code>Let Granite handle dark style loading (#200)</code>](https://github.com/elementary/portals/commit/3a8080ca8d42d09b34b2ef8d31dd53efcce5c65d)
 - [ ] [<code>Use Granite.Box (#199)</code>](https://github.com/elementary/portals/commit/d4b0ce85cf5a53df00d40905dc00f605ff009c26)
 - [ ] [<code>Update dependencies in README.md (#202)</code>](https://github.com/elementary/portals/commit/a3766f2b99824bb1b9932955cac0547df4921162)
+- [ ] [<code>allow portal dialog to be closed using escape shortcut (#203)</code>](https://github.com/elementary/portals/commit/d4d8e537afc21b3f8b911545b126538a5ec27f82)
+- [ ] [<code>Update portals.metainfo.xml.in</code>](https://github.com/elementary/portals/commit/2e4331fafed348f227a665533f7e9b57d550ac2f)
+- [ ] [<code>Release 8.3.0 (#205)</code>](https://github.com/elementary/portals/commit/b3c09155f835b28ce85ef36f48bb51b68d790cd5)
+  - <sub>Tags: <code>8.3.0</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 ## repos
 
 #### [os](https://github.com/elementary/os): [8.0.0-rc3 → HEAD](https://github.com/elementary/os/compare/8.0.0-rc3...HEAD)
