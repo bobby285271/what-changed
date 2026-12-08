@@ -33,6 +33,7 @@
   - <sub>Files: <code>configure.ac</code></sub>
 - [ ] [<code>Update copyright year</code>](https://github.com/xfce-mirror/exo/commit/820ac9c01174cfe2da265f22ef2b38e54caaa15f)
   - <sub>Files: <code>configure.ac</code></sub>
+- [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/exo/commit/c2e7721ae7f2f89baadc675be63eda14b46ebca6)
 
 #### [garcon](https://github.com/xfce-mirror/garcon): [garcon-4.20.0 → HEAD](https://github.com/xfce-mirror/garcon/compare/garcon-4.20.0...HEAD)
 
@@ -2195,6 +2196,7 @@
   - <sub>Keywords: <code>bin</code> <code>usr</code> <code>command</code> <code>exec</code></sub>
 - [ ] [<code>ice-layer: Escape command before passing it to system()</code>](https://github.com/xfce-mirror/xfce4-session/commit/1228fe670266cc95920cdfbe148e475e2ae5be0f)
   - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/xfce4-session/commit/a6eae70fe87120446ac77759cbf03fe8dd5ac2f3)
 
 #### [xfce4-settings](https://github.com/xfce-mirror/xfce4-settings): [xfce4-settings-4.20.0 → HEAD](https://github.com/xfce-mirror/xfce4-settings/compare/xfce4-settings-4.20.0...HEAD)
 
