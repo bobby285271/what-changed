@@ -548,6 +548,16 @@
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/08eb3fa11bd38ce9b28bf90a17c1e609e66ef14a)
 - [ ] [<code>remove comments (#2903)</code>](https://github.com/alainm23/planify/commit/d21b2acbcf01903a7513bf65714679b4022535d3)
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/5eccea84b507b04eba3c72c4edeff33479ed3446)
+- [ ] [<code>Improve task handling and filtering mechanisms (#2900)</code>](https://github.com/alainm23/planify/commit/feffd220ddd0f8678f7297cf6238f4b0a76e50af)
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/bb27d588287503ea2dc09a3f0b03093328aa7022)
+- [ ] [<code>remove comments (#2904)</code>](https://github.com/alainm23/planify/commit/282a55fae84593951ef8a017b1029b7fe5cec66d)
+- [ ] [<code>remove comments (#2905)</code>](https://github.com/alainm23/planify/commit/87a1fd715ce4b0ea9ec6087ad17aee38cae14ed6)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/b69589f4b0ab30216aeeb0522158c0757f0b691c)
+- [ ] [<code>remove comments (#2906)</code>](https://github.com/alainm23/planify/commit/21294f47aa262757398d6e9c96c203ad19c28e62)
+- [ ] [<code>Only show the update notice for newer versions (#2908)</code>](https://github.com/alainm23/planify/commit/e0a7cc3b142375c4382822d7228139fc74816eba)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/9205e6fafdb32834b363b27d9ba6ffbf80c8ad32)
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.4 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.4...HEAD)
 
