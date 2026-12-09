@@ -548,6 +548,9 @@
 - [ ] [<code>Actions: Migrate to ubuntu-latest (#578)</code>](https://github.com/elementary/settings-keyboard/commit/991383a303f6517eaa63ea010c68673980b88561)
 - [ ] [<code>Properly construct custom PopoverMenu items (#579)</code>](https://github.com/elementary/settings-keyboard/commit/22923c2a0cdb5da1344351527012cc1b3272a387)
 - [ ] [<code>Metainfo: add 9.0.0 (#580)</code>](https://github.com/elementary/settings-keyboard/commit/82aa682feff0f5e58ae663ca2f6ed3320d893769)
+- [ ] [<code>Release 9.0.0 (#581)</code>](https://github.com/elementary/settings-keyboard/commit/cd2030d07e37abb657cd685e432a9a75bb74af31)
+  - <sub>Tags: <code>9.0.0</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [pantheon.switchboard-plug-mouse-touchpad](https://github.com/elementary/settings-mouse-touchpad): [refs/tags/8.1.0 → HEAD](https://github.com/elementary/settings-mouse-touchpad/compare/refs/tags/8.1.0...HEAD)
 
@@ -1030,6 +1033,7 @@
 - [ ] [<code>CSS: fix semantic colors (#743)</code>](https://github.com/elementary/wingpanel/commit/e737de88bc02ddc82a9f4d23f574cc3c04098c03)
 - [ ] [<code>PanelWindow: Fix gap between maximized window and wingpanel (#745)</code>](https://github.com/elementary/wingpanel/commit/7a3cb891acdb1559bb82b38a1724712d639f2d11)
 - [ ] [<code>PopoverManager: DRY and organize current_indicator setter (#734)</code>](https://github.com/elementary/wingpanel/commit/f5f0f9de76219782f914902241b1205bad45f756)
+- [ ] [<code>Metainfo: Add 9.0.0 (#750)</code>](https://github.com/elementary/wingpanel/commit/f3db70302cc6995cfdfd6c55a65db5f9f45b9db1)
 ## desktop/wingpanel-indicators
 
 #### [pantheon.wingpanel-applications-menu](https://github.com/elementary/applications-menu): [refs/tags/8.0.4 → HEAD](https://github.com/elementary/applications-menu/compare/refs/tags/8.0.4...HEAD)
@@ -1854,6 +1858,8 @@
 - [ ] [<code>Remove desktop entries for demo apps (#945)</code>](https://github.com/elementary/os/commit/1b672433df406648f11de35bf3c055a40406121d)
   - <sub>Keywords: <code>usr</code></sub>
 - [ ] [<code>Add symlinks for cc and c++ (#949)</code>](https://github.com/elementary/os/commit/5c81fbe1440b86c6068c4ae007bce1daa992161e)
+  - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
+- [ ] [<code>remove elementary-install script now that copied to installer (#950)</code>](https://github.com/elementary/os/commit/dd96d4ffa0bb0af34079f86908f3eba7de51d946)
   - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
 
 #### [seeds](https://github.com/elementary/seeds): [f235eee19c539d3ff73a8872ad5be98c81e8516b → HEAD](https://github.com/elementary/seeds/compare/f235eee19c539d3ff73a8872ad5be98c81e8516b...HEAD)
