@@ -2617,6 +2617,7 @@
 - [ ] [<code>gobject-linter: Fix use_explicit_default_flags</code>](https://github.com/xfce-mirror/xfconf/commit/6c1978de0ff9674eaf597fea6333263b6c2a6bce)
 - [ ] [<code>Don't clobber symlinks to channel XML files</code>](https://github.com/xfce-mirror/xfconf/commit/e53d6276c642afce3cf8fa48ca66dbc2dd04d9ad)
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/xfconf/commit/9e7a946bf05d81c20e77d594cee1dec6d8468e92)
 
 #### [xfdesktop](https://github.com/xfce-mirror/xfdesktop): [xfdesktop-4.20.0 → HEAD](https://github.com/xfce-mirror/xfdesktop/compare/xfdesktop-4.20.0...HEAD)
 
@@ -2792,6 +2793,7 @@
 - [ ] [<code>Fix computing monitor area from wrong geometry</code>](https://github.com/xfce-mirror/xfdesktop/commit/95067caab819748c698346ded3c8e73a0532d1e3)
 - [ ] [<code>Add clang-format config</code>](https://github.com/xfce-mirror/xfdesktop/commit/0be72d866fc03ecb3438247ada2c2c076199d384)
 - [ ] [<code>Move monitors-changed handling into an idle function</code>](https://github.com/xfce-mirror/xfdesktop/commit/754a0d715113afe77a30d9f1aecc243d56022f34)
+- [ ] [<code>Save the image, not its link, when dropping from Firefox</code>](https://github.com/xfce-mirror/xfdesktop/commit/d51f43388ad66c489a29ebc052286a9188fd8971)
 
 #### [xfwm4](https://github.com/xfce-mirror/xfwm4): [xfwm4-4.20.0 → HEAD](https://github.com/xfce-mirror/xfwm4/compare/xfwm4-4.20.0...HEAD)
 
