@@ -558,6 +558,11 @@
 - [ ] [<code>Only show the update notice for newer versions (#2908)</code>](https://github.com/alainm23/planify/commit/e0a7cc3b142375c4382822d7228139fc74816eba)
   - <sub>Keywords: <code>bin</code></sub>
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/9205e6fafdb32834b363b27d9ba6ffbf80c8ad32)
+- [ ] [<code>Translations update from Hosted Weblate (#2864)</code>](https://github.com/alainm23/planify/commit/90228206b13cae9539e0ac687b9d00f24e359cb6)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/e566593182c83e17d977d6cc3452c98afac566e6)
+- [ ] [<code>Translations update from Hosted Weblate (#2893)</code>](https://github.com/alainm23/planify/commit/cbe04b72b914f803bdb4c335e2644ac378c6fe4e)
+- [ ] [<code>remove comments (#2907)</code>](https://github.com/alainm23/planify/commit/2d72c4e270ecd4d71e6a4c435a6c7fd303a9a93f)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/56c78a10e1ca520e9594bf9716da6001a5f3082d)
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.4 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.4...HEAD)
 
