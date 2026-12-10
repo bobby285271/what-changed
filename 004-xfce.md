@@ -106,6 +106,7 @@
 - [ ] [<code>gobject-linter: Fix use_g_set_str</code>](https://github.com/xfce-mirror/garcon/commit/9cf2643cc7840c2f0f027ad463fb2c315595cdb1)
   - <sub>Keywords: <code>command</code></sub>
 - [ ] [<code>gobject-linter: Fix use_g_source_once</code>](https://github.com/xfce-mirror/garcon/commit/3501e04fc1b9beb0bd59dec073bd567c1c322a61)
+- [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/garcon/commit/70264e0c532908d8057d0fb154ec681b93a1e44f)
 
 #### [libxfce4ui](https://github.com/xfce-mirror/libxfce4ui): [libxfce4ui-4.20.0 → HEAD](https://github.com/xfce-mirror/libxfce4ui/compare/libxfce4ui-4.20.0...HEAD)
 
@@ -708,6 +709,8 @@
 - [ ] [<code>window-list-menu: Destroy dialog when done with it</code>](https://github.com/xfce-mirror/libxfce4windowing/commit/ef2bc91ae7095a46f19d0ee7e80138d04d8b82bd)
 - [ ] [<code>po: Add missing strings to translate</code>](https://github.com/xfce-mirror/libxfce4windowing/commit/5ce9115ec9f42d45cbb22fe0cbfd900c07b4a50c)
 - [ ] [<code>XfwWindowWayland: Invalidate the cached window icon on changes</code>](https://github.com/xfce-mirror/libxfce4windowing/commit/4efd517009bcd0d0f71f86c81188a71da35f8a14)
+- [ ] [<code>build: Be more explicit about use of submodule</code>](https://github.com/xfce-mirror/libxfce4windowing/commit/917336667a2c65924ded188dfccc46d4300558c5)
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [thunar](https://github.com/xfce-mirror/thunar): [thunar-4.20.0 → HEAD](https://github.com/xfce-mirror/thunar/compare/thunar-4.20.0...HEAD)
 
@@ -2002,6 +2005,11 @@
 - [ ] [<code>backlight: Round the brightness percentage</code>](https://github.com/xfce-mirror/xfce4-power-manager/commit/b56e75bd31289051f680bb284a37c41ffe221517)
 - [ ] [<code>Add support for Suspend then Hibernate as a sleep option</code>](https://github.com/xfce-mirror/xfce4-power-manager/commit/2c99e63971eb5f5116b1ada1f8a8600478fa8649)
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/xfce4-power-manager/commit/f6815495ab19c0152efeb9b504ae3a5c42d1a695)
+- [ ] [<code>Add git command to clone submodules in README</code>](https://github.com/xfce-mirror/xfce4-power-manager/commit/9a2265c2b977eb997cd2352f13bd978c11c0b839)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>gobject-linter: Fix use_tgmath</code>](https://github.com/xfce-mirror/xfce4-power-manager/commit/ae06e5f29278a0fce3540c9c8345bd3e5c066466)
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [xfce4-session](https://github.com/xfce-mirror/xfce4-session): [xfce4-session-4.20.0 → HEAD](https://github.com/xfce-mirror/xfce4-session/compare/xfce4-session-4.20.0...HEAD)
 
@@ -2484,6 +2492,8 @@
 - [ ] [<code>xfsettingsd: Register org.xfce.ClipboardManager D-Bus interface</code>](https://github.com/xfce-mirror/xfce4-settings/commit/e66ab6462ccd5bcb095f342819fa923260d3f219)
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/xfce4-settings/commit/3fe18c3c85caed5b8b037ee235df2ebab3e0ae31)
+- [ ] [<code>Add git command to clone submodules in README</code>](https://github.com/xfce-mirror/xfce4-settings/commit/d670e68bf5361dae24e1977f1d678caf376d39c5)
+  - <sub>Keywords: <code>command</code></sub>
 
 #### [xfconf](https://github.com/xfce-mirror/xfconf): [xfconf-4.20.0 → HEAD](https://github.com/xfce-mirror/xfconf/compare/xfconf-4.20.0...HEAD)
 
