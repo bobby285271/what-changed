@@ -87,11 +87,12 @@
 - [ ] [<code>power applet: Name devices in the tooltip the same way as the menu</code>](https://github.com/linuxmint/cinnamon/commit/7d50e09eab716ae7fd7cd041f9f866caea615511)
   - <sub>Keywords: <code>usr</code></sub>
 - [ ] [<code>calendar applet: Don't add an empty pseudo class to the countdown label</code>](https://github.com/linuxmint/cinnamon/commit/d2679fbb2e8d68b64ae1bc84527ac85e414a2688)
-  - <sub>Tags: <code>master.mint27</code></sub>
   - <sub>Keywords: <code>usr</code></sub>
 - [ ] [<code>6.8.6</code>](https://github.com/linuxmint/cinnamon/commit/61fab8de672056441f17485d75631a02ae37ca14)
-  - <sub>Tags: <code>6.8.6</code> <code>master.lmde7</code></sub>
+  - <sub>Tags: <code>6.8.6</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>util.js: Use Gdm.goto_login_session_sync() instead gdmflexiserver</code>](https://github.com/linuxmint/cinnamon/commit/9c633d3e73f66c451a2463491054b8409449e519)
+  - <sub>Tags: <code>master.lmde7</code> <code>master.mint27</code></sub>
 
 #### [cinnamon-control-center](https://github.com/linuxmint/cinnamon-control-center): [refs/tags/6.8.1 → HEAD](https://github.com/linuxmint/cinnamon-control-center/compare/refs/tags/6.8.1...HEAD)
 
@@ -343,8 +344,13 @@
 #### [hypnotix](https://github.com/linuxmint/hypnotix): [refs/tags/5.10 → HEAD](https://github.com/linuxmint/hypnotix/compare/refs/tags/5.10...HEAD)
 
 - [ ] [<code>hypnotix.py: Unset WAYLAND_DISPLAY so mpv embeds in a Wayland session.</code>](https://github.com/linuxmint/hypnotix/commit/bd519afaf26d72a41c82b2a22dde9eb799c833ff)
-  - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
   - <sub>Keywords: <code>usr</code></sub>
+- [ ] [<code>5.11</code>](https://github.com/linuxmint/hypnotix/commit/4d57b2e73f2120c057fc6380a04fe54e57007628)
+  - <sub>Tags: <code>5.11</code></sub>
+- [ ] [<code>debian: Only recommend yt-dlp</code>](https://github.com/linuxmint/hypnotix/commit/c142bbeb4545466c5541d5f2d154c60a597da308)
+  - <sub>Keywords: <code>bin</code> <code>usr</code> <code>subprocess</code></sub>
+- [ ] [<code>5.12</code>](https://github.com/linuxmint/hypnotix/commit/1b05a3a8a78aed35254b5acd5eda0cad6cfdbf38)
+  - <sub>Tags: <code>5.12</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
 #### [lightdm-slick-greeter](https://github.com/linuxmint/slick-greeter): [2.2.13 → HEAD](https://github.com/linuxmint/slick-greeter/compare/2.2.13...HEAD)
 
@@ -370,6 +376,10 @@
 - [ ] [<code>l10n: Update POT</code>](https://github.com/xapp-project/clockenstein/commit/b22b5642dccd94e74b621a4cde75811a792a38b1)
 - [ ] [<code>2.0.7</code>](https://github.com/xapp-project/clockenstein/commit/258a058806f9ead8c5a5a158e20afaed22d8a480)
   - <sub>Tags: <code>2.0.7</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Fix wrong strftime variable for month name</code>](https://github.com/xapp-project/clockenstein/commit/99f19faffdb86c9fe216fff2fbb1823325fba16b)
+- [ ] [<code>2.0.8</code>](https://github.com/xapp-project/clockenstein/commit/7ac4f13a8a867ee01692409eb90d2efa7d349fe8)
+  - <sub>Tags: <code>2.0.8</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
 
 #### [gnome-online-accounts-gtk](https://github.com/xapp-project/gnome-online-accounts-gtk): [3.50.13 → HEAD](https://github.com/xapp-project/gnome-online-accounts-gtk/compare/3.50.13...HEAD)
@@ -411,4 +421,9 @@
 - [ ] [<code>Set icon for the window (#14)</code>](https://github.com/xapp-project/xepub/commit/634336da21ed7c7b6f3ca8bb320540f830450028)
 - [ ] [<code>1.0.7</code>](https://github.com/xapp-project/xepub/commit/f5816758eece1803557bc19eb7f441789e4f0dab)
   - <sub>Tags: <code>1.0.7</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Display books written in Latin-1 or UTF-16 correctly</code>](https://github.com/xapp-project/xepub/commit/a046a16ea0cb440d3fafa8adef126157d359f95c)
+- [ ] [<code>Fix accented characters shown as garbage</code>](https://github.com/xapp-project/xepub/commit/345ed42ff69e004dd56466c91160ea835b7161a7)
+- [ ] [<code>1.0.8</code>](https://github.com/xapp-project/xepub/commit/1258e671274ca66094eb2aefc27e26f11a934d50)
+  - <sub>Tags: <code>1.0.8</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
