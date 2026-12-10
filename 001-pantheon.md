@@ -524,6 +524,7 @@
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>bin</code> <code>dependency</code></sub>
 - [ ] [<code>Metainfo: add 9.0.0 (#143)</code>](https://github.com/elementary/switchboard-plug-datetime/commit/983d98dd6ce272048eb0bdff2a8a36fec480c7ed)
+- [ ] [<code>Update release.yml</code>](https://github.com/elementary/switchboard-plug-datetime/commit/04d8d28423116f16ab7d856a8e376c9b136bac8e)
 
 #### [pantheon.switchboard-plug-display](https://github.com/elementary/settings-display): [8.0.3 → HEAD](https://github.com/elementary/settings-display/compare/8.0.3...HEAD)
 
@@ -551,6 +552,7 @@
 - [ ] [<code>Release 9.0.0 (#581)</code>](https://github.com/elementary/settings-keyboard/commit/cd2030d07e37abb657cd685e432a9a75bb74af31)
   - <sub>Tags: <code>9.0.0</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Update release.yml</code>](https://github.com/elementary/settings-keyboard/commit/151314c9abce7eefebd2e0e799d239e0b7051e89)
 
 #### [pantheon.switchboard-plug-mouse-touchpad](https://github.com/elementary/settings-mouse-touchpad): [refs/tags/8.1.0 → HEAD](https://github.com/elementary/settings-mouse-touchpad/compare/refs/tags/8.1.0...HEAD)
 
@@ -564,6 +566,7 @@
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>usr</code></sub>
 - [ ] [<code>Metainfo: add 9.0.0 (#285)</code>](https://github.com/elementary/settings-mouse-touchpad/commit/bb65b1c5c6a021c063a81c62acdb0e4c82666645)
+- [ ] [<code>Update release.yml</code>](https://github.com/elementary/settings-mouse-touchpad/commit/5218506c27e2bc9426a60142657fced0706be7be)
 
 #### [pantheon.switchboard-plug-network](https://github.com/elementary/switchboard-plug-network): [8.2.0 → HEAD](https://github.com/elementary/switchboard-plug-network/compare/8.2.0...HEAD)
 
@@ -790,6 +793,10 @@
 - [ ] [<code>Drop x11 checks (#922)</code>](https://github.com/elementary/greeter/commit/9821a44e7d471393ac65a15ccf8414793323c0fb)
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>Use gala's DesktopIntegration to get toggle keys state (#919)</code>](https://github.com/elementary/greeter/commit/afe793985458aa36e33d26f8d83bcad285352738)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Resource caps and numlock icons (#924)</code>](https://github.com/elementary/greeter/commit/e3aee05f53ff6d8b00d9ed3da7743a5260cb9859)
 
 #### [pantheon.elementary-onboarding](https://github.com/elementary/onboarding): [8.1.0 → HEAD](https://github.com/elementary/onboarding/compare/8.1.0...HEAD)
 
@@ -1678,6 +1685,9 @@
 - [ ] [<code>Update check: Remove AC power condition (#253)</code>](https://github.com/elementary/settings-daemon/commit/c7873e24f4e0da8d5c9f814e7ce579a92cd5fdd9)
 - [ ] [<code>AccentColorManager: respect non-elementary GTK themes (#254)</code>](https://github.com/elementary/settings-daemon/commit/dc993d93cde633ba43e0df5f09f08b802426b030)
 - [ ] [<code>Metainfo: Add 9.0.0 (#255)</code>](https://github.com/elementary/settings-daemon/commit/e614284b1ffb2cd610de27a1d5f907622038f204)
+- [ ] [<code>Release 9.0.0 (#256)</code>](https://github.com/elementary/settings-daemon/commit/d997f04d9e9caef4828b6c8239ee77af58ffef1a)
+  - <sub>Tags: <code>9.0.0</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [pantheon.pantheon-agent-geoclue2](https://github.com/elementary/pantheon-agent-geoclue2): [1.0.6 → HEAD](https://github.com/elementary/pantheon-agent-geoclue2/compare/1.0.6...HEAD)
 
