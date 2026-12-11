@@ -411,6 +411,9 @@
   - <sub>Keywords: <code>bin</code> <code>dependency</code></sub>
 - [ ] [<code>libshumate: Update libshumate-1.7.0.tar.xz to 1.7.1</code>](https://github.com/elementary/tasks/commit/eb9b18b405a184214ce15532b9f004e5b5403e66)
 - [ ] [<code>Metainfo: Update for 8.0.0 (#439)</code>](https://github.com/elementary/tasks/commit/bec07ce58c035f7276ba2ba525a4aeb74a6b3943)
+- [ ] [<code>Release 8.0.0 (#440)</code>](https://github.com/elementary/tasks/commit/66de9fcad9ced705c77a8998fc53e7e7bc23180e)
+  - <sub>Tags: <code>8.0.0</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [pantheon.elementary-terminal](https://github.com/elementary/terminal): [refs/tags/8.1.0 → HEAD](https://github.com/elementary/terminal/compare/refs/tags/8.1.0...HEAD)
 
@@ -525,6 +528,9 @@
   - <sub>Keywords: <code>bin</code> <code>dependency</code></sub>
 - [ ] [<code>Metainfo: add 9.0.0 (#143)</code>](https://github.com/elementary/switchboard-plug-datetime/commit/983d98dd6ce272048eb0bdff2a8a36fec480c7ed)
 - [ ] [<code>Update release.yml</code>](https://github.com/elementary/switchboard-plug-datetime/commit/04d8d28423116f16ab7d856a8e376c9b136bac8e)
+- [ ] [<code>Release 9.0.0 (#144)</code>](https://github.com/elementary/switchboard-plug-datetime/commit/4c8b24665f3b3e6fadd8bbb818f2313eadb84454)
+  - <sub>Tags: <code>9.0.0</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [pantheon.switchboard-plug-display](https://github.com/elementary/settings-display): [8.0.3 → HEAD](https://github.com/elementary/settings-display/compare/8.0.3...HEAD)
 
@@ -833,6 +839,8 @@
 - [ ] [<code>Update GSD components (#110)</code>](https://github.com/elementary/session-settings/commit/f532003eb6e55fd410006a861e687b8db0fa2bbb)
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>Replace Evince with Papers (#109)</code>](https://github.com/elementary/session-settings/commit/467f5c56e3c74d3974a038635cde2b7a6bb16872)
+- [ ] [<code>Add more desktop components (#111)</code>](https://github.com/elementary/session-settings/commit/7bd143485b5ddd392fdd8ab76e8034251b9fed24)
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [pantheon.elementary-shortcut-overlay](https://github.com/elementary/shortcut-overlay): [8.1.0 → HEAD](https://github.com/elementary/shortcut-overlay/compare/8.1.0...HEAD)
 
@@ -1114,6 +1122,7 @@
 - [ ] [<code>Fix compile errors with new Vala (#242)</code>](https://github.com/elementary/wingpanel-indicator-bluetooth/commit/80489e6b555b5854996a27b8b02dddfdddb4c83c)
 - [ ] [<code>Use new ServerType enum (#243)</code>](https://github.com/elementary/wingpanel-indicator-bluetooth/commit/e0fe999433f4ccc1a9133016a84155683703dd1f)
 - [ ] [<code>Also initially filter devices on whether they are paired (#244)</code>](https://github.com/elementary/wingpanel-indicator-bluetooth/commit/f67e65d09a8ab046f54895a326273dce5c491430)
+- [ ] [<code>Metainfo: add 9.0.0 (#245)</code>](https://github.com/elementary/wingpanel-indicator-bluetooth/commit/c009a9817dc4371d21cde1016cf6c836252cf2ab)
 
 #### [pantheon.wingpanel-indicator-datetime](https://github.com/elementary/wingpanel-indicator-datetime): [2.4.2 → HEAD](https://github.com/elementary/wingpanel-indicator-datetime/compare/2.4.2...HEAD)
 
@@ -1143,6 +1152,7 @@
 - [ ] [<code>meson: Correct GETTEXT_PACKAGE (#330)</code>](https://github.com/elementary/wingpanel-indicator-datetime/commit/32fb1d9b28e10475ba7ad41415c01fcdee385be4)
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>Use new ServerType enum (#331)</code>](https://github.com/elementary/wingpanel-indicator-datetime/commit/d0b3a703a7efbb5b3040d7be1ccb616eeb919c54)
+- [ ] [<code>Metainfo: add 9.0.0 (#333)</code>](https://github.com/elementary/wingpanel-indicator-datetime/commit/16260eefd66da6c7699d90113486c7cf699fd879)
 
 #### [pantheon.wingpanel-indicator-keyboard](https://github.com/elementary/wingpanel-indicator-keyboard): [2.4.2 → HEAD](https://github.com/elementary/wingpanel-indicator-keyboard/compare/2.4.2...HEAD)
 
@@ -1183,6 +1193,7 @@
 - [ ] [<code>Use gala's DesktopIntegration to get toggle keys state (#162)</code>](https://github.com/elementary/wingpanel-indicator-keyboard/commit/2ce43001c01f9704f75f0d84caf89e4bb4d6a192)
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>Metainfo: Add 9.0.0 (#163)</code>](https://github.com/elementary/wingpanel-indicator-keyboard/commit/b14395754ba98f4622cb0fd3d947115e9e93414f)
 
 #### [pantheon.wingpanel-indicator-network](https://github.com/elementary/wingpanel-indicator-network): [refs/tags/8.0.1 → HEAD](https://github.com/elementary/wingpanel-indicator-network/compare/refs/tags/8.0.1...HEAD)
 
@@ -1204,6 +1215,7 @@
 - [ ] [<code>PopoverWidget: Compare with result of get_first_child, not its address (#367)</code>](https://github.com/elementary/wingpanel-indicator-network/commit/1fc0f157f791391c4bbf0bdb1c34dffed585c7ee)
 - [ ] [<code>Icons: update for Gtk 4.22 (#368)</code>](https://github.com/elementary/wingpanel-indicator-network/commit/82cdad09cd8f19adbe0097f8c4de8b4bd8f6b4cd)
 - [ ] [<code>Use new ServerType enum (#371)</code>](https://github.com/elementary/wingpanel-indicator-network/commit/8685ec8e55a45e48da0c12931a353cd440d11664)
+- [ ] [<code>Metainfo: add 9.0.0 (#374)</code>](https://github.com/elementary/wingpanel-indicator-network/commit/2fbc08ae3ebab98ccff3a34adedb7b06b0481f97)
 
 #### [pantheon.wingpanel-indicator-nightlight](https://github.com/elementary/wingpanel-indicator-nightlight): [2.1.3 → HEAD](https://github.com/elementary/wingpanel-indicator-nightlight/compare/2.1.3...HEAD)
 
@@ -1233,6 +1245,7 @@
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>bin</code> <code>dependency</code></sub>
 - [ ] [<code>Use new ServerType enum (#120)</code>](https://github.com/elementary/wingpanel-indicator-nightlight/commit/fbe5a2a988da1240a4514908d649fd8e1899f097)
+- [ ] [<code>Metainfo: add 9.0.0 (#121)</code>](https://github.com/elementary/wingpanel-indicator-nightlight/commit/40992c6ccfd5164ab7afb008c98f6542b1fc7bc6)
 
 #### [pantheon.wingpanel-indicator-notifications](https://github.com/elementary/wingpanel-indicator-notifications): [7.1.1 → HEAD](https://github.com/elementary/wingpanel-indicator-notifications/compare/7.1.1...HEAD)
 
@@ -1364,6 +1377,7 @@
 - [ ] [<code>ListItem: Fix swipe to dismiss (#363)</code>](https://github.com/elementary/wingpanel-indicator-notifications/commit/ac78de7b709616bbb6fa0b508f4d58d669df6a9e)
   - <sub>Keywords: <code>bin</code></sub>
 - [ ] [<code>Indicator: create header settings if it doesn't exist (#360)</code>](https://github.com/elementary/wingpanel-indicator-notifications/commit/033715d6375f62a15cad3edc0829a312a1d78f9b)
+- [ ] [<code>Metainfo: add 9.0.0 (#364)</code>](https://github.com/elementary/wingpanel-indicator-notifications/commit/dd6f69e7618f00dd87fff1906c8a48709cfe1fb3)
 
 #### [pantheon.wingpanel-indicator-power](https://github.com/elementary/wingpanel-indicator-power): [8.0.2 → HEAD](https://github.com/elementary/wingpanel-indicator-power/compare/8.0.2...HEAD)
 
@@ -1436,6 +1450,7 @@
   - <sub>Keywords: <code>bin</code></sub>
 - [ ] [<code>Use new ServerType enum (#346)</code>](https://github.com/elementary/wingpanel-indicator-sound/commit/8b7991c9156ac8127d27559506baea8e6fb72e5b)
 - [ ] [<code>Indicator: send notification icon as summary (#347)</code>](https://github.com/elementary/wingpanel-indicator-sound/commit/649ec3ca43556b6805865452cc10abbee4ec1659)
+- [ ] [<code>Metainfo: add 9.0.0 (#349)</code>](https://github.com/elementary/wingpanel-indicator-sound/commit/3b04fff6e945a71c5bef09b1a376097fd608e769)
 
 #### [pantheon.wingpanel-quick-settings](https://github.com/elementary/quick-settings): [1.4.0 → HEAD](https://github.com/elementary/quick-settings/compare/1.4.0...HEAD)
 
@@ -1626,6 +1641,9 @@
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>dependency</code></sub>
 - [ ] [<code>Metainfo: add 8.0.0 (#55)</code>](https://github.com/elementary/bluetooth-daemon/commit/b4f676ff428707ee831d29ea2a32d8ea90b013dd)
+- [ ] [<code>Release 8.0.0 (#56)</code>](https://github.com/elementary/bluetooth-daemon/commit/b08a820e9b0cb44492da6e8a876ea922f295898c)
+  - <sub>Tags: <code>8.0.0</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [pantheon.elementary-capnet-assist](https://github.com/elementary/capnet-assist): [9.0.0 → HEAD](https://github.com/elementary/capnet-assist/compare/9.0.0...HEAD)
 
