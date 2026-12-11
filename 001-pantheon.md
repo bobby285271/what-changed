@@ -1621,6 +1621,8 @@
 - [ ] [<code>Bump actions/checkout from 6 to 7 (#43)</code>](https://github.com/elementary/contractor/commit/c81468ec884f438bdd4d1671f7749d1b04627cdb)
 - [ ] [<code>Rename RDNN to io.elementary.contractor (#41)</code>](https://github.com/elementary/contractor/commit/78d82ee992fc6a618fbdbad3080369e8e0c68d79)
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Add optional Submenu path for grouping contract actions (#47)</code>](https://github.com/elementary/contractor/commit/87de13ae62af0165f75d9cc39044e273323e40fd)
+  - <sub>Keywords: <code>exec</code></sub>
 
 #### [pantheon.elementary-bluetooth-daemon](https://github.com/elementary/bluetooth-daemon): [1.1.0 → HEAD](https://github.com/elementary/bluetooth-daemon/compare/1.1.0...HEAD)
 
