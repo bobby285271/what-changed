@@ -92,7 +92,9 @@
   - <sub>Tags: <code>6.8.6</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>util.js: Use Gdm.goto_login_session_sync() instead gdmflexiserver</code>](https://github.com/linuxmint/cinnamon/commit/9c633d3e73f66c451a2463491054b8409449e519)
+- [ ] [<code>inhibit@cinnamon.org: Fix broken applet sync (#14222)</code>](https://github.com/linuxmint/cinnamon/commit/f1e4ff2f34178613ad9e0aa12aef675c0c2637d6)
   - <sub>Tags: <code>master.lmde7</code> <code>master.mint27</code></sub>
+  - <sub>Keywords: <code>usr</code></sub>
 
 #### [cinnamon-control-center](https://github.com/linuxmint/cinnamon-control-center): [refs/tags/6.8.1 → HEAD](https://github.com/linuxmint/cinnamon-control-center/compare/refs/tags/6.8.1...HEAD)
 
@@ -163,14 +165,8 @@
   - <sub>Keywords: <code>usr</code></sub>
 - [ ] [<code>1.8.7</code>](https://github.com/linuxmint/mint-l-icons/commit/c06125642fcd2286fa3c08c8576e9c12a045a4cf)
 
-#### [mint-l-theme](https://github.com/linuxmint/mint-l-theme): [refs/tags/2.0.11 → HEAD](https://github.com/linuxmint/mint-l-theme/compare/refs/tags/2.0.11...HEAD)
+#### [mint-l-theme](https://github.com/linuxmint/mint-l-theme): [refs/tags/2.0.13 → HEAD](https://github.com/linuxmint/mint-l-theme/compare/refs/tags/2.0.13...HEAD)
 
-- [ ] [<code>Gtk3: Add theme_unfocused_selected_bg|fg_color</code>](https://github.com/linuxmint/mint-l-theme/commit/50756cfe2b1551cfe42b224f9dcf48a4a383c14b)
-- [ ] [<code>2.0.12</code>](https://github.com/linuxmint/mint-l-theme/commit/f575abd23061213a5506010722264bb81ef88a6e)
-  - <sub>Tags: <code>2.0.12</code></sub>
-- [ ] [<code>Fix dim-label, popover etc.. in headerbar</code>](https://github.com/linuxmint/mint-l-theme/commit/7ea42949fd4fc24489a50a0e793ba4524576989e)
-- [ ] [<code>2.0.13</code>](https://github.com/linuxmint/mint-l-theme/commit/b2b07b1e8ce8bbe197f7535803f3a5c3337a5654)
-  - <sub>Tags: <code>2.0.13</code></sub>
 
 #### [mint-themes](https://github.com/linuxmint/mint-themes): [2.4.6 → HEAD](https://github.com/linuxmint/mint-themes/compare/2.4.6...HEAD)
 
@@ -314,16 +310,8 @@
 #### [pix](https://github.com/linuxmint/pix): [3.4.14 → HEAD](https://github.com/linuxmint/pix/compare/3.4.14...HEAD)
 
 
-#### [warpinator](https://github.com/linuxmint/warpinator): [2.0.8 → HEAD](https://github.com/linuxmint/warpinator/compare/2.0.8...HEAD)
+#### [warpinator](https://github.com/linuxmint/warpinator): [2.0.9 → HEAD](https://github.com/linuxmint/warpinator/compare/2.0.9...HEAD)
 
-- [ ] [<code>interceptors.py: Limit the size of decompressed chunks</code>](https://github.com/linuxmint/warpinator/commit/5174d810f27e503826892c25846ab17d90aa799b)
-- [ ] [<code>warpinator-send.nemo_action: Simplify/speed-up visibility check</code>](https://github.com/linuxmint/warpinator/commit/77e3994066fdb410dea4e45a606a6389ae154b72)
-  - <sub>Keywords: <code>bin</code> <code>usr</code> <code>exec</code> <code>subprocess</code></sub>
-- [ ] [<code>Update .gitignore</code>](https://github.com/linuxmint/warpinator/commit/9ccbcf93a81652c38d0cb4dda4082a94277b79a5)
-- [ ] [<code>util.py: Fix TypeError when a received path cannot be resolved (#266)</code>](https://github.com/linuxmint/warpinator/commit/f79520b955071479d3390c1a6608cafbd0b14ac1)
-- [ ] [<code>2.0.9</code>](https://github.com/linuxmint/warpinator/commit/c0e6662d4092df0a1c35720fde4a0161678bce79)
-  - <sub>Tags: <code>2.0.9</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
-  - <sub>Files: <code>meson.build</code></sub>
 
 #### [xapp](https://github.com/linuxmint/xapp): [3.4.3 → HEAD](https://github.com/linuxmint/xapp/compare/3.4.3...HEAD)
 
@@ -414,14 +402,8 @@
 
 - [ ] [<code>Add github workflow</code>](https://github.com/xapp-project/xapp-symbolic-icons/commit/50f47ee6ec0e754449c7fc8923a014e5eb0868d9)
 
-#### [xepub](https://github.com/xapp-project/xepub): [refs/tags/1.0.6 → HEAD](https://github.com/xapp-project/xepub/compare/refs/tags/1.0.6...HEAD)
+#### [xepub](https://github.com/xapp-project/xepub): [refs/tags/1.0.7 → HEAD](https://github.com/xapp-project/xepub/compare/refs/tags/1.0.7...HEAD)
 
-- [ ] [<code>Rename desktop file to match the application id.</code>](https://github.com/xapp-project/xepub/commit/dad620b2e39c0764bb171e2c55730450e785cc85)
-  - <sub>Files: <code>meson.build</code></sub>
-- [ ] [<code>Set icon for the window (#14)</code>](https://github.com/xapp-project/xepub/commit/634336da21ed7c7b6f3ca8bb320540f830450028)
-- [ ] [<code>1.0.7</code>](https://github.com/xapp-project/xepub/commit/f5816758eece1803557bc19eb7f441789e4f0dab)
-  - <sub>Tags: <code>1.0.7</code></sub>
-  - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>Display books written in Latin-1 or UTF-16 correctly</code>](https://github.com/xapp-project/xepub/commit/a046a16ea0cb440d3fafa8adef126157d359f95c)
 - [ ] [<code>Fix accented characters shown as garbage</code>](https://github.com/xapp-project/xepub/commit/345ed42ff69e004dd56466c91160ea835b7161a7)
 - [ ] [<code>1.0.8</code>](https://github.com/xapp-project/xepub/commit/1258e671274ca66094eb2aefc27e26f11a934d50)
