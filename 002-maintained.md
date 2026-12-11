@@ -563,6 +563,24 @@
 - [ ] [<code>Translations update from Hosted Weblate (#2893)</code>](https://github.com/alainm23/planify/commit/cbe04b72b914f803bdb4c335e2644ac378c6fe4e)
 - [ ] [<code>remove comments (#2907)</code>](https://github.com/alainm23/planify/commit/2d72c4e270ecd4d71e6a4c435a6c7fd303a9a93f)
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/56c78a10e1ca520e9594bf9716da6001a5f3082d)
+- [ ] [<code>Translations update from Hosted Weblate (#2909)</code>](https://github.com/alainm23/planify/commit/6d64ad452c554966ca8951beb53fc0bfa247693d)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/a51005b13c5c1f0336b9b652420980144999aa39)
+- [ ] [<code>Fix the layout in narrow windows (#2911)</code>](https://github.com/alainm23/planify/commit/353406750a5e81735ffc0a909e4f9b9942b39196)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/69563aecf2a1fb29e52549eabbd3f06f03a373ab)
+- [ ] [<code>Open Today in its own window (#2913)</code>](https://github.com/alainm23/planify/commit/d00094481a3a5db58f6b205f1cd41c01b3d68a39)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/5b5c2e0cbb8d7ffcd66ef9ecae0257a1ea7b8bbe)
+- [ ] [<code>add scheduled view (#2914)</code>](https://github.com/alainm23/planify/commit/d08abf37abbc11d6138ed5a6d098b6ed748335d9)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/a39b9045ea3e67334f35aa5119567e714e690a88)
+- [ ] [<code>Open filters and labels in their own window (#2915)</code>](https://github.com/alainm23/planify/commit/71f09e89c4ff2eb5285210baa9cab4ec2f4a10fb)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/b2b42abf556b8112033c01fdb43b23c1cb863149)
+- [ ] [<code>Give each window its own task details sidebar (#2916)</code>](https://github.com/alainm23/planify/commit/bde38c9a764fc6de6cc680034f14e68390b82660)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/41f073840b90757fb6a758e3754ceee70627646b)
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.4 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.4...HEAD)
 
