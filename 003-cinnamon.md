@@ -93,6 +93,8 @@
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>util.js: Use Gdm.goto_login_session_sync() instead gdmflexiserver</code>](https://github.com/linuxmint/cinnamon/commit/9c633d3e73f66c451a2463491054b8409449e519)
 - [ ] [<code>inhibit@cinnamon.org: Fix broken applet sync (#14222)</code>](https://github.com/linuxmint/cinnamon/commit/f1e4ff2f34178613ad9e0aa12aef675c0c2637d6)
+  - <sub>Keywords: <code>usr</code></sub>
+- [ ] [<code>cinnamon-screenshot: Flatten alpha before saving as JPEG</code>](https://github.com/linuxmint/cinnamon/commit/27cb3f564d9b98f17ec00a06541f0a4469f04846)
   - <sub>Tags: <code>master.lmde7</code> <code>master.mint27</code></sub>
   - <sub>Keywords: <code>usr</code></sub>
 
@@ -329,16 +331,8 @@
 
 ## random
 
-#### [hypnotix](https://github.com/linuxmint/hypnotix): [refs/tags/5.10 → HEAD](https://github.com/linuxmint/hypnotix/compare/refs/tags/5.10...HEAD)
+#### [hypnotix](https://github.com/linuxmint/hypnotix): [refs/tags/5.12 → HEAD](https://github.com/linuxmint/hypnotix/compare/refs/tags/5.12...HEAD)
 
-- [ ] [<code>hypnotix.py: Unset WAYLAND_DISPLAY so mpv embeds in a Wayland session.</code>](https://github.com/linuxmint/hypnotix/commit/bd519afaf26d72a41c82b2a22dde9eb799c833ff)
-  - <sub>Keywords: <code>usr</code></sub>
-- [ ] [<code>5.11</code>](https://github.com/linuxmint/hypnotix/commit/4d57b2e73f2120c057fc6380a04fe54e57007628)
-  - <sub>Tags: <code>5.11</code></sub>
-- [ ] [<code>debian: Only recommend yt-dlp</code>](https://github.com/linuxmint/hypnotix/commit/c142bbeb4545466c5541d5f2d154c60a597da308)
-  - <sub>Keywords: <code>bin</code> <code>usr</code> <code>subprocess</code></sub>
-- [ ] [<code>5.12</code>](https://github.com/linuxmint/hypnotix/commit/1b05a3a8a78aed35254b5acd5eda0cad6cfdbf38)
-  - <sub>Tags: <code>5.12</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
 #### [lightdm-slick-greeter](https://github.com/linuxmint/slick-greeter): [2.2.13 → HEAD](https://github.com/linuxmint/slick-greeter/compare/2.2.13...HEAD)
 
