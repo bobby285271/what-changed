@@ -841,6 +841,9 @@
 - [ ] [<code>Replace Evince with Papers (#109)</code>](https://github.com/elementary/session-settings/commit/467f5c56e3c74d3974a038635cde2b7a6bb16872)
 - [ ] [<code>Add more desktop components (#111)</code>](https://github.com/elementary/session-settings/commit/7bd143485b5ddd392fdd8ab76e8034251b9fed24)
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Release 9.0.0 (#112)</code>](https://github.com/elementary/session-settings/commit/4065ad2dbfa9ce30a33375a32bce78d4037d62b6)
+  - <sub>Tags: <code>9.0.0</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [pantheon.elementary-shortcut-overlay](https://github.com/elementary/shortcut-overlay): [8.1.0 → HEAD](https://github.com/elementary/shortcut-overlay/compare/8.1.0...HEAD)
 
@@ -960,6 +963,7 @@
 - [ ] [<code>AccessDialog: Don't get portal synchronous</code>](https://github.com/elementary/gala/commit/3c7204dd918d9a81f6fe137f9989c17d88f0b048)
 - [ ] [<code>Metainfo: add 9.0.0 (#2999)</code>](https://github.com/elementary/gala/commit/e7d0278fbd05b89de0430b1deb3513e9f5f53f77)
 - [ ] [<code>Update release.yml</code>](https://github.com/elementary/gala/commit/acdaf5cd8d408972e9865745a602675a80f17646)
+- [ ] [<code>Fix window screenshot bitmap cleanup (#3002)</code>](https://github.com/elementary/gala/commit/2c863556d3ed1338c48299901da00f42a59ceca1)
 
 #### [pantheon.wingpanel](https://github.com/elementary/wingpanel): [refs/tags/8.0.4 → HEAD](https://github.com/elementary/wingpanel/compare/refs/tags/8.0.4...HEAD)
 
@@ -1378,6 +1382,12 @@
   - <sub>Keywords: <code>bin</code></sub>
 - [ ] [<code>Indicator: create header settings if it doesn't exist (#360)</code>](https://github.com/elementary/wingpanel-indicator-notifications/commit/033715d6375f62a15cad3edc0829a312a1d78f9b)
 - [ ] [<code>Metainfo: add 9.0.0 (#364)</code>](https://github.com/elementary/wingpanel-indicator-notifications/commit/dd6f69e7618f00dd87fff1906c8a48709cfe1fb3)
+- [ ] [<code>Session: don't create singleton (#367)</code>](https://github.com/elementary/wingpanel-indicator-notifications/commit/f5e1bb3f0b0d09d4e8a3662da375928ceab2e0cc)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Indicator: connect monitor signals on construct (#368)</code>](https://github.com/elementary/wingpanel-indicator-notifications/commit/4478119f41a6c647081a0261a0f77e84073705d9)
+- [ ] [<code>Session: correctly print IDs (#369)</code>](https://github.com/elementary/wingpanel-indicator-notifications/commit/872530e9e411b71b4a31af8eef73dd9f309bb173)
+- [ ] [<code>NotificationsList: use Granite.Placeholder (#366)</code>](https://github.com/elementary/wingpanel-indicator-notifications/commit/a02c3767d099b14c9b1555c0f01aa901a0091308)
+  - <sub>Keywords: <code>bin</code></sub>
 
 #### [pantheon.wingpanel-indicator-power](https://github.com/elementary/wingpanel-indicator-power): [8.0.2 → HEAD](https://github.com/elementary/wingpanel-indicator-power/compare/8.0.2...HEAD)
 
