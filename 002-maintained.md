@@ -581,9 +581,28 @@
 - [ ] [<code>Give each window its own task details sidebar (#2916)</code>](https://github.com/alainm23/planify/commit/bde38c9a764fc6de6cc680034f14e68390b82660)
   - <sub>Keywords: <code>bin</code></sub>
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/41f073840b90757fb6a758e3754ceee70627646b)
+- [ ] [<code>remove comments (#2918)</code>](https://github.com/alainm23/planify/commit/d83b64e5efcbf399b71d6cdd840519e0e6f71d5d)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/2dd9124cc41154adcb085218239a638d82551867)
+- [ ] [<code>sync icloud</code>](https://github.com/alainm23/planify/commit/82b5571fdaf222c93af26343f1f00a787aed0ef7)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/d2ee0e06c1a331fd9ca6859aeed40f94b3e7f350)
+- [ ] [<code>Show as many labels as fit in task rows (#2919)</code>](https://github.com/alainm23/planify/commit/77ed7b7d63caf5014d2dd508598ca777aea250c1)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Redesign the Appearance page (#2920)</code>](https://github.com/alainm23/planify/commit/0f7d82b4d7614526a7d2b6a3d5e3c8764f6fe60b)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>fix action (#2921)</code>](https://github.com/alainm23/planify/commit/775089d2fcdff2dc4292d589ec44646d23810338)
+- [ ] [<code>remove comments (#2923)</code>](https://github.com/alainm23/planify/commit/f40ac8a345a436a5b2d56b7079c02ff27ff20d30)
+- [ ] [<code>Update translations (#2922)</code>](https://github.com/alainm23/planify/commit/bb9a9252c3ebac8db805104836d6bf268bdc7239)
+- [ ] [<code>Merge General and Task Settings into one page (#2924)</code>](https://github.com/alainm23/planify/commit/c3ffc25fb351d6dd54b7908f36b6cab31d379bc3)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>remove comments (#2925)</code>](https://github.com/alainm23/planify/commit/4a292513a948a252045f085f359b51d66b1bfe6c)
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.4 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.4...HEAD)
 
+- [ ] [<code>Add ianmjones-vala-language-server to workshop</code>](https://github.com/ianmjones/snippetpixie/commit/e321c06ca08d8048f31ff56a70bc9d9e086aadd3)
+  - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
 
 #### [spice-up](https://github.com/Philip-Scott/Spice-up): [refs/tags/1.9.1 → HEAD](https://github.com/Philip-Scott/Spice-up/compare/refs/tags/1.9.1...HEAD)
 
