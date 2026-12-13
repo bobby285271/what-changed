@@ -2494,6 +2494,7 @@
 - [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/xfce4-settings/commit/3fe18c3c85caed5b8b037ee235df2ebab3e0ae31)
 - [ ] [<code>Add git command to clone submodules in README</code>](https://github.com/xfce-mirror/xfce4-settings/commit/d670e68bf5361dae24e1977f1d678caf376d39c5)
   - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>Appearance: show the font rendering options on Wayland</code>](https://github.com/xfce-mirror/xfce4-settings/commit/94b264734b748432ef3b68e8065f011e15a6722a)
 
 #### [xfconf](https://github.com/xfce-mirror/xfconf): [xfconf-4.20.0 → HEAD](https://github.com/xfce-mirror/xfconf/compare/xfconf-4.20.0...HEAD)
 
