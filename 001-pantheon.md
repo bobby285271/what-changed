@@ -624,6 +624,33 @@
 - [ ] [<code>Appearance: Fix reduced motion binding (#504)</code>](https://github.com/elementary/settings-desktop/commit/5eed51dd12028a1a8b7d68c699ccbcc475ea00db)
 - [ ] [<code>Metainfo: Add 9.0.0 (#506)</code>](https://github.com/elementary/settings-desktop/commit/cefb5686e3fee16a1571c15ddead9169bcd27719)
 
+#### [pantheon.switchboard-plug-parental-controls](https://github.com/elementary/switchboard-plug-parental-controls): [refs/tags/8.0.1 → HEAD](https://github.com/elementary/switchboard-plug-parental-controls/compare/refs/tags/8.0.1...HEAD)
+
+- [ ] [<code>Update release.yml</code>](https://github.com/elementary/switchboard-plug-parental-controls/commit/6696f9238c1e59fdc376620469ab2e31c73a3793)
+- [ ] [<code>Actions: Use main branch (#203)</code>](https://github.com/elementary/switchboard-plug-parental-controls/commit/16bede8ffba2e26f2b932b97dca7f263785a3bb7)
+- [ ] [<code>Bump actions/checkout from 4 to 5</code>](https://github.com/elementary/switchboard-plug-parental-controls/commit/5107625c9734c9f37c1fc0f7634b86c4c644631b)
+- [ ] [<code>Bump actions/checkout from 5 to 6</code>](https://github.com/elementary/switchboard-plug-parental-controls/commit/444774c8cf83517e0780af79b17fdbbbfa324c3c)
+- [ ] [<code>meson: Install daemon.conf to /usr/share instead of /etc</code>](https://github.com/elementary/switchboard-plug-parental-controls/commit/1e5a08c1c3b0a5503e9d3f6858047d53ed8188f7)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>usr</code></sub>
+- [ ] [<code>Separate default and run-time config file</code>](https://github.com/elementary/switchboard-plug-parental-controls/commit/51f027657616a5d4a6bd24478a5b94fad12edb95)
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Update repository links (#208)</code>](https://github.com/elementary/switchboard-plug-parental-controls/commit/4428676047f099c36656e32c4aa7c428d67c8767)
+- [ ] [<code>Remove policykit-1 dep (#211)</code>](https://github.com/elementary/switchboard-plug-parental-controls/commit/73f0f54fdedd3113cd34414bf893b37315171e19)
+- [ ] [<code>CI: systemd-systemd-dev (#212)</code>](https://github.com/elementary/switchboard-plug-parental-controls/commit/3ab4f5aa7b0315cbb0eddf1818f323c578e12dfb)
+- [ ] [<code>Bump actions/checkout from 6 to 7 (#214)</code>](https://github.com/elementary/switchboard-plug-parental-controls/commit/9806397f2784ec7d78f7a75e6eb0777fb5e457b0)
+- [ ] [<code>Fix client quits immediately after launch (#218)</code>](https://github.com/elementary/switchboard-plug-parental-controls/commit/a9cf9faa9ce154755d4c5a6261e4b0dc0e9c66a9)
+- [ ] [<code>Autostart using systemd instead of gnome-session (#217)</code>](https://github.com/elementary/switchboard-plug-parental-controls/commit/120bf5a79c0660ef33e68435cbd4699f907037f8)
+  - <sub>Files: <code>meson.build</code> <code>meson_options.txt</code></sub>
+  - <sub>Keywords: <code>exec</code> <code>dependency</code></sub>
+- [ ] [<code>README: Fix wrong dependency name (#219)</code>](https://github.com/elementary/switchboard-plug-parental-controls/commit/57f95d8f15babaffaa2cff38f8228960812e8e4e)
+  - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>Actions: Update gettext-template (#220)</code>](https://github.com/elementary/switchboard-plug-parental-controls/commit/5b2a81d8de50802fa7f22e0ca4dc0308f66c5765)
+- [ ] [<code>Metainfo: add 8.0.2 release (#222)</code>](https://github.com/elementary/switchboard-plug-parental-controls/commit/7ea324c9cd98d69846590db8e45e92a4e1671d49)
+- [ ] [<code>Release 8.0.2 (#223)</code>](https://github.com/elementary/switchboard-plug-parental-controls/commit/0e7078506b38bf01dcf89becb4be192cc9ac4409)
+  - <sub>Tags: <code>8.0.2</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
+
 #### [pantheon.switchboard-plug-power](https://github.com/elementary/settings-power): [refs/tags/8.1.0 → HEAD](https://github.com/elementary/settings-power/compare/refs/tags/8.1.0...HEAD)
 
 - [ ] [<code>Change release branch from 'horus' to 'noble'</code>](https://github.com/elementary/settings-power/commit/16258a31e6607d7af728b5a3475333bb23d67005)
