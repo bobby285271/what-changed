@@ -507,6 +507,9 @@
 - [ ] [<code>Updating translation files.</code>](https://github.com/phase1geo/minder/commit/28d7f523a7d1e3243a52d4ef890c706db8ae100e)
 - [ ] [<code>Adding openSUSE Tumbleweed installation instructions.</code>](https://github.com/phase1geo/minder/commit/011f277efdb14facb971ad2fe1ef2eb464632d6b)
 - [ ] [<code>Merge pull request #768 from Avinesh/opensuse-instructions</code>](https://github.com/phase1geo/minder/commit/aada77e73cc34ebb5bb883cb9a2f7d514155bfbc)
+- [ ] [<code>Improving Markdown export and adding additional options.</code>](https://github.com/phase1geo/minder/commit/50a6402f342d948c5e29c5ccc78199df132fe7f3)
+- [ ] [<code>Merge remote-tracking branch 'origin/master'</code>](https://github.com/phase1geo/minder/commit/4ce2799dacc20a9a117fce272dd56f43bb8cddb7)
+- [ ] [<code>Visual improvements to export options.</code>](https://github.com/phase1geo/minder/commit/c7dbf8a01ff275894dd1428f60dbe1ffce224b2c)
 
 #### [pantheon-tweaks](https://github.com/pantheon-tweaks/pantheon-tweaks): [2.6.0 → HEAD](https://github.com/pantheon-tweaks/pantheon-tweaks/compare/2.6.0...HEAD)
 
