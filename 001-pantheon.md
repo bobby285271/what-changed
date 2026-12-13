@@ -515,25 +515,8 @@
 - [ ] [<code>Fix description when adapter unplugged (#257)</code>](https://github.com/elementary/settings-bluetooth/commit/31474bf735f47a68f93d47d1363ef79ac0b69df5)
 - [ ] [<code>Actions: Update gettext-template (#258)</code>](https://github.com/elementary/settings-bluetooth/commit/c8cad4c42ae85d6e8f443261888b6a2e55f6f739)
 
-#### [pantheon.switchboard-plug-datetime](https://github.com/elementary/switchboard-plug-datetime): [8.1.0 → HEAD](https://github.com/elementary/switchboard-plug-datetime/compare/8.1.0...HEAD)
+#### [pantheon.switchboard-plug-datetime](https://github.com/elementary/switchboard-plug-datetime): [9.0.0 → HEAD](https://github.com/elementary/switchboard-plug-datetime/compare/9.0.0...HEAD)
 
-- [ ] [<code>Meson: add log domain (#133)</code>](https://github.com/elementary/switchboard-plug-datetime/commit/50df1abaf9f5ef64436c31ae32e4a7495d304f63)
-  - <sub>Files: <code>meson.build</code></sub>
-- [ ] [<code>Actions: Use main branch (#135)</code>](https://github.com/elementary/switchboard-plug-datetime/commit/eef903ba7be3fc870e161ca0abf135aea3d368f1)
-- [ ] [<code>Bump actions/checkout from 4 to 5</code>](https://github.com/elementary/switchboard-plug-datetime/commit/237d4983c869cc07f0f51ddfef6ed3bc82431135)
-- [ ] [<code>Update datetime.metainfo.xml.in</code>](https://github.com/elementary/switchboard-plug-datetime/commit/0ed2ac4023dcbd80ab0227cd10bab13204596f48)
-- [ ] [<code>LINGUAS: remove zh_HK</code>](https://github.com/elementary/switchboard-plug-datetime/commit/c0aa9fed82c2ad33f3d253e3d057d302269e9766)
-- [ ] [<code>Bump actions/checkout from 5 to 6</code>](https://github.com/elementary/switchboard-plug-datetime/commit/39303d6a1c231acea07a8d11d6124b60c489f09b)
-- [ ] [<code>Bump actions/checkout from 6 to 7 (#140)</code>](https://github.com/elementary/switchboard-plug-datetime/commit/ad42bebd47a4f090acd160e7a54b789ff7425f6b)
-- [ ] [<code>Actions: Update gettext-template (#141)</code>](https://github.com/elementary/switchboard-plug-datetime/commit/70ec8660b3c94c12963191071cae6e15405ac936)
-- [ ] [<code>Animate location icon (#142)</code>](https://github.com/elementary/switchboard-plug-datetime/commit/5b7c4e1aa29a033d4761c029ac5861e2fd64a6e8)
-  - <sub>Files: <code>meson.build</code></sub>
-  - <sub>Keywords: <code>bin</code> <code>dependency</code></sub>
-- [ ] [<code>Metainfo: add 9.0.0 (#143)</code>](https://github.com/elementary/switchboard-plug-datetime/commit/983d98dd6ce272048eb0bdff2a8a36fec480c7ed)
-- [ ] [<code>Update release.yml</code>](https://github.com/elementary/switchboard-plug-datetime/commit/04d8d28423116f16ab7d856a8e376c9b136bac8e)
-- [ ] [<code>Release 9.0.0 (#144)</code>](https://github.com/elementary/switchboard-plug-datetime/commit/4c8b24665f3b3e6fadd8bbb818f2313eadb84454)
-  - <sub>Tags: <code>9.0.0</code></sub>
-  - <sub>Files: <code>meson.build</code></sub>
 
 #### [pantheon.switchboard-plug-display](https://github.com/elementary/settings-display): [8.0.3 → HEAD](https://github.com/elementary/settings-display/compare/8.0.3...HEAD)
 
@@ -1663,6 +1646,9 @@
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>Add optional Submenu path for grouping contract actions (#47)</code>](https://github.com/elementary/contractor/commit/87de13ae62af0165f75d9cc39044e273323e40fd)
   - <sub>Keywords: <code>exec</code></sub>
+- [ ] [<code>Release 9.0.0 (#48)</code>](https://github.com/elementary/contractor/commit/38b01d8d5bf4daee4e1cacd002606a3fe86e120b)
+  - <sub>Tags: <code>9.0.0</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [pantheon.elementary-bluetooth-daemon](https://github.com/elementary/bluetooth-daemon): [1.1.0 → HEAD](https://github.com/elementary/bluetooth-daemon/compare/1.1.0...HEAD)
 
