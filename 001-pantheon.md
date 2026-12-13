@@ -20,6 +20,9 @@
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>AppListUpdateView: Use one list view instead of multiple listboxes (#2458)</code>](https://github.com/elementary/appcenter/commit/5dc1f4bcbb969dfec02b8786a886932c928cde4b)
 - [ ] [<code>Metainfo: Update 8.4.1 (#2459)</code>](https://github.com/elementary/appcenter/commit/1c99de40b1f2c4d8a10c563a75adfe1c657e00d9)
+- [ ] [<code>Release 8.5.0 (#2460)</code>](https://github.com/elementary/appcenter/commit/a9f6a7036155200c469b34da65361346e8813590)
+  - <sub>Tags: <code>8.5.0</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [pantheon.elementary-calculator](https://github.com/elementary/calculator): [9.0.0 → HEAD](https://github.com/elementary/calculator/compare/9.0.0...HEAD)
 
