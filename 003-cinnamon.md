@@ -211,6 +211,7 @@
   - <sub>Tags: <code>6.8.8</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>x11: Fix "Adjust for TV" (underscan) not applying or updating correctly</code>](https://github.com/linuxmint/muffin/commit/b744724af55ebfd2d9bf56785724c5000ecf377b)
+- [ ] [<code>meta-seat-native.c: Fix keyboard LED sync</code>](https://github.com/linuxmint/muffin/commit/844c1d998f590b84d72e264f6f467bd12139eaf4)
   - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
 #### [nemo](https://github.com/linuxmint/nemo): [6.8.5 → HEAD](https://github.com/linuxmint/nemo/compare/6.8.5...HEAD)
