@@ -1239,6 +1239,7 @@
 - [ ] [<code>gobject-linter: Fix use_g_string_free_and_steal</code>](https://github.com/xfce-mirror/thunar-volman/commit/308775a800da98d7cb4b3b1bff34f1083e6953d9)
 - [ ] [<code>gobject-linter: Fix use_clear_functions</code>](https://github.com/xfce-mirror/thunar-volman/commit/cf325e9cf57b0d09a8f971b37e3f20bc55a8ce79)
 - [ ] [<code>gobject-linter: Fix use_g_source_once</code>](https://github.com/xfce-mirror/thunar-volman/commit/7ee4d4ecf0cc88bb5b711876b49f72da149f26ea)
+- [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/thunar-volman/commit/7e3e33d749b0e89aad296d098c7c981862cf13a0)
 
 #### [tumbler](https://github.com/xfce-mirror/tumbler): [tumbler-4.20.0 → HEAD](https://github.com/xfce-mirror/tumbler/compare/tumbler-4.20.0...HEAD)
 
@@ -1332,6 +1333,7 @@
 - [ ] [<code>build: Simplify libintl management</code>](https://github.com/xfce-mirror/tumbler/commit/93c9fff91e976200dc6e622ffc32edccb2b2163b)
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/tumbler/commit/90b30e5e7081b4885280cee89bf7dd11c440e6d4)
 
 #### [xfce4-appfinder](https://github.com/xfce-mirror/xfce4-appfinder): [xfce4-appfinder-4.20.0 → HEAD](https://github.com/xfce-mirror/xfce4-appfinder/compare/xfce4-appfinder-4.20.0...HEAD)
 
@@ -2205,6 +2207,7 @@
 - [ ] [<code>ice-layer: Escape command before passing it to system()</code>](https://github.com/xfce-mirror/xfce4-session/commit/1228fe670266cc95920cdfbe148e475e2ae5be0f)
   - <sub>Keywords: <code>command</code></sub>
 - [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/xfce4-session/commit/a6eae70fe87120446ac77759cbf03fe8dd5ac2f3)
+- [ ] [<code>Complete check for ICEAuthority file</code>](https://github.com/xfce-mirror/xfce4-session/commit/567df59b57f65e1b97f9b29488ec86100f31a0a0)
 
 #### [xfce4-settings](https://github.com/xfce-mirror/xfce4-settings): [xfce4-settings-4.20.0 → HEAD](https://github.com/xfce-mirror/xfce4-settings/compare/xfce4-settings-4.20.0...HEAD)
 
