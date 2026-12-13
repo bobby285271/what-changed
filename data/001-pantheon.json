@@ -106,6 +106,9 @@
             "attr_path": "pantheon.switchboard-plug-pantheon-shell"
         },
         {
+            "attr_path": "pantheon.switchboard-plug-parental-controls"
+        },
+        {
             "attr_path": "pantheon.switchboard-plug-power"
         },
         {
