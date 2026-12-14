@@ -11,8 +11,9 @@
 - [ ] [<code>inhibit@cinnamon.org: Fix broken applet sync (#14222)</code>](https://github.com/linuxmint/cinnamon/commit/f1e4ff2f34178613ad9e0aa12aef675c0c2637d6)
   - <sub>Keywords: <code>usr</code></sub>
 - [ ] [<code>cinnamon-screenshot: Flatten alpha before saving as JPEG</code>](https://github.com/linuxmint/cinnamon/commit/27cb3f564d9b98f17ec00a06541f0a4469f04846)
-  - <sub>Tags: <code>master.lmde7</code> <code>master.mint27</code></sub>
   - <sub>Keywords: <code>usr</code></sub>
+- [ ] [<code>endSessionDialog: Initialize the session manager proxy asynchronously</code>](https://github.com/linuxmint/cinnamon/commit/4889124ed7280713c2616e846dce695e330d1681)
+  - <sub>Tags: <code>master.lmde7</code> <code>master.mint27</code></sub>
 
 #### [cinnamon-control-center](https://github.com/linuxmint/cinnamon-control-center): [refs/tags/6.8.1 → HEAD](https://github.com/linuxmint/cinnamon-control-center/compare/refs/tags/6.8.1...HEAD)
 
@@ -112,6 +113,8 @@
 
 #### [lightdm-slick-greeter](https://github.com/linuxmint/slick-greeter): [2.2.13 → HEAD](https://github.com/linuxmint/slick-greeter/compare/2.2.13...HEAD)
 
+- [ ] [<code>prompt-box.vala: Disable the session selector for logged-in users</code>](https://github.com/linuxmint/slick-greeter/commit/269cde6a379c572c60ad933db71f423aec28186e)
+  - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
 #### [sticky](https://github.com/linuxmint/sticky): [1.35 → HEAD](https://github.com/linuxmint/sticky/compare/1.35...HEAD)
 
@@ -134,6 +137,11 @@
 
 #### [superlight](https://github.com/xapp-project/superlight): [refs/tags/1.0.7 → HEAD](https://github.com/xapp-project/superlight/compare/refs/tags/1.0.7...HEAD)
 
+- [ ] [<code>l10n: Localize size units</code>](https://github.com/xapp-project/superlight/commit/eabc3691daa70355914607eb6bad52f727fd039c)
+- [ ] [<code>l10n: Update POT</code>](https://github.com/xapp-project/superlight/commit/b31ac95ab376a77a9e676c4d148dbfe673400de6)
+- [ ] [<code>1.0.8</code>](https://github.com/xapp-project/superlight/commit/6f94e2ccc8147307b1b8e9f7237feda0c2ef5c4e)
+  - <sub>Tags: <code>1.0.8</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [xapp-symbolic-icons](https://github.com/xapp-project/xapp-symbolic-icons): [refs/tags/1.1.2 → HEAD](https://github.com/xapp-project/xapp-symbolic-icons/compare/refs/tags/1.1.2...HEAD)
 
