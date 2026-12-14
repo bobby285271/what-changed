@@ -16,7 +16,10 @@
 - [ ] [<code>cinnamon-screenshot: Flatten alpha before saving as JPEG</code>](https://github.com/linuxmint/cinnamon/commit/27cb3f564d9b98f17ec00a06541f0a4469f04846)
   - <sub>Keywords: <code>usr</code></sub>
 - [ ] [<code>endSessionDialog: Initialize the session manager proxy asynchronously</code>](https://github.com/linuxmint/cinnamon/commit/4889124ed7280713c2616e846dce695e330d1681)
-  - <sub>Tags: <code>master.lmde7</code> <code>master.mint27</code></sub>
+  - <sub>Tags: <code>master.mint27</code></sub>
+- [ ] [<code>6.8.7</code>](https://github.com/linuxmint/cinnamon/commit/a15ae2e466208e57ff4f4d8f9ab6a84c9a9cbbad)
+  - <sub>Tags: <code>6.8.7</code> <code>master.lmde7</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [cinnamon-control-center](https://github.com/linuxmint/cinnamon-control-center): [refs/tags/6.8.1 → HEAD](https://github.com/linuxmint/cinnamon-control-center/compare/refs/tags/6.8.1...HEAD)
 
@@ -24,9 +27,10 @@
 #### [cinnamon-desktop](https://github.com/linuxmint/cinnamon-desktop): [refs/tags/6.8.3 → HEAD](https://github.com/linuxmint/cinnamon-desktop/compare/refs/tags/6.8.3...HEAD)
 
 - [ ] [<code>Update format (#285)</code>](https://github.com/linuxmint/cinnamon-desktop/commit/3f33a10bd31268bbb7baf577b9dac604d298bc21)
-  - <sub>Tags: <code>master.mint27</code></sub>
 - [ ] [<code>l10n : Add kabyle locale (#286)</code>](https://github.com/linuxmint/cinnamon-desktop/commit/a9cf8f644a0f65dbb0fad080583f93fc712a2a95)
-  - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code></sub>
+- [ ] [<code>6.8.4</code>](https://github.com/linuxmint/cinnamon-desktop/commit/7f9c45ef583baf881b2ddf8647dc9b3cf28d7936)
+  - <sub>Tags: <code>6.8.4</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [cinnamon-menus](https://github.com/linuxmint/cinnamon-menus): [refs/tags/6.8.0 → HEAD](https://github.com/linuxmint/cinnamon-menus/compare/refs/tags/6.8.0...HEAD)
 
@@ -37,15 +41,18 @@
 #### [cinnamon-session](https://github.com/linuxmint/cinnamon-session): [refs/tags/6.8.0 → HEAD](https://github.com/linuxmint/cinnamon-session/compare/refs/tags/6.8.0...HEAD)
 
 - [ ] [<code>main.c: Wait for the compositor to exit when logging out of Wayland</code>](https://github.com/linuxmint/cinnamon-session/commit/2d7ea13d8ad74067020ae34cc7199f8464db54d2)
-  - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
+  - <sub>Tags: <code>master.mint22</code></sub>
 - [ ] [<code>6.8.1</code>](https://github.com/linuxmint/cinnamon-session/commit/1833d84585a855120a6f2e008df582b46c463b3a)
-  - <sub>Tags: <code>6.8.1</code></sub>
+  - <sub>Tags: <code>6.8.1</code> <code>master.lmde7</code> <code>master.mint27</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
 
 #### [cinnamon-settings-daemon](https://github.com/linuxmint/cinnamon-settings-daemon): [refs/tags/6.8.4 → HEAD](https://github.com/linuxmint/cinnamon-settings-daemon/compare/refs/tags/6.8.4...HEAD)
 
 - [ ] [<code>csd-backlight: Prefer raw backlights attached to a drm connector</code>](https://github.com/linuxmint/cinnamon-settings-daemon/commit/2c52f27a663fc6544025bf0c426a088340970484)
-  - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
+  - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code></sub>
+- [ ] [<code>6.8.5</code>](https://github.com/linuxmint/cinnamon-settings-daemon/commit/27c16fca163cd44cce7baaa381353461da5f106c)
+  - <sub>Tags: <code>6.8.5</code> <code>master.mint27</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [cinnamon-translations](https://github.com/linuxmint/cinnamon-translations): [refs/tags/6.8.2 → HEAD](https://github.com/linuxmint/cinnamon-translations/compare/refs/tags/6.8.2...HEAD)
 
@@ -85,15 +92,16 @@
 - [ ] [<code>x11: Fix "Adjust for TV" (underscan) not applying or updating correctly</code>](https://github.com/linuxmint/muffin/commit/b744724af55ebfd2d9bf56785724c5000ecf377b)
 - [ ] [<code>meta-seat-native.c: Fix keyboard LED sync</code>](https://github.com/linuxmint/muffin/commit/844c1d998f590b84d72e264f6f467bd12139eaf4)
 - [ ] [<code>main.c: Release logind session control before exiting</code>](https://github.com/linuxmint/muffin/commit/ab124865c61a6985d3f6a960034cae38f4bd6332)
-  - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 - [ ] [<code>6.8.9</code>](https://github.com/linuxmint/muffin/commit/479957e9a7a2e6e13eb3a90fe75b4731d181acf2)
-  - <sub>Tags: <code>6.8.9</code></sub>
+  - <sub>Tags: <code>6.8.9</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
 
 #### [nemo](https://github.com/linuxmint/nemo): [6.8.6 → HEAD](https://github.com/linuxmint/nemo/compare/6.8.6...HEAD)
 
 - [ ] [<code>centered-placement: handle stale grid marks when clearing for a selection (#3901)</code>](https://github.com/linuxmint/nemo/commit/8edbe7138eddabd9508920a10c71467a079c745a)
-  - <sub>Tags: <code>master.mint27</code></sub>
+- [ ] [<code>6.8.7</code>](https://github.com/linuxmint/nemo/commit/4aea5878ddc2ce4ce0e086980f080b14ed6f1111)
+  - <sub>Tags: <code>6.8.7</code> <code>master.mint27</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [nemo-emblems](https://github.com/linuxmint/nemo-extensions): [6.8.2 → HEAD](https://github.com/linuxmint/nemo-extensions/compare/6.8.2...HEAD)
 
