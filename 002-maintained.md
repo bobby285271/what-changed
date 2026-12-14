@@ -513,6 +513,12 @@
 - [ ] [<code>Fixing Markdown import issues.</code>](https://github.com/phase1geo/minder/commit/a883f4e5d011ffa5838b50992d28ea000c72d36b)
 - [ ] [<code>Fixing naming issue when importing multiple files.</code>](https://github.com/phase1geo/minder/commit/fbe81ae261d23371a88bab8a04901cc308a54b30)
 - [ ] [<code>Updating release notes.</code>](https://github.com/phase1geo/minder/commit/aebac5132211de05c511d0126bb99f7528b290ee)
+- [ ] [<code>Optimize ALL PNGs with: oxipng -z -o max -r .</code>](https://github.com/phase1geo/minder/commit/934d4970bae065dceaf19c03e2945545d89e10f9)
+- [ ] [<code>Fixing issues with tabs</code>](https://github.com/phase1geo/minder/commit/29a05a71279c42b15c657e2c99f42cfc7640eb36)
+- [ ] [<code>Fixing image output in Markdown format.</code>](https://github.com/phase1geo/minder/commit/d0264a0ca1d7966c1a6d2a3f702647528738d64b)
+- [ ] [<code>Fixing issues</code>](https://github.com/phase1geo/minder/commit/9f9c4029c72e218f421bf557548106671bb1ecb5)
+- [ ] [<code>Updating translations.</code>](https://github.com/phase1geo/minder/commit/699dcdb36a2c616be969d071cb5a40405f57b0d5)
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [pantheon-tweaks](https://github.com/pantheon-tweaks/pantheon-tweaks): [2.6.0 → HEAD](https://github.com/pantheon-tweaks/pantheon-tweaks/compare/2.6.0...HEAD)
 
@@ -604,6 +610,13 @@
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>command</code></sub>
 - [ ] [<code>remove comments (#2925)</code>](https://github.com/alainm23/planify/commit/4a292513a948a252045f085f359b51d66b1bfe6c)
+- [ ] [<code>Polish the main Preferences page (#2928)</code>](https://github.com/alainm23/planify/commit/41df52653f8ae12de1a3d08a883d3a7d5e70782f)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/19ed360ec088de6d8cf90e1662c6720ccd0aafcb)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>Skip CI for translation-only commits on main (#2929)</code>](https://github.com/alainm23/planify/commit/642db6d37b0e9fc41ec6eb0a92625b6e59921b7a)
+- [ ] [<code>Translations update from Hosted Weblate (#2910)</code>](https://github.com/alainm23/planify/commit/6d20660b73e5d2da630073e14c4330fcea19a7fb)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/1d7fdcca32ac6ed43912fbd1d3f86803f7b1e290)
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.4 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.4...HEAD)
 
