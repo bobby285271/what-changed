@@ -2798,6 +2798,7 @@
 - [ ] [<code>Add clang-format config</code>](https://github.com/xfce-mirror/xfdesktop/commit/0be72d866fc03ecb3438247ada2c2c076199d384)
 - [ ] [<code>Move monitors-changed handling into an idle function</code>](https://github.com/xfce-mirror/xfdesktop/commit/754a0d715113afe77a30d9f1aecc243d56022f34)
 - [ ] [<code>Save the image, not its link, when dropping from Firefox</code>](https://github.com/xfce-mirror/xfdesktop/commit/d51f43388ad66c489a29ebc052286a9188fd8971)
+- [ ] [<code>Don't freeze when dragging a web address over the desktop</code>](https://github.com/xfce-mirror/xfdesktop/commit/3333b3df006f0e85b27b35fa92fb0cd51b00e203)
 
 #### [xfwm4](https://github.com/xfce-mirror/xfwm4): [xfwm4-4.20.0 → HEAD](https://github.com/xfce-mirror/xfwm4/compare/xfwm4-4.20.0...HEAD)
 
