@@ -386,6 +386,7 @@
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
 - [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/libxfce4ui/commit/d9ae2f456e1eea7dde61c5749fbcdeb28e9acb0a)
+- [ ] [<code>Delete leftover code related to libstartup-notification</code>](https://github.com/xfce-mirror/libxfce4ui/commit/99d64edbe9642190a86f9a9b5d34d261404c2c7c)
 
 #### [libxfce4util](https://github.com/xfce-mirror/libxfce4util): [libxfce4util-4.20.0 → HEAD](https://github.com/xfce-mirror/libxfce4util/compare/libxfce4util-4.20.0...HEAD)
 
