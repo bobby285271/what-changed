@@ -617,6 +617,14 @@
 - [ ] [<code>Skip CI for translation-only commits on main (#2929)</code>](https://github.com/alainm23/planify/commit/642db6d37b0e9fc41ec6eb0a92625b6e59921b7a)
 - [ ] [<code>Translations update from Hosted Weblate (#2910)</code>](https://github.com/alainm23/planify/commit/6d20660b73e5d2da630073e14c4330fcea19a7fb)
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/1d7fdcca32ac6ed43912fbd1d3f86803f7b1e290)
+- [ ] [<code>Redesign the sidebar filters (#2931)</code>](https://github.com/alainm23/planify/commit/03559f37e29996df12ed2a5c74c871b0d7cf8500)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/b5a4f38beb0fbd7eb1d3dfe727683e7a79d2bf40)
+- [ ] [<code>Update Chrono to 1.0.2 (#2932)</code>](https://github.com/alainm23/planify/commit/10159ef4b9991980757e565a4b173733519b91cb)
+- [ ] [<code>Update Chrono to 1.0.3 (#2933)</code>](https://github.com/alainm23/planify/commit/ce8b56cceeb0579aaadcebf1a3e2397a9ca93bb9)
+- [ ] [<code>Translations update from Hosted Weblate (#2930)</code>](https://github.com/alainm23/planify/commit/9333ac548c5fd950c080147ff97ace5b0f82591e)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/83c6e7f6c811adbb7a2a12057fd521b49c4ee05b)
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.4 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.4...HEAD)
 
