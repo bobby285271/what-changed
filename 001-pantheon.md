@@ -66,6 +66,7 @@
 - [ ] [<code>Grid: inline namespace, explicit scope, SPDX header (#984)</code>](https://github.com/elementary/calendar/commit/d50c4611f25218465ac68b1528ae669e83576d35)
 - [ ] [<code>evolution-data-server: Update evolution-data-server-3.62.1.tar.xz to 3.62.2 (#985)</code>](https://github.com/elementary/calendar/commit/de3d061e16b6f6ffc7da7ea813527f81a813c9c9)
 - [ ] [<code>Metainfo: add 9.0.0 (#986)</code>](https://github.com/elementary/calendar/commit/8fdb36819c2c413d52cd23f7c5644565904237b9)
+- [ ] [<code>Fix recurrence ID check in event updates (#975)</code>](https://github.com/elementary/calendar/commit/994b86e00191b432f4fe3f0b7b731010445f7621)
 
 #### [pantheon.elementary-camera](https://github.com/elementary/camera): [9.0.0 → HEAD](https://github.com/elementary/camera/compare/9.0.0...HEAD)
 
@@ -78,6 +79,7 @@
 - [ ] [<code>Fix stale global search result badges (#1822)</code>](https://github.com/elementary/code/commit/07ba77be46b91318190a0cbd2331aef932c5e16a)
 - [ ] [<code>Flatpak: Bump platform to 9.1 (#1826)</code>](https://github.com/elementary/code/commit/51f673fe6e26a14131d6f395a808bc62d5f5c2cf)
 - [ ] [<code>Use document-edit-symbolic (#1829)</code>](https://github.com/elementary/code/commit/e2b4d11dc3763763815d1191f92c45261ddfb8c6)
+- [ ] [<code>Rename RDNN to io.elementary.contractor (#1686)</code>](https://github.com/elementary/code/commit/31e37e123f569b6ea01a996c1e682adcada3707d)
 
 #### [pantheon.elementary-dock](https://github.com/elementary/dock): [8.3.3 → HEAD](https://github.com/elementary/dock/compare/8.3.3...HEAD)
 
@@ -334,6 +336,7 @@
   - <sub>Keywords: <code>bin</code></sub>
 - [ ] [<code>Fix cover image size (#856)</code>](https://github.com/elementary/music/commit/903b7336fb5be7ac2cf8e3021a0b215207765da2)
   - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Don't claim audio/3gpp (#859)</code>](https://github.com/elementary/music/commit/3ac3237721272ee305ddd2d61b02684a9ea6127f)
 
 #### [pantheon.elementary-photos](https://github.com/elementary/photos): [8.0.2 → HEAD](https://github.com/elementary/photos/compare/8.0.2...HEAD)
 
@@ -350,6 +353,7 @@
 - [ ] [<code>Use document-edit-symbolic for the edit button (#859)</code>](https://github.com/elementary/photos/commit/f8b50e333fb5e78bd6e52ceeade83e573de42f29)
 - [ ] [<code>Hardcode elementary styles (#860)</code>](https://github.com/elementary/photos/commit/77dc038b7f5feacc9d7006d69bd1da3273ef42b5)
 - [ ] [<code>Fix WebP metadata loading (#858)</code>](https://github.com/elementary/photos/commit/cdbeca1c645d81b8ba18d397a3a6a7f096c4f341)
+- [ ] [<code>Rename RDNN to io.elementary.contractor (#835)</code>](https://github.com/elementary/photos/commit/3361854b254d365ed3f4ab826d4c1a61cbd574ee)
 
 #### [pantheon.elementary-screenshot](https://github.com/elementary/screenshot): [9.0.0 → HEAD](https://github.com/elementary/screenshot/compare/9.0.0...HEAD)
 
@@ -531,6 +535,7 @@
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>dependency</code></sub>
 - [ ] [<code>Metainfo: Add 9.0.0 (#463)</code>](https://github.com/elementary/settings-display/commit/14fd50089685fd3dcd86e8f85db40110ab7dff2d)
+- [ ] [<code>Hide Night Light on unsupported hardware (#457)</code>](https://github.com/elementary/settings-display/commit/5d51c8fb0144e062108d87687574fb1e09660033)
 
 #### [pantheon.switchboard-plug-keyboard](https://github.com/elementary/settings-keyboard): [8.1.1 → HEAD](https://github.com/elementary/settings-keyboard/compare/8.1.1...HEAD)
 
@@ -576,6 +581,9 @@
 - [ ] [<code>Use RDNN icon name (#123)</code>](https://github.com/elementary/settings-notifications/commit/46fba495be5e6138e5948e53b24d73fcec6e9591)
 - [ ] [<code>Actions: Update gettext-template (#124)</code>](https://github.com/elementary/settings-notifications/commit/3a289a7adfbc56608cc96c39e1cb1fd4a176ec2b)
 - [ ] [<code>AppEntry: use Granite.HeaderLabel (#125)</code>](https://github.com/elementary/settings-notifications/commit/991105a45e02a2d8c421b5a38aab3df3aaa781e0)
+- [ ] [<code>SettingsOption: Use media queries, fix Granite deprecation (#126)</code>](https://github.com/elementary/settings-notifications/commit/a71531c7ed0e8c323ffcaa966ab0383376cb48eb)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>dependency</code></sub>
 
 #### [pantheon.switchboard-plug-onlineaccounts](https://github.com/elementary/settings-onlineaccounts): [8.0.2 → HEAD](https://github.com/elementary/settings-onlineaccounts/compare/8.0.2...HEAD)
 
