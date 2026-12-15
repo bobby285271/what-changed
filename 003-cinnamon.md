@@ -143,7 +143,31 @@
 
 - [ ] [<code>l10n: Update translations</code>](https://github.com/linuxmint/xreader/commit/d40a3ba240e25e25a7dc00f6a25af04fa4650886)
 - [ ] [<code>4.6.13</code>](https://github.com/linuxmint/xreader/commit/3870681f24216569f27a29f62e09b5fa98bab3de)
-  - <sub>Tags: <code>4.6.13</code> <code>master.lmde7</code> <code>master.mint22</code></sub>
+  - <sub>Tags: <code>4.6.13</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>comics: Do not trust the size of archive entries</code>](https://github.com/linuxmint/xreader/commit/3bc34dfaa903bbd69e0a9fd6179c01c44f613db3)
+- [ ] [<code>synctex: Reject negative tags and lines</code>](https://github.com/linuxmint/xreader/commit/6b24d85cb0e54b338357f8c98af965d88758ca0c)
+- [ ] [<code>synctex: Do not read out of bounds in forward search</code>](https://github.com/linuxmint/xreader/commit/2e752ddc15044eddc9f6912937b86cb03e81416e)
+- [ ] [<code>dvi: Fix buffer overflow reading the TFM font family</code>](https://github.com/linuxmint/xreader/commit/8d8ee49fa4ab6a8cbe5c1be9a7ef371ce51c9e9b)
+- [ ] [<code>dvi: Check fread() results in mdvi-lib</code>](https://github.com/linuxmint/xreader/commit/342d4e3c497d58ce19ee4ec381e833806aa16e23)
+- [ ] [<code>dvi: Fix out-of-bounds write in mdvi read_string()</code>](https://github.com/linuxmint/xreader/commit/f80e89ab8ed598ccad4a03bd2e4629e1ce389293)
+- [ ] [<code>dvi: Reject invalid VF packet lengths</code>](https://github.com/linuxmint/xreader/commit/83e4ea0c62aa4feba0ac814ec02180812ed7d798)
+- [ ] [<code>dvi: Validate the tables of TFM and OFM font files</code>](https://github.com/linuxmint/xreader/commit/2da01194886292e8ea57e41f8ec4ab233fcbd575)
+- [ ] [<code>dvi: Reject VF fonts without characters</code>](https://github.com/linuxmint/xreader/commit/6fb782c5d8f041511a65b59efae771fd8eef5a94)
+- [ ] [<code>dvi: Fix stack overflow on a truncated PK preamble</code>](https://github.com/linuxmint/xreader/commit/e3b0c2aeecf531542754ba7183b70a330df90b04)
+- [ ] [<code>dvi: Detect short reads in the DVI reader</code>](https://github.com/linuxmint/xreader/commit/9a9f905f15fac5226b1886bd3448a1f98161f6da)
+- [ ] [<code>dvi: Fix out-of-bounds read parsing DVI color specials</code>](https://github.com/linuxmint/xreader/commit/103cee0691c81299b95ddc05236d01d57bca951c)
+- [ ] [<code>dvi: Fix an endless font search</code>](https://github.com/linuxmint/xreader/commit/08fe761a73670a87b2934935ab4d7ffd088c0a5b)
+- [ ] [<code>dvi: Validate packed glyphs of PK fonts</code>](https://github.com/linuxmint/xreader/commit/1aea4f011b71b0ddebf1d4d864ea5c0a1c8bc69c)
+- [ ] [<code>ev-application: Escape field codes in the arguments passed to ev_spawn</code>](https://github.com/linuxmint/xreader/commit/3866d220e6e578e2d63a5378013cb7db77c86702)
+- [ ] [<code>ev-sidebar-annotations: Escape annotation text shown in the sidebar</code>](https://github.com/linuxmint/xreader/commit/fd6b02fb3571e79704be0aa85a85c42675f46fb9)
+- [ ] [<code>thumbnailer: Initialize locale to fix comics with non-ASCII filenames</code>](https://github.com/linuxmint/xreader/commit/af265042ba4656bc11d2e38cf7ca13a93db6186b)
+- [ ] [<code>djvu: Implement the text interface</code>](https://github.com/linuxmint/xreader/commit/228a1359160971798f4593ccb3d6d20d9fff1f51)
+- [ ] [<code>comics: Speed up opening comic book archives</code>](https://github.com/linuxmint/xreader/commit/f8df452e00a22b51500ddeb68c3aaa720373a40e)
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>comics: Stop reading image headers after 256 kB</code>](https://github.com/linuxmint/xreader/commit/9e347a09b29161a73b4d8548d67551ad4113b9ec)
+- [ ] [<code>4.8.0</code>](https://github.com/linuxmint/xreader/commit/4662afa332b283225a1c7f3b952f0ad5ee4db2ac)
+  - <sub>Tags: <code>4.8.0</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
 
 #### [xviewer](https://github.com/linuxmint/xviewer): [3.4.20 → HEAD](https://github.com/linuxmint/xviewer/compare/3.4.20...HEAD)
@@ -168,12 +192,8 @@
   - <sub>Tags: <code>2.2.14</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
 
-#### [sticky](https://github.com/linuxmint/sticky): [1.35 → HEAD](https://github.com/linuxmint/sticky/compare/1.35...HEAD)
+#### [sticky](https://github.com/linuxmint/sticky): [1.36 → HEAD](https://github.com/linuxmint/sticky/compare/1.36...HEAD)
 
-- [ ] [<code>l10n: Update translations</code>](https://github.com/linuxmint/sticky/commit/60456c63e7da911ed8ff0862740eec326950bcbb)
-- [ ] [<code>1.36</code>](https://github.com/linuxmint/sticky/commit/92f1e788a4e1d7b028a2beb8c53f5601f2945c76)
-  - <sub>Tags: <code>1.36</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
-  - <sub>Files: <code>meson.build</code></sub>
 
 #### [timeshift-unwrapped](https://github.com/linuxmint/timeshift): [refs/tags/26.11.2 → HEAD](https://github.com/linuxmint/timeshift/compare/refs/tags/26.11.2...HEAD)
 
