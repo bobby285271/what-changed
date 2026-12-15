@@ -520,6 +520,7 @@
 - [ ] [<code>Updating translations.</code>](https://github.com/phase1geo/minder/commit/699dcdb36a2c616be969d071cb5a40405f57b0d5)
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>Updating translation files.</code>](https://github.com/phase1geo/minder/commit/f3ac7369d6734401da5abce4a54f36c52ff3a0fd)
+  - <sub>Tags: <code>3.1.0</code></sub>
 
 #### [pantheon-tweaks](https://github.com/pantheon-tweaks/pantheon-tweaks): [2.6.0 → HEAD](https://github.com/pantheon-tweaks/pantheon-tweaks/compare/2.6.0...HEAD)
 
@@ -626,6 +627,10 @@
 - [ ] [<code>Update Chrono to 1.0.3 (#2933)</code>](https://github.com/alainm23/planify/commit/ce8b56cceeb0579aaadcebf1a3e2397a9ca93bb9)
 - [ ] [<code>Translations update from Hosted Weblate (#2930)</code>](https://github.com/alainm23/planify/commit/9333ac548c5fd950c080147ff97ace5b0f82591e)
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/83c6e7f6c811adbb7a2a12057fd521b49c4ee05b)
+- [ ] [<code>Bounce Quick Add when a task is added (#2934)</code>](https://github.com/alainm23/planify/commit/355b7cc88bb4a603197c9fc72f03b88238046a77)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/4d57aa29e88f7d128d6a15c5cc8d09faa2936a94)
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.4 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.4...HEAD)
 
