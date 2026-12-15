@@ -712,6 +712,8 @@
 - [ ] [<code>XfwWindowWayland: Invalidate the cached window icon on changes</code>](https://github.com/xfce-mirror/libxfce4windowing/commit/4efd517009bcd0d0f71f86c81188a71da35f8a14)
 - [ ] [<code>build: Be more explicit about use of submodule</code>](https://github.com/xfce-mirror/libxfce4windowing/commit/917336667a2c65924ded188dfccc46d4300558c5)
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Update xfce-wayland-protocols and fix issues</code>](https://github.com/xfce-mirror/libxfce4windowing/commit/590d7c0beb54be7197be23e493740cc53d5f83c4)
+- [ ] [<code>Match desktop files by StartupWMClass, preferring visible ones</code>](https://github.com/xfce-mirror/libxfce4windowing/commit/df52ea9688d416ff77d779545dab34d19d131f5f)
 
 #### [thunar](https://github.com/xfce-mirror/thunar): [thunar-4.20.0 → HEAD](https://github.com/xfce-mirror/thunar/compare/thunar-4.20.0...HEAD)
 
@@ -1567,6 +1569,7 @@
 - [ ] [<code>Add gettext 1.0 to the build container</code>](https://github.com/xfce-mirror/xfce4-dev-tools/commit/0f7ab450b81431f1ad7d5712668d7b0af28ca2dc)
 - [ ] [<code>Install transifex CLI tool into the build container</code>](https://github.com/xfce-mirror/xfce4-dev-tools/commit/63b333fc4a501f256e4657545a324fcc5ca0abdf)
   - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
+- [ ] [<code>ci: Add libgweather-4-dev to the build container</code>](https://github.com/xfce-mirror/xfce4-dev-tools/commit/2b4b2065bb44883555408d301257ec2eb31c9377)
 
 #### [xfce4-panel](https://github.com/xfce-mirror/xfce4-panel): [xfce4-panel-4.20.0 → HEAD](https://github.com/xfce-mirror/xfce4-panel/compare/xfce4-panel-4.20.0...HEAD)
 
@@ -2499,6 +2502,7 @@
 - [ ] [<code>Add git command to clone submodules in README</code>](https://github.com/xfce-mirror/xfce4-settings/commit/d670e68bf5361dae24e1977f1d678caf376d39c5)
   - <sub>Keywords: <code>command</code></sub>
 - [ ] [<code>Appearance: show the font rendering options on Wayland</code>](https://github.com/xfce-mirror/xfce4-settings/commit/94b264734b748432ef3b68e8065f011e15a6722a)
+- [ ] [<code>Update submodule url</code>](https://github.com/xfce-mirror/xfce4-settings/commit/1f32706310a51c8b484ceae69a6ad05311e87eaa)
 
 #### [xfconf](https://github.com/xfce-mirror/xfconf): [xfconf-4.20.0 → HEAD](https://github.com/xfce-mirror/xfconf/compare/xfconf-4.20.0...HEAD)
 
