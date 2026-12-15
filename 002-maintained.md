@@ -519,6 +519,7 @@
 - [ ] [<code>Fixing issues</code>](https://github.com/phase1geo/minder/commit/9f9c4029c72e218f421bf557548106671bb1ecb5)
 - [ ] [<code>Updating translations.</code>](https://github.com/phase1geo/minder/commit/699dcdb36a2c616be969d071cb5a40405f57b0d5)
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Updating translation files.</code>](https://github.com/phase1geo/minder/commit/f3ac7369d6734401da5abce4a54f36c52ff3a0fd)
 
 #### [pantheon-tweaks](https://github.com/pantheon-tweaks/pantheon-tweaks): [2.6.0 → HEAD](https://github.com/pantheon-tweaks/pantheon-tweaks/compare/2.6.0...HEAD)
 
