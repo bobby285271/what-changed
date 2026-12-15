@@ -47,6 +47,9 @@
 - [ ] [<code>evolution-data-server: Update evolution-data-server-3.62.1.tar.xz to 3.62.2 (#985)</code>](https://github.com/elementary/calendar/commit/de3d061e16b6f6ffc7da7ea813527f81a813c9c9)
 - [ ] [<code>Metainfo: add 9.0.0 (#986)</code>](https://github.com/elementary/calendar/commit/8fdb36819c2c413d52cd23f7c5644565904237b9)
 - [ ] [<code>Fix recurrence ID check in event updates (#975)</code>](https://github.com/elementary/calendar/commit/994b86e00191b432f4fe3f0b7b731010445f7621)
+- [ ] [<code>Release 9.0.0 (#987)</code>](https://github.com/elementary/calendar/commit/7aec852b8468de16e97a70f9659ebb940d45e882)
+  - <sub>Tags: <code>9.0.0</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [pantheon.elementary-camera](https://github.com/elementary/camera): [9.0.0 → HEAD](https://github.com/elementary/camera/compare/9.0.0...HEAD)
 
@@ -97,6 +100,8 @@
 - [ ] [<code>Release 9.0.0 (#630)</code>](https://github.com/elementary/dock/commit/c7becc59031e3b0d40d8dfd98ab3bab0ec5f84fe)
   - <sub>Tags: <code>9.0.0</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Adjust to new gala dbus names (#631)</code>](https://github.com/elementary/dock/commit/8ec68933021c114c141c3241d2eea7cf9e079e12)
+- [ ] [<code>Metainfo: add 9.1.0 (#632)</code>](https://github.com/elementary/dock/commit/a035a7296f044b396c41447f843d5ac6b4da1113)
 
 #### [pantheon.elementary-feedback](https://github.com/elementary/feedback): [refs/tags/8.1.1 → HEAD](https://github.com/elementary/feedback/compare/refs/tags/8.1.1...HEAD)
 
@@ -344,6 +349,10 @@
 - [ ] [<code>Require Gtk 4.20 (#412)</code>](https://github.com/elementary/switchboard/commit/0381af7c534f3b9c50bcf4ba413235d7a9c850eb)
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>Update release.yml</code>](https://github.com/elementary/switchboard/commit/33f06cc5bde47031f9452034a3accc29ac9ce0a7)
+- [ ] [<code>Release 9.0.0 (#413)</code>](https://github.com/elementary/switchboard/commit/5ee064b6ca78323317b209d1891aa549f5460f79)
+  - <sub>Tags: <code>9.0.0</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 ## apps/switchboard-plugs
 
 #### [pantheon.switchboard-plug-about](https://github.com/elementary/settings-system): [refs/tags/8.2.3 → HEAD](https://github.com/elementary/settings-system/compare/refs/tags/8.2.3...HEAD)
@@ -387,6 +396,7 @@
 #### [pantheon.switchboard-plug-keyboard](https://github.com/elementary/settings-keyboard): [9.0.0 → HEAD](https://github.com/elementary/settings-keyboard/compare/9.0.0...HEAD)
 
 - [ ] [<code>Update release.yml</code>](https://github.com/elementary/settings-keyboard/commit/151314c9abce7eefebd2e0e799d239e0b7051e89)
+- [ ] [<code>Adjust to new gala dbus name (#583)</code>](https://github.com/elementary/settings-keyboard/commit/284178776b8c83fac2ef9606f78ef6242cb15f1e)
 
 #### [pantheon.switchboard-plug-mouse-touchpad](https://github.com/elementary/settings-mouse-touchpad): [refs/tags/8.1.0 → HEAD](https://github.com/elementary/settings-mouse-touchpad/compare/refs/tags/8.1.0...HEAD)
 
@@ -451,6 +461,9 @@
   - <sub>Keywords: <code>bin</code></sub>
 - [ ] [<code>Appearance: Fix reduced motion binding (#504)</code>](https://github.com/elementary/settings-desktop/commit/5eed51dd12028a1a8b7d68c699ccbcc475ea00db)
 - [ ] [<code>Metainfo: Add 9.0.0 (#506)</code>](https://github.com/elementary/settings-desktop/commit/cefb5686e3fee16a1571c15ddead9169bcd27719)
+- [ ] [<code>Release 9.0.0 (#507)</code>](https://github.com/elementary/settings-desktop/commit/47e87238f087342cdf9b422c7d4fd9ca6d567737)
+  - <sub>Tags: <code>9.0.0</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [pantheon.switchboard-plug-parental-controls](https://github.com/elementary/settings-screentime-limits): [refs/tags/8.0.2 → HEAD](https://github.com/elementary/settings-screentime-limits/compare/refs/tags/8.0.2...HEAD)
 
@@ -621,6 +634,8 @@
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>bin</code></sub>
 - [ ] [<code>Resource caps and numlock icons (#924)</code>](https://github.com/elementary/greeter/commit/e3aee05f53ff6d8b00d9ed3da7743a5260cb9859)
+- [ ] [<code>Adjust to new gala dbus name (#926)</code>](https://github.com/elementary/greeter/commit/90bcf5b1a5d9ad817f0768bf28d6fab795191cfd)
+  - <sub>Keywords: <code>bin</code></sub>
 
 #### [pantheon.elementary-onboarding](https://github.com/elementary/onboarding): [8.1.0 → HEAD](https://github.com/elementary/onboarding/compare/8.1.0...HEAD)
 
@@ -662,6 +677,11 @@
 - [ ] [<code>Release 9.0.0 (#112)</code>](https://github.com/elementary/session-settings/commit/4065ad2dbfa9ce30a33375a32bce78d4037d62b6)
   - <sub>Tags: <code>9.0.0</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Adjust to new gala unit (#113)</code>](https://github.com/elementary/session-settings/commit/be154695f14f1601c7b9595df71cc1e852cfc87c)
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Drop X11 session (#114)</code>](https://github.com/elementary/session-settings/commit/e05b0ad0d902d4db905c89aa8f6897d25001c719)
+  - <sub>Files: <code>meson.build</code> <code>meson_options.txt</code></sub>
+  - <sub>Keywords: <code>exec</code></sub>
 
 #### [pantheon.elementary-shortcut-overlay](https://github.com/elementary/shortcut-overlay): [8.1.0 → HEAD](https://github.com/elementary/shortcut-overlay/compare/8.1.0...HEAD)
 
@@ -782,6 +802,22 @@
 - [ ] [<code>Metainfo: add 9.0.0 (#2999)</code>](https://github.com/elementary/gala/commit/e7d0278fbd05b89de0430b1deb3513e9f5f53f77)
 - [ ] [<code>Update release.yml</code>](https://github.com/elementary/gala/commit/acdaf5cd8d408972e9865745a602675a80f17646)
 - [ ] [<code>Fix window screenshot bitmap cleanup (#3002)</code>](https://github.com/elementary/gala/commit/2c863556d3ed1338c48299901da00f42a59ceca1)
+- [ ] [<code>Unify DBus names (#3004)</code>](https://github.com/elementary/gala/commit/a8aaf706626132514d34ea9f706188bc10f9c4df)
+  - <sub>Keywords: <code>exec</code></sub>
+- [ ] [<code>Gesture: Add begin_centroid</code>](https://github.com/elementary/gala/commit/1538ede5e7ca9763e27d3fb37d5d7a684b3d0cd2)
+- [ ] [<code>Introduce EdgeSwipeTrigger</code>](https://github.com/elementary/gala/commit/51c4133d726571a492c25b3ff40e3946956c4ee7)
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>MultitaskingView: Use EdgeSwipeTrigger</code>](https://github.com/elementary/gala/commit/f07b88e7264d18f3c58ad2dee65959e0ac800f74)
+- [ ] [<code>MutterTestCase: Allow adding async test methods</code>](https://github.com/elementary/gala/commit/c4f0d64fc1b1aed4d1660e2b7b77cf21ffb9e447)
+- [ ] [<code>Add a TransitionBuilder test</code>](https://github.com/elementary/gala/commit/1260ae7b3f79d49020fc413c841ac6ecd758489b)
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>InputMethod: Support HIDDEN_TEXT hint (#3007)</code>](https://github.com/elementary/gala/commit/42aeb701b5e45bb16c3efe0a69299d52f3a0a90e)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>Metainfo: add bug #2851 (#3008)</code>](https://github.com/elementary/gala/commit/7621d47f0da391900e66aea906bf3e8a8a8bf05c)
+- [ ] [<code>Cleanup systemd units (#3009)</code>](https://github.com/elementary/gala/commit/8608015f62fe2af6fddfc0174600153766efeda6)
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>DwellClickTimer: fix crash in signal handler (#3001)</code>](https://github.com/elementary/gala/commit/96b6801e4af7cfd779ee5eb9e3e2106ea443e6f3)
 
 #### [pantheon.wingpanel](https://github.com/elementary/wingpanel): [refs/tags/8.0.4 → HEAD](https://github.com/elementary/wingpanel/compare/refs/tags/8.0.4...HEAD)
 
@@ -871,6 +907,7 @@
 - [ ] [<code>PanelWindow: Fix gap between maximized window and wingpanel (#745)</code>](https://github.com/elementary/wingpanel/commit/7a3cb891acdb1559bb82b38a1724712d639f2d11)
 - [ ] [<code>PopoverManager: DRY and organize current_indicator setter (#734)</code>](https://github.com/elementary/wingpanel/commit/f5f0f9de76219782f914902241b1205bad45f756)
 - [ ] [<code>Metainfo: Add 9.0.0 (#750)</code>](https://github.com/elementary/wingpanel/commit/f3db70302cc6995cfdfd6c55a65db5f9f45b9db1)
+- [ ] [<code>Adjust to new gala dbus name (#753)</code>](https://github.com/elementary/wingpanel/commit/5a62002d52064f6b7fde7ea166a7856a4e279951)
 ## desktop/wingpanel-indicators
 
 #### [pantheon.wingpanel-applications-menu](https://github.com/elementary/applications-menu): [refs/tags/8.0.4 → HEAD](https://github.com/elementary/applications-menu/compare/refs/tags/8.0.4...HEAD)
@@ -1016,6 +1053,7 @@
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>dependency</code></sub>
 - [ ] [<code>Metainfo: Add 9.0.0 (#163)</code>](https://github.com/elementary/wingpanel-indicator-keyboard/commit/b14395754ba98f4622cb0fd3d947115e9e93414f)
+- [ ] [<code>Adjust to new Gala DBus name (#166)</code>](https://github.com/elementary/wingpanel-indicator-keyboard/commit/6e392db6865b75adaaa1fe8ef663f34460035398)
 
 #### [pantheon.wingpanel-indicator-network](https://github.com/elementary/wingpanel-indicator-network): [refs/tags/8.0.1 → HEAD](https://github.com/elementary/wingpanel-indicator-network/compare/refs/tags/8.0.1...HEAD)
 
@@ -1539,6 +1577,7 @@
 - [ ] [<code>Release 9.0.0 (#256)</code>](https://github.com/elementary/settings-daemon/commit/d997f04d9e9caef4828b6c8239ee77af58ffef1a)
   - <sub>Tags: <code>9.0.0</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Adjust to new gala dbus name (#258)</code>](https://github.com/elementary/settings-daemon/commit/403e5e56d645bb40166a8b203c02f1961b522da7)
 
 #### [pantheon.pantheon-agent-geoclue2](https://github.com/elementary/pantheon-agent-geoclue2): [1.0.6 → HEAD](https://github.com/elementary/pantheon-agent-geoclue2/compare/1.0.6...HEAD)
 
@@ -1553,6 +1592,7 @@
 
 #### [pantheon.xdg-desktop-portal-pantheon](https://github.com/elementary/portals): [refs/tags/8.3.0 → HEAD](https://github.com/elementary/portals/compare/refs/tags/8.3.0...HEAD)
 
+- [ ] [<code>DesktopIntegration: Use new dbus name (#206)</code>](https://github.com/elementary/portals/commit/536631d1afe338b65c7cb3cb13f1e717b5a87e69)
 ## repos
 
 #### [os](https://github.com/elementary/os): [8.0.0-rc3 → HEAD](https://github.com/elementary/os/compare/8.0.0-rc3...HEAD)
