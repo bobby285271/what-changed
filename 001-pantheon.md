@@ -466,6 +466,9 @@
 - [ ] [<code>Icons: update for GTK 4.22 (#298)</code>](https://github.com/elementary/settings-power/commit/0c37ddfe683241bdbe43ad84ff73a5cd19f3587e)
 - [ ] [<code>Actions: Update gettext-template (#299)</code>](https://github.com/elementary/settings-power/commit/0e19f2b738e1c709f6008ac66273423a59a0ff70)
 - [ ] [<code>Metainfo: add 9.0.0 (#302)</code>](https://github.com/elementary/settings-power/commit/b59f596c61bb82ecaadfffbf48247d313c9182a6)
+- [ ] [<code>Use gala's brightness interface (#301)</code>](https://github.com/elementary/settings-power/commit/1fbd2ce977d41201c599f82d68def558092041c0)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>org.gnome.desktop</code></sub>
 
 #### [pantheon.switchboard-plug-printers](https://github.com/elementary/settings-printers): [refs/tags/8.0.2 → HEAD](https://github.com/elementary/settings-printers/compare/refs/tags/8.0.2...HEAD)
 
