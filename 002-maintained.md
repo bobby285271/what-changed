@@ -657,6 +657,9 @@
 - [ ] [<code>Select a range of tasks with Shift+click (#2946)</code>](https://github.com/alainm23/planify/commit/930d827a10b1f45c9eb1f552a0c10da5183ea069)
   - <sub>Keywords: <code>bin</code></sub>
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/1415f3fc84c71e9bb57e3f93c792e55edb2b6647)
+- [ ] [<code>Move the focused task with Alt+Up and Alt+Down (#2948)</code>](https://github.com/alainm23/planify/commit/592f8bfbbfd79e2684971c63fbf979e8f0a0219b)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/88052670616e9bd6a97a0cb025462f5e9abc2a1b)
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.4 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.4...HEAD)
 
