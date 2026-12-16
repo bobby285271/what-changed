@@ -650,6 +650,13 @@
 - [ ] [<code>remove comments (#2943)</code>](https://github.com/alainm23/planify/commit/b7d320230eeff3636444d0e5eb72646553083c58)
   - <sub>Keywords: <code>bin</code></sub>
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/dabab89c4ca12ce391c84158d365c60a46f27b2e)
+- [ ] [<code>Undo deleting a task with Ctrl+Z (#2944)</code>](https://github.com/alainm23/planify/commit/a52b58cd7019ea84f85849b7a411bce861930235)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/b62d11f31667235acc848543828b1318af64da3a)
+- [ ] [<code>Close views opened in their own window with Ctrl+W (#2945)</code>](https://github.com/alainm23/planify/commit/bf6d2b8b7b93eedf7a3598ddf01fd8868bd55306)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/58e06d0113104a210ae699d505217d706c3b374f)
+- [ ] [<code>Select a range of tasks with Shift+click (#2946)</code>](https://github.com/alainm23/planify/commit/930d827a10b1f45c9eb1f552a0c10da5183ea069)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/1415f3fc84c71e9bb57e3f93c792e55edb2b6647)
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.4 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.4...HEAD)
 
