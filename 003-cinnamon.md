@@ -16,10 +16,15 @@
 - [ ] [<code>cinnamon-screenshot: Flatten alpha before saving as JPEG</code>](https://github.com/linuxmint/cinnamon/commit/27cb3f564d9b98f17ec00a06541f0a4469f04846)
   - <sub>Keywords: <code>usr</code></sub>
 - [ ] [<code>endSessionDialog: Initialize the session manager proxy asynchronously</code>](https://github.com/linuxmint/cinnamon/commit/4889124ed7280713c2616e846dce695e330d1681)
-  - <sub>Tags: <code>master.mint27</code></sub>
 - [ ] [<code>6.8.7</code>](https://github.com/linuxmint/cinnamon/commit/a15ae2e466208e57ff4f4d8f9ab6a84c9a9cbbad)
-  - <sub>Tags: <code>6.8.7</code> <code>master.lmde7</code></sub>
+  - <sub>Tags: <code>6.8.7</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>workspace-switcher: Disconnect all signals when the applet is removed</code>](https://github.com/linuxmint/cinnamon/commit/a4421eed08b95834fc7a34b7101aabe1695e14e8)
+  - <sub>Keywords: <code>usr</code></sub>
+- [ ] [<code>cinnamon-looking-glass: Add window backend column to window list.</code>](https://github.com/linuxmint/cinnamon/commit/d0864b1777143734c9b4559c3227a1a97f429226)
+  - <sub>Keywords: <code>usr</code></sub>
+- [ ] [<code>backgrounds: Don't drop slideshow rotations when connectors are renamed</code>](https://github.com/linuxmint/cinnamon/commit/fea4cc29dd283efbb124e4dd4b5b68c3d3b6fb3b)
+  - <sub>Tags: <code>master.lmde7</code> <code>master.mint27</code></sub>
 
 #### [cinnamon-control-center](https://github.com/linuxmint/cinnamon-control-center): [refs/tags/6.8.1 → HEAD](https://github.com/linuxmint/cinnamon-control-center/compare/refs/tags/6.8.1...HEAD)
 
@@ -54,12 +59,8 @@
   - <sub>Tags: <code>6.8.5</code> <code>master.mint27</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
 
-#### [cinnamon-translations](https://github.com/linuxmint/cinnamon-translations): [refs/tags/6.8.2 → HEAD](https://github.com/linuxmint/cinnamon-translations/compare/refs/tags/6.8.2...HEAD)
+#### [cinnamon-translations](https://github.com/linuxmint/cinnamon-translations): [refs/tags/6.8.3 → HEAD](https://github.com/linuxmint/cinnamon-translations/compare/refs/tags/6.8.3...HEAD)
 
-- [ ] [<code>Update translations</code>](https://github.com/linuxmint/cinnamon-translations/commit/4754ecf592c39d1a91939d11377e13b65c4e1a6c)
-  - <sub>Keywords: <code>bin</code> <code>usr</code> <code>command</code></sub>
-- [ ] [<code>6.8.3</code>](https://github.com/linuxmint/cinnamon-translations/commit/6b5711547549bbb5b874a236620f7cde6d19ddcf)
-  - <sub>Tags: <code>6.8.3</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
 #### [cjs](https://github.com/linuxmint/cjs): [refs/tags/140.3 → HEAD](https://github.com/linuxmint/cjs/compare/refs/tags/140.3...HEAD)
 
@@ -93,8 +94,10 @@
 - [ ] [<code>meta-seat-native.c: Fix keyboard LED sync</code>](https://github.com/linuxmint/muffin/commit/844c1d998f590b84d72e264f6f467bd12139eaf4)
 - [ ] [<code>main.c: Release logind session control before exiting</code>](https://github.com/linuxmint/muffin/commit/ab124865c61a6985d3f6a960034cae38f4bd6332)
 - [ ] [<code>6.8.9</code>](https://github.com/linuxmint/muffin/commit/479957e9a7a2e6e13eb3a90fe75b4731d181acf2)
-  - <sub>Tags: <code>6.8.9</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
+  - <sub>Tags: <code>6.8.9</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>window: Don't unstick a window when a transient changes workspace</code>](https://github.com/linuxmint/muffin/commit/b97f3732c3fd35646c79e1520b310f0759b93526)
+  - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
 #### [nemo](https://github.com/linuxmint/nemo): [6.8.6 → HEAD](https://github.com/linuxmint/nemo/compare/6.8.6...HEAD)
 
@@ -170,12 +173,8 @@
   - <sub>Tags: <code>4.8.0</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
 
-#### [xviewer](https://github.com/linuxmint/xviewer): [3.4.20 → HEAD](https://github.com/linuxmint/xviewer/compare/3.4.20...HEAD)
+#### [xviewer](https://github.com/linuxmint/xviewer): [3.4.21 → HEAD](https://github.com/linuxmint/xviewer/compare/3.4.21...HEAD)
 
-- [ ] [<code>l10n: Update translations</code>](https://github.com/linuxmint/xviewer/commit/c2921cde13c63697b6fd2e2a6b3d563a18923c14)
-- [ ] [<code>3.4.21</code>](https://github.com/linuxmint/xviewer/commit/00afecd91274621d46998cca519454375a4e15ff)
-  - <sub>Tags: <code>3.4.21</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
-  - <sub>Files: <code>meson.build</code></sub>
 ## random
 
 #### [hypnotix](https://github.com/linuxmint/hypnotix): [refs/tags/5.12 → HEAD](https://github.com/linuxmint/hypnotix/compare/refs/tags/5.12...HEAD)
@@ -184,13 +183,10 @@
 - [ ] [<code>5.13</code>](https://github.com/linuxmint/hypnotix/commit/a9323bb689008f28318d7d3209d8260530db06c8)
   - <sub>Tags: <code>5.13</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
-#### [lightdm-slick-greeter](https://github.com/linuxmint/slick-greeter): [2.2.13 → HEAD](https://github.com/linuxmint/slick-greeter/compare/2.2.13...HEAD)
+#### [lightdm-slick-greeter](https://github.com/linuxmint/slick-greeter): [2.2.14 → HEAD](https://github.com/linuxmint/slick-greeter/compare/2.2.14...HEAD)
 
-- [ ] [<code>prompt-box.vala: Disable the session selector for logged-in users</code>](https://github.com/linuxmint/slick-greeter/commit/269cde6a379c572c60ad933db71f423aec28186e)
-- [ ] [<code>l10n: Update translations</code>](https://github.com/linuxmint/slick-greeter/commit/a9a93c4811b9a7d19ab34bd6845cee0f5179174b)
-- [ ] [<code>2.2.14</code>](https://github.com/linuxmint/slick-greeter/commit/7fe361dc75ac56de66e3f9ffdf4877e2dcd07805)
-  - <sub>Tags: <code>2.2.14</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
-  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>user-list.vala: Don't assume the live session user is logged in</code>](https://github.com/linuxmint/slick-greeter/commit/1c5da3f1e953714ad380b90ef1d0d0d8c4f06680)
+  - <sub>Tags: <code>master.lmde7</code></sub>
 
 #### [sticky](https://github.com/linuxmint/sticky): [1.36 → HEAD](https://github.com/linuxmint/sticky/compare/1.36...HEAD)
 
@@ -210,12 +206,8 @@
   - <sub>Tags: <code>3.9.5</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
 
-#### [xdg-desktop-portal-xapp](https://github.com/linuxmint/xdg-desktop-portal-xapp): [1.2.3 → HEAD](https://github.com/linuxmint/xdg-desktop-portal-xapp/compare/1.2.3...HEAD)
+#### [xdg-desktop-portal-xapp](https://github.com/linuxmint/xdg-desktop-portal-xapp): [1.2.4 → HEAD](https://github.com/linuxmint/xdg-desktop-portal-xapp/compare/1.2.4...HEAD)
 
-- [ ] [<code>l10n: Update translations</code>](https://github.com/linuxmint/xdg-desktop-portal-xapp/commit/b5b3486104a951070c0dce7dc4c4b4b58a74182b)
-- [ ] [<code>1.2.4</code>](https://github.com/linuxmint/xdg-desktop-portal-xapp/commit/4024d02748c63807e35723f66293d0051571989e)
-  - <sub>Tags: <code>1.2.4</code> <code>master.mint27</code></sub>
-  - <sub>Files: <code>meson.build</code></sub>
 ## xapp-project
 
 #### [clockenstein](https://github.com/xapp-project/clockenstein): [refs/tags/2.0.8 → HEAD](https://github.com/xapp-project/clockenstein/compare/refs/tags/2.0.8...HEAD)
@@ -225,12 +217,8 @@
   - <sub>Tags: <code>2.0.9</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
 
-#### [gnome-online-accounts-gtk](https://github.com/xapp-project/gnome-online-accounts-gtk): [3.50.13 → HEAD](https://github.com/xapp-project/gnome-online-accounts-gtk/compare/3.50.13...HEAD)
+#### [gnome-online-accounts-gtk](https://github.com/xapp-project/gnome-online-accounts-gtk): [3.50.14 → HEAD](https://github.com/xapp-project/gnome-online-accounts-gtk/compare/3.50.14...HEAD)
 
-- [ ] [<code>l10n: Update translations</code>](https://github.com/xapp-project/gnome-online-accounts-gtk/commit/e0f851ef79b0003a0207f532f589ae09147a64d7)
-- [ ] [<code>3.50.14</code>](https://github.com/xapp-project/gnome-online-accounts-gtk/commit/a418356c6bdba44fd5e9ae4bf1aa1307c985b1c2)
-  - <sub>Tags: <code>3.50.14</code></sub>
-  - <sub>Files: <code>meson.build</code></sub>
 
 #### [superlight](https://github.com/xapp-project/superlight): [refs/tags/1.0.7 → HEAD](https://github.com/xapp-project/superlight/compare/refs/tags/1.0.7...HEAD)
 
