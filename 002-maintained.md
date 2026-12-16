@@ -521,6 +521,11 @@
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>Updating translation files.</code>](https://github.com/phase1geo/minder/commit/f3ac7369d6734401da5abce4a54f36c52ff3a0fd)
   - <sub>Tags: <code>3.1.0</code></sub>
+- [ ] [<code>Removing webkit dependency.</code>](https://github.com/phase1geo/minder/commit/abfa34103df5227fbcc56b75223e301617e438ae)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>Adding release notes for 3.1.1.</code>](https://github.com/phase1geo/minder/commit/04e95c19364d305f7c901676c37dd9f3ebde6fed)
+  - <sub>Keywords: <code>dependency</code></sub>
 
 #### [pantheon-tweaks](https://github.com/pantheon-tweaks/pantheon-tweaks): [2.6.0 → HEAD](https://github.com/pantheon-tweaks/pantheon-tweaks/compare/2.6.0...HEAD)
 
@@ -631,6 +636,20 @@
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>bin</code></sub>
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/4d57aa29e88f7d128d6a15c5cc8d09faa2936a94)
+- [ ] [<code>Don't fire reminders without a valid date (#2939)</code>](https://github.com/alainm23/planify/commit/9f0beb537ff057f3d5b2ef86f058c2ac85e2976c)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/0fdf122e69efd75deaea5423577ba5517b3ee8d9)
+- [ ] [<code>Make the Quick Add confirmation faster (#2940)</code>](https://github.com/alainm23/planify/commit/70159d782a94a3d2908789fb77e513608b9e2074)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/e9cf1b6327ba004b22465bf3505b1f0abb6bcde8)
+- [ ] [<code>Select all tasks in a project with Ctrl+A (#2941)</code>](https://github.com/alainm23/planify/commit/11a2a470b187c7ee2fed0770fab59c38c1636095)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/a821587c6c1cd19052365f16db18a13b7692fc89)
+- [ ] [<code>Translations update from Hosted Weblate (#2935)</code>](https://github.com/alainm23/planify/commit/825b42d7f030b09f3575a56fbb865dffe7c5cdc2)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/c3ecc05b1439365c7b031aa74857778cd4b70f4d)
+- [ ] [<code>remove comments (#2943)</code>](https://github.com/alainm23/planify/commit/b7d320230eeff3636444d0e5eb72646553083c58)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/dabab89c4ca12ce391c84158d365c60a46f27b2e)
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.4 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.4...HEAD)
 
