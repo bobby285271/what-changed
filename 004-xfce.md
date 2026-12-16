@@ -35,7 +35,7 @@
   - <sub>Files: <code>configure.ac</code></sub>
 - [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/exo/commit/c2e7721ae7f2f89baadc675be63eda14b46ebca6)
 - [ ] [<code>Updates for release</code>](https://github.com/xfce-mirror/exo/commit/6dbbd5acca3905bdf9c7ec950b375325a7b29d41)
-  - <sub>Tags: <code>exo-4.21.1</code></sub>
+  - <sub>Tags: <code>exo-4.21.1</code> <code>xfce-4.22pre1</code></sub>
   - <sub>Files: <code>configure.ac</code></sub>
 - [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/exo/commit/d4976ea4d39ffc717635a27e28e0a940bdf53871)
   - <sub>Files: <code>configure.ac</code></sub>
@@ -113,7 +113,7 @@
 - [ ] [<code>gobject-linter: Fix use_g_source_once</code>](https://github.com/xfce-mirror/garcon/commit/3501e04fc1b9beb0bd59dec073bd567c1c322a61)
 - [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/garcon/commit/70264e0c532908d8057d0fb154ec681b93a1e44f)
 - [ ] [<code>Updates for release</code>](https://github.com/xfce-mirror/garcon/commit/9e4610bb03a07bcd31ecaf0c30571c6c3a22d136)
-  - <sub>Tags: <code>garcon-4.21.1</code></sub>
+  - <sub>Tags: <code>garcon-4.21.1</code> <code>xfce-4.22pre1</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
 - [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/garcon/commit/a46afb8b388e449bd68e2de40cd76665a56e8865)
@@ -418,7 +418,7 @@
 - [ ] [<code>dropped image: don't call g_cancellable_disconnect() on NULL</code>](https://github.com/xfce-mirror/libxfce4ui/commit/47d8ab17c8d772107c982b5174d19d930d8a4e63)
 - [ ] [<code>dropped image: put load timeout on the same context as the task</code>](https://github.com/xfce-mirror/libxfce4ui/commit/3083e928650b0f989295f7a8ea303b8d757929ba)
 - [ ] [<code>Updates for release</code>](https://github.com/xfce-mirror/libxfce4ui/commit/25304b50731ed35531cd6c99253caa9902367867)
-  - <sub>Tags: <code>libxfce4ui-4.21.11</code></sub>
+  - <sub>Tags: <code>libxfce4ui-4.21.11</code> <code>xfce-4.22pre1</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
 - [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/libxfce4ui/commit/a9177ee01a0f06b5b43d97c1faf850e8940b33a0)
@@ -537,7 +537,7 @@
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
 - [ ] [<code>Updates for release</code>](https://github.com/xfce-mirror/libxfce4util/commit/9fce3733126a9caa8ec6276bc7c5a9d8a2696482)
-  - <sub>Tags: <code>libxfce4util-4.21.2</code></sub>
+  - <sub>Tags: <code>libxfce4util-4.21.2</code> <code>xfce-4.22pre1</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
 - [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/libxfce4util/commit/662d78a72d46ab97a7b0fe3d5a1e6dab47ee57fd)
@@ -766,7 +766,7 @@
 - [ ] [<code>Ensure highlight is disabled on X11 when window closed</code>](https://github.com/xfce-mirror/libxfce4windowing/commit/60560c9e570d9ac120a7d78be76169d26d1f49bc)
 - [ ] [<code>Trap X errors when creating/drawing window highlight</code>](https://github.com/xfce-mirror/libxfce4windowing/commit/a97b19e286350bfcbefa036473ae21a5feae6ba0)
 - [ ] [<code>Updates for release</code>](https://github.com/xfce-mirror/libxfce4windowing/commit/dae198e1dbf766f1c0de943724faaee65b207333)
-  - <sub>Tags: <code>libxfce4windowing-4.21.0</code></sub>
+  - <sub>Tags: <code>libxfce4windowing-4.21.0</code> <code>xfce-4.22pre1</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
 - [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/libxfce4windowing/commit/d8adf770e4dcd743c16d962fe73769d56922f873)
@@ -1389,7 +1389,7 @@
 - [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/thunar/commit/a7451b0ba98dab4c6df6f5d445fdd8e9b2a80926)
 - [ ] [<code>Fix invalid characters when setting ThunarxMenuItem:name</code>](https://github.com/xfce-mirror/thunar/commit/23dc919e96ee8d60da406027726177f0bf2d0e4a)
 - [ ] [<code>Updates for release</code>](https://github.com/xfce-mirror/thunar/commit/9b0c481ad65587a797d0f49fabfe17eba3165a25)
-  - <sub>Tags: <code>thunar-4.21.9</code></sub>
+  - <sub>Tags: <code>thunar-4.21.9</code> <code>xfce-4.22pre1</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
 - [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/thunar/commit/81d1e52c39315b8160e48c32f6b774da555b51e0)
@@ -1434,7 +1434,7 @@
 - [ ] [<code>gobject-linter: Fix use_g_source_once</code>](https://github.com/xfce-mirror/thunar-volman/commit/7ee4d4ecf0cc88bb5b711876b49f72da149f26ea)
 - [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/thunar-volman/commit/7e3e33d749b0e89aad296d098c7c981862cf13a0)
 - [ ] [<code>Updates for release</code>](https://github.com/xfce-mirror/thunar-volman/commit/e029f91753bb0d821f9c6acc2e4960a299a07640)
-  - <sub>Tags: <code>thunar-volman-4.21.0</code></sub>
+  - <sub>Tags: <code>thunar-volman-4.21.0</code> <code>xfce-4.22pre1</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/thunar-volman/commit/1caa4c8268ddc72b170075fd680ffef251b7b424)
   - <sub>Files: <code>meson.build</code></sub>
@@ -1533,7 +1533,7 @@
   - <sub>Keywords: <code>dependency</code></sub>
 - [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/tumbler/commit/90b30e5e7081b4885280cee89bf7dd11c440e6d4)
 - [ ] [<code>Updates for release</code>](https://github.com/xfce-mirror/tumbler/commit/9f5a226676fee4e8d75296d074df9e3086a8cad2)
-  - <sub>Tags: <code>tumbler-4.21.2</code></sub>
+  - <sub>Tags: <code>tumbler-4.21.2</code> <code>xfce-4.22pre1</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
 - [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/tumbler/commit/c213b1a0fda836f15d05ad65720f3ca8d0077209)
@@ -1619,7 +1619,7 @@
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>fuzzy search: Cache compiled patterns</code>](https://github.com/xfce-mirror/xfce4-appfinder/commit/17a49c1923c0d40634083958b6b1ba664c9b5b41)
 - [ ] [<code>Updates for release</code>](https://github.com/xfce-mirror/xfce4-appfinder/commit/84f16acb5ecef1ac211bdcdb4bcbf531a4cecc3d)
-  - <sub>Tags: <code>xfce4-appfinder-4.21.3</code></sub>
+  - <sub>Tags: <code>xfce-4.22pre1</code> <code>xfce4-appfinder-4.21.3</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/xfce4-appfinder/commit/b52b9e442824a538f79009ba7d883591dab71f6a)
   - <sub>Files: <code>meson.build</code></sub>
@@ -1778,7 +1778,7 @@
   - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
 - [ ] [<code>ci: Add libgweather-4-dev to the build container</code>](https://github.com/xfce-mirror/xfce4-dev-tools/commit/2b4b2065bb44883555408d301257ec2eb31c9377)
 - [ ] [<code>Updates for release</code>](https://github.com/xfce-mirror/xfce4-dev-tools/commit/345a4b94ac5fffd0a9221e73c264bc9de369bbff)
-  - <sub>Tags: <code>xfce4-dev-tools-4.21.4</code></sub>
+  - <sub>Tags: <code>xfce-4.22pre1</code> <code>xfce4-dev-tools-4.21.4</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/xfce4-dev-tools/commit/67c9c006b4d588f4fd79382461a60d3ddded6eb3)
   - <sub>Files: <code>meson.build</code></sub>
@@ -2072,7 +2072,7 @@
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>dependency</code></sub>
 - [ ] [<code>Updates for release</code>](https://github.com/xfce-mirror/xfce4-panel/commit/96fc81547112e3fc93a99bfc330cd0cd9ee2a3e2)
-  - <sub>Tags: <code>xfce4-panel-4.21.4</code></sub>
+  - <sub>Tags: <code>xfce-4.22pre1</code> <code>xfce4-panel-4.21.4</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
 - [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/xfce4-panel/commit/bd25bdc31af99799236262fb8143ec8d64d45b04)
@@ -2239,7 +2239,7 @@
 - [ ] [<code>gobject-linter: Fix use_tgmath</code>](https://github.com/xfce-mirror/xfce4-power-manager/commit/ae06e5f29278a0fce3540c9c8345bd3e5c066466)
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>Updates for release</code>](https://github.com/xfce-mirror/xfce4-power-manager/commit/a9794d17630afb3b719780f47d67138128b081fd)
-  - <sub>Tags: <code>xfce4-power-manager-4.21.2</code></sub>
+  - <sub>Tags: <code>xfce-4.22pre1</code> <code>xfce4-power-manager-4.21.2</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>command</code> <code>dependency</code></sub>
 - [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/xfce4-power-manager/commit/63327c44e1c8541071e0a4c9be1531a5fcd0117f)
@@ -2441,7 +2441,7 @@
 - [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/xfce4-session/commit/a6eae70fe87120446ac77759cbf03fe8dd5ac2f3)
 - [ ] [<code>Complete check for ICEAuthority file</code>](https://github.com/xfce-mirror/xfce4-session/commit/567df59b57f65e1b97f9b29488ec86100f31a0a0)
 - [ ] [<code>Updates for release</code>](https://github.com/xfce-mirror/xfce4-session/commit/5f831daca2d24297cf5981e5ea3695da1f8349cb)
-  - <sub>Tags: <code>xfce4-session-4.21.3</code></sub>
+  - <sub>Tags: <code>xfce-4.22pre1</code> <code>xfce4-session-4.21.3</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>bin</code> <code>usr</code> <code>command</code></sub>
 - [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/xfce4-session/commit/43744c7945142819e6500f7a5b659a7c0bcfe253)
@@ -2739,7 +2739,7 @@
 - [ ] [<code>Appearance: show the font rendering options on Wayland</code>](https://github.com/xfce-mirror/xfce4-settings/commit/94b264734b748432ef3b68e8065f011e15a6722a)
 - [ ] [<code>Update submodule url</code>](https://github.com/xfce-mirror/xfce4-settings/commit/1f32706310a51c8b484ceae69a6ad05311e87eaa)
 - [ ] [<code>Updates for release</code>](https://github.com/xfce-mirror/xfce4-settings/commit/f2d5108d016b0be1ffdbaf61742129690855d162)
-  - <sub>Tags: <code>xfce4-settings-4.21.4</code></sub>
+  - <sub>Tags: <code>xfce-4.22pre1</code> <code>xfce4-settings-4.21.4</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>command</code></sub>
 - [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/xfce4-settings/commit/9275ad84fce582da4248975ba2c78b00c824545f)
@@ -2869,7 +2869,7 @@
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/xfconf/commit/9e7a946bf05d81c20e77d594cee1dec6d8468e92)
 - [ ] [<code>Updates for release</code>](https://github.com/xfce-mirror/xfconf/commit/2b7684bebae2a9a100a745817722fe3a94392de0)
-  - <sub>Tags: <code>xfconf-4.21.3</code></sub>
+  - <sub>Tags: <code>xfce-4.22pre1</code> <code>xfconf-4.21.3</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
 - [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/xfconf/commit/f1ae5966b19b2112700d346b67dbce520afdb784)
@@ -3056,7 +3056,7 @@
 - [ ] [<code>Run monitor number->name migration every time monitors-changed fires</code>](https://github.com/xfce-mirror/xfdesktop/commit/875664d55958e5ca27b3d878648621c3bf48f66e)
 - [ ] [<code>Use same xfconf string canonicalization in settings & xfdesktop</code>](https://github.com/xfce-mirror/xfdesktop/commit/de5e809359c326c6b5df33981671c34199bed3ac)
 - [ ] [<code>Updates for release</code>](https://github.com/xfce-mirror/xfdesktop/commit/1d60211fbd7a0d2958e2a6f1f5809002e671c6bc)
-  - <sub>Tags: <code>xfdesktop-4.21.2</code></sub>
+  - <sub>Tags: <code>xfce-4.22pre1</code> <code>xfdesktop-4.21.2</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/xfdesktop/commit/daa2d9bf5702797fc2373cf11dc1b1fdb7131610)
   - <sub>Files: <code>meson.build</code></sub>
@@ -3108,7 +3108,7 @@
 - [ ] [<code>Revert "compositor: Initialize repaint regions before opaque culling"</code>](https://github.com/xfce-mirror/xfwm4/commit/806d407e1c5e4139baea9a6a6fdbfbfaa3e5fa0c)
 - [ ] [<code>workspace-settings: Handle WORKSPACE_NAMES_PROP reset gracefully</code>](https://github.com/xfce-mirror/xfwm4/commit/271ad9aec2cac13e71bd7d3fea7ef2abecf9237f)
 - [ ] [<code>Updates for release</code>](https://github.com/xfce-mirror/xfwm4/commit/a6babcead26837eb0ec7d1388a2bf8104028d61f)
-  - <sub>Tags: <code>xfwm4-4.21.0</code></sub>
+  - <sub>Tags: <code>xfce-4.22pre1</code> <code>xfwm4-4.21.0</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/xfwm4/commit/79f10b065d46dc113d8387987e7fdb3d0aacf6e0)
   - <sub>Files: <code>meson.build</code></sub>
