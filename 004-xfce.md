@@ -399,6 +399,31 @@
   - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
 - [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/libxfce4ui/commit/d9ae2f456e1eea7dde61c5749fbcdeb28e9acb0a)
 - [ ] [<code>Delete leftover code related to libstartup-notification</code>](https://github.com/xfce-mirror/libxfce4ui/commit/99d64edbe9642190a86f9a9b5d34d261404c2c7c)
+- [ ] [<code>Add a helper for global keyboard shortcuts on Wayland</code>](https://github.com/xfce-mirror/libxfce4ui/commit/9c4f7052fb08f407f65632464f427d340c28e20c)
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>ci: Add scan-build false positives for the shortcuts portal</code>](https://github.com/xfce-mirror/libxfce4ui/commit/694e33236558b032630702ce3f872aaf0d60341c)
+- [ ] [<code>shortcuts-portal: Fix Since tags</code>](https://github.com/xfce-mirror/libxfce4ui/commit/f4a29bd27a7006084b46fb7d2d9182b5e9ba2b8e)
+- [ ] [<code>docs: Add the 4.21.11 API index</code>](https://github.com/xfce-mirror/libxfce4ui/commit/d271182ea1de26d6830a6c33a1bb8d2a0751e18f)
+- [ ] [<code>docs: Fix index and property warnings</code>](https://github.com/xfce-mirror/libxfce4ui/commit/ab772d4140eb8692e0a9930019f87b5b8db99942)
+- [ ] [<code>shortcuts-grabber: Don't block other shortcuts with a single modifier</code>](https://github.com/xfce-mirror/libxfce4ui/commit/95adba76dac554fafecca923ebb68a159b35e4b7)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>shortcuts-grabber: request xinput 2.4</code>](https://github.com/xfce-mirror/libxfce4ui/commit/b9d697616600dcd32e6917d9ac4842c70beb5c4b)
+- [ ] [<code>shortcuts-grabber: disconnect keys-changed and event filter in finalize</code>](https://github.com/xfce-mirror/libxfce4ui/commit/755e212697f19f0825bcd8badfd953d9010e034b)
+- [ ] [<code>shortcuts-grabber: move static flag to per-instance struct</code>](https://github.com/xfce-mirror/libxfce4ui/commit/442cc6b7a778216b8792b77138fd35533c94864f)
+- [ ] [<code>gtk-extensions: Add a helper to save images dropped from browsers</code>](https://github.com/xfce-mirror/libxfce4ui/commit/1083942e57ddd894c72074b75cb5f08b6f7fa7c8)
+- [ ] [<code>dropped image: write to temporary file first, then rename</code>](https://github.com/xfce-mirror/libxfce4ui/commit/a9cbaf1b357908d2d3967de227798b9fb9309978)
+- [ ] [<code>dropped image: cancel load timeout once load complete</code>](https://github.com/xfce-mirror/libxfce4ui/commit/9995dc19ed14dedf20d6c54efbacde169a5af3cb)
+- [ ] [<code>dropped image: only store fallback_dest if fallback is not NULL</code>](https://github.com/xfce-mirror/libxfce4ui/commit/2d57594136cd37acca276fbbeec8cc8435c17032)
+- [ ] [<code>dropped image: don't call g_cancellable_disconnect() on NULL</code>](https://github.com/xfce-mirror/libxfce4ui/commit/47d8ab17c8d772107c982b5174d19d930d8a4e63)
+- [ ] [<code>dropped image: put load timeout on the same context as the task</code>](https://github.com/xfce-mirror/libxfce4ui/commit/3083e928650b0f989295f7a8ea303b8d757929ba)
+- [ ] [<code>Updates for release</code>](https://github.com/xfce-mirror/libxfce4ui/commit/25304b50731ed35531cd6c99253caa9902367867)
+  - <sub>Tags: <code>libxfce4ui-4.21.11</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
+- [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/libxfce4ui/commit/a9177ee01a0f06b5b43d97c1faf850e8940b33a0)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
 
 #### [libxfce4util](https://github.com/xfce-mirror/libxfce4util): [libxfce4util-4.20.0 → HEAD](https://github.com/xfce-mirror/libxfce4util/compare/libxfce4util-4.20.0...HEAD)
 
@@ -747,6 +772,8 @@
 - [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/libxfce4windowing/commit/d8adf770e4dcd743c16d962fe73769d56922f873)
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
+- [ ] [<code>docs: Fix unused symbols, add missing index entries and reorganise it</code>](https://github.com/xfce-mirror/libxfce4windowing/commit/1cdca584e8560cdacaedb8db4bb21b894ae228a6)
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [thunar](https://github.com/xfce-mirror/thunar): [thunar-4.20.0 → HEAD](https://github.com/xfce-mirror/thunar/compare/thunar-4.20.0...HEAD)
 
@@ -1238,6 +1265,136 @@
 - [ ] [<code>Fix UAF when a details view is destroyed while check_empty_job not finished</code>](https://github.com/xfce-mirror/thunar/commit/972d2c965c21fff6f1ee4dae80d0e1b70a46a168)
 - [ ] [<code>Fix compiler warning when building with -Dterminal=disabled</code>](https://github.com/xfce-mirror/thunar/commit/dabb3af357f203f15b93c73c7c61149f29a2c44a)
 - [ ] [<code>Prevent possible use-after-free in tree-view-model</code>](https://github.com/xfce-mirror/thunar/commit/b1d2264ccae761e6bd1384fb992c4ea3d4564c44)
+- [ ] [<code>Improve untrusted launcher dialog (#1870)</code>](https://github.com/xfce-mirror/thunar/commit/22efc687bd779a13d4392239ed432d1ecc652252)
+  - <sub>Keywords: <code>command</code> <code>exec</code></sub>
+- [ ] [<code>menu-order-uca: Moving files from plugins/thunar-uca/ to thunar/</code>](https://github.com/xfce-mirror/thunar/commit/0af12764f6ae097cd7282a9b26b647ca0c7f7579)
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>menu-order-uca: Working UCA as an internal extension</code>](https://github.com/xfce-mirror/thunar/commit/827d44850683ade8e027b11150939406a1873858)
+  - <sub>Files: <code>meson.build</code> <code>meson_options.txt</code></sub>
+- [ ] [<code>menu-order-uca: Implementation of UCA control via dialogs; bug fixes and naming improvements</code>](https://github.com/xfce-mirror/thunar/commit/a1fccd3e9a676062f5ea8c90325bef83547c303d)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>Update the default description for the "Open Terminal Here" UCA</code>](https://github.com/xfce-mirror/thunar/commit/3564e1d1a531af1221efa10bb02953f721ff40c4)
+- [ ] [<code>Remove non-existing file from POTFILES.in</code>](https://github.com/xfce-mirror/thunar/commit/79fcac04af8e4eb4346d24c87c0d07afa8cd7a9e)
+- [ ] [<code>Respect skipped files in the progress dialog calculation (#578)</code>](https://github.com/xfce-mirror/thunar/commit/0b5c282061f6a7b57bf81dbc2dbe285b2d3b24ad)
+- [ ] [<code>Improve progress dialog message (#1885)</code>](https://github.com/xfce-mirror/thunar/commit/e64d29005a4db973abcfecfacc42b65da044d9c8)
+- [ ] [<code>Fix UI freeze when hovering a drag with remote URIs</code>](https://github.com/xfce-mirror/thunar/commit/fd0f92bbf158675bc53605ff796fd9fda51a2ce9)
+- [ ] [<code>Properly end empty-check on folder-change</code>](https://github.com/xfce-mirror/thunar/commit/ce1b6d3734fcfa9b77ebf560a28da8d81bca82e3)
+- [ ] [<code>Prevent possible crash when closing search (#1878)</code>](https://github.com/xfce-mirror/thunar/commit/27df21626af1a845cd2b75d77665309d784c7739)
+- [ ] [<code>Revert "Prevent possible use-after-free in tree-view-model"</code>](https://github.com/xfce-mirror/thunar/commit/572acaf8456d30c81aedaa52a24044c095d05c1f)
+- [ ] [<code>thunar-uca-lib: Restoring UCA functionality in xfdesktop</code>](https://github.com/xfce-mirror/thunar/commit/43905a161bc933e761be9a7773611bbddd58b1e3)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>Adjust main view text size on zoom (#255)</code>](https://github.com/xfce-mirror/thunar/commit/3370b9b41336f49c927b82697ac81eb41c678755)
+- [ ] [<code>Remove non existing file from POTFILES.in</code>](https://github.com/xfce-mirror/thunar/commit/7fe14b4706d2e58c2242f3452a5bbf7814f565bb)
+- [ ] [<code>Don't scale font below 1.00</code>](https://github.com/xfce-mirror/thunar/commit/25f059cf4a3a275f48c8892a3a8796fda153f589)
+- [ ] [<code>Adjust detailed view text on zoom on all columns</code>](https://github.com/xfce-mirror/thunar/commit/33c1073b7653ea16a1ee5edc22d46fa23503d4c1)
+- [ ] [<code>Only restore list view scroll position when going back/up (#1803)</code>](https://github.com/xfce-mirror/thunar/commit/86b46f91fcd1e4fe5d35e141a4a71048e2763d60)
+- [ ] [<code>Grab view focus on click events (#1899)</code>](https://github.com/xfce-mirror/thunar/commit/432a0446be71f864cb8a631461288e6a5f7682e7)
+- [ ] [<code>Use XfceSessionClient instead of custom session client</code>](https://github.com/xfce-mirror/thunar/commit/0a2264291780f6bb34574b05e32057e6b2132b4b)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>exec</code> <code>dependency</code></sub>
+- [ ] [<code>Allow file highlight radius to follow GTK theme (#1901)</code>](https://github.com/xfce-mirror/thunar/commit/5bf5db6722684120d8e6675e46e8e5b1ab688a7d)
+- [ ] [<code>Updates for release</code>](https://github.com/xfce-mirror/thunar/commit/c5787ce863e51cd9baa17c9c4978619c3a7d6e81)
+  - <sub>Tags: <code>thunar-4.21.7</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
+- [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/thunar/commit/430e54aa0bb6bbe1c5c93593ee9e23a3fa0762b2)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
+- [ ] [<code>Remove thunar-ice.c from POTFILES.in</code>](https://github.com/xfce-mirror/thunar/commit/bd2effa34b631fe120721f2f34a9c9184c7c64dd)
+- [ ] [<code>Cancel abandoned directory listing jobs</code>](https://github.com/xfce-mirror/thunar/commit/c4a60cc31a11683aba830eb05cb7b2da9c9f37ef)
+- [ ] [<code>Avoid redundant and obsolete content type queries</code>](https://github.com/xfce-mirror/thunar/commit/9e6a699a4464ab5bfd3b5ebdb4d7d3c683fef5a1)
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Cancel obsolete statusbar metadata jobs</code>](https://github.com/xfce-mirror/thunar/commit/501c503b7941320b7f3c0b7abd3f3622c9050042)
+- [ ] [<code>Skip disk space queries when usage bars are disabled</code>](https://github.com/xfce-mirror/thunar/commit/ae225f7bbe944e835ea8d2b98866951170474b32)
+- [ ] [<code>Remove xfconf setting "misc-show-delete"</code>](https://github.com/xfce-mirror/thunar/commit/d7d6537813ed3ae322ce163952a3331ee9a05775)
+- [ ] [<code>Add preference for text-size-follows-zoom (#1904)</code>](https://github.com/xfce-mirror/thunar/commit/1280ab715d4b116a570e590ed868d05202b37e50)
+- [ ] [<code>Add pref. item for resolve-symlinks (#1905)</code>](https://github.com/xfce-mirror/thunar/commit/097009e683bd93ef22a59f2695f48d077e712bcd)
+- [ ] [<code>File highlight: Respect CSS selection backgrounds (#1877)</code>](https://github.com/xfce-mirror/thunar/commit/0eac23fa5c80484c940f073489fbbca190dd8933)
+- [ ] [<code>Build statusbar summaries from cached metadata</code>](https://github.com/xfce-mirror/thunar/commit/f4d4cc55cded8e1ae624d49df8781cb6135e8214)
+- [ ] [<code>Regression: Prevent crash on file select</code>](https://github.com/xfce-mirror/thunar/commit/788a55bfe2bb1e545543df87fa1f1c3bfeae2cb5)
+- [ ] [<code>Fix uca-submenu regressions (#1907)</code>](https://github.com/xfce-mirror/thunar/commit/c8e2505ef9d5c0543eb0eec0a76ac6b84c5062d3)
+- [ ] [<code>Icon-view: Limit file names to a maximum number of lines (#117)</code>](https://github.com/xfce-mirror/thunar/commit/79b113fb962582ef16a61e0a1c7ad0a0ec11faef)
+- [ ] [<code>build: Bump requirements for Xfce 4.22</code>](https://github.com/xfce-mirror/thunar/commit/5e26dd60e3b52e08bfc49e11d3ea9f1f9fdd4b1f)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>Fix static analyzer false positive files</code>](https://github.com/xfce-mirror/thunar/commit/284184c41ec0d6b30ee119cb45a7182b21403e63)
+- [ ] [<code>Revert "Tree view side pane - expand arrow visibility fixes"</code>](https://github.com/xfce-mirror/thunar/commit/a83a42b4b5e7ebf1128c3bc707599fdb55e356e4)
+- [ ] [<code>Check-Empty-Job: Proper support for hidden files</code>](https://github.com/xfce-mirror/thunar/commit/d962b3334787fb7ee136209aacb645dd4f803fd9)
+- [ ] [<code>Refactor tree-view side-pane</code>](https://github.com/xfce-mirror/thunar/commit/aaf8ad9ba6cb7a655a73adc1d42a7b4474da41a5)
+- [ ] [<code>tree-model refactoring: Dont change tree in traverse methods</code>](https://github.com/xfce-mirror/thunar/commit/43a7c4bcda33238aeeb3a078a69fa5696efd78d1)
+- [ ] [<code>tree-model refactoring: Rename thunar_tree_model_node_traverse_free</code>](https://github.com/xfce-mirror/thunar/commit/15212a43ce4c6dd02ca521173f9e835f429cdfb6)
+- [ ] [<code>tree-model refactoring: No tree traversal on "changed"</code>](https://github.com/xfce-mirror/thunar/commit/6448995a6e0f80eb8b51c46fd758ea9c35beada3)
+- [ ] [<code>tree-model refactoring: Replace "g_node_find" with "g_hash_table_lookup"</code>](https://github.com/xfce-mirror/thunar/commit/72e46751667147594ad324c687fd6eb87aaebfde)
+- [ ] [<code>tree-model refactoring: Use consistent unload/free methods for tree tidy-up</code>](https://github.com/xfce-mirror/thunar/commit/136450cd320986f424c4898b6f45095d4fe5a27a)
+- [ ] [<code>tree-model refactoring: Fix device mount/unmount</code>](https://github.com/xfce-mirror/thunar/commit/10ec9c05eb18a0994578238a4e47f5237c3bebde)
+- [ ] [<code>tree-model refactoring: Each folder in subdirs has a set of nodes</code>](https://github.com/xfce-mirror/thunar/commit/10306aa3153099f88a84a25bdf995804529eb16f)
+- [ ] [<code>tree-model refactoring: Simplify thunar_tree_model_item_unload_node</code>](https://github.com/xfce-mirror/thunar/commit/56d11d67eec967aeb03293e348769a0d69a636df)
+- [ ] [<code>gobject-linter: Fix missing_autoptr_cleanup</code>](https://github.com/xfce-mirror/thunar/commit/58b083c873221671f6adf08cd62074f77f3c45ba)
+- [ ] [<code>gobject-linter: Fix use_g_set_str</code>](https://github.com/xfce-mirror/thunar/commit/40489e231c93b5802a157fbc1e5237fd30fabcea)
+- [ ] [<code>gobject-linter: Fix g_param_spec_static_strings</code>](https://github.com/xfce-mirror/thunar/commit/25e1f554ed2bd152603b01368b1a40ab5bd6afdd)
+- [ ] [<code>gobject-linter: Fix use_clear_functions</code>](https://github.com/xfce-mirror/thunar/commit/7074d18c54b0d2bafb6252d13cdfd74d4dcddcf4)
+- [ ] [<code>gobject-linter: Fix use_g_steal_pointer</code>](https://github.com/xfce-mirror/thunar/commit/af181a3add6e759c2c604c1194bf1e39fc502bd5)
+- [ ] [<code>gobject-linter: Fix property_canonical_name</code>](https://github.com/xfce-mirror/thunar/commit/0c2c714a6cd285acd9580d6724f0e60d7fdc491b)
+- [ ] [<code>gobject-linter: Fix use_g_string_free_and_steal</code>](https://github.com/xfce-mirror/thunar/commit/65d05f3f1a39c387af818583dadd96d4c8de55e0)
+- [ ] [<code>gobject-linter: Fix signal_canonical_name</code>](https://github.com/xfce-mirror/thunar/commit/8cf2dd8d768dc5ed0d19358341c1d6322033a38a)
+- [ ] [<code>gobject-linter: Fix missing_implementation</code>](https://github.com/xfce-mirror/thunar/commit/633942418553172915a934ce4ebe7fddf4b57206)
+- [ ] [<code>gobject-linter: Fix use_explicit_default_flags</code>](https://github.com/xfce-mirror/thunar/commit/d49f54f9b0b2ca193a69a7162a37a1dcd90533d8)
+- [ ] [<code>gobject-linter: Fix strcmp_explicit_comparison</code>](https://github.com/xfce-mirror/thunar/commit/6dd0e9ea02b414d965251422b782ed0d9539f714)
+- [ ] [<code>gobject-linter: Fix unnecessary_null_check</code>](https://github.com/xfce-mirror/thunar/commit/c31cac16ae1557757622cd64fdf6c97488929ab4)
+- [ ] [<code>gobject-linter: Fix use_g_new</code>](https://github.com/xfce-mirror/thunar/commit/116bdd5ddf7e71052db0f0b990e73fd55b53a0dc)
+- [ ] [<code>gobject-linter: Fix property_switch_exhaustiveness</code>](https://github.com/xfce-mirror/thunar/commit/88663da548b3f9ca23f62842953a8629ac7aefd9)
+- [ ] [<code>gobject-linter: Fix use_g_source_once</code>](https://github.com/xfce-mirror/thunar/commit/0df499d2247a4d6bbdea98fed4c1d0fcd7b80568)
+- [ ] [<code>gobject-linter: Fix g_object_virtual_methods_chain_up</code>](https://github.com/xfce-mirror/thunar/commit/bdfe04f07788d48073511944eb08dd2a08080be6)
+- [ ] [<code>gobject-linter: Fix inconsistent_function_signature</code>](https://github.com/xfce-mirror/thunar/commit/665ae3cc9b887bb570954e2fe14e741f6a69e251)
+- [ ] [<code>gobject-linter: Fix g_error_leak</code>](https://github.com/xfce-mirror/thunar/commit/6ad58f2ecb0ace5545402ad2c6fa6c425fdd502a)
+- [ ] [<code>Respect GTK theme backdrop fading for custom file text (#1523)</code>](https://github.com/xfce-mirror/thunar/commit/77a16d4f81c8f5021fe90b7748a14509a27857bf)
+- [ ] [<code>Prevent Critical on quit (#1914)</code>](https://github.com/xfce-mirror/thunar/commit/636a3e02289ea06c3be5d7078fb93b4882c88600)
+- [ ] [<code>thunar-folder: disconnect job on cancel</code>](https://github.com/xfce-mirror/thunar/commit/b75db903667b231bf15a5fa6f947ece2f851ce28)
+- [ ] [<code>progress-view: Disconnect job on cancel</code>](https://github.com/xfce-mirror/thunar/commit/3104bd8a6e2f55f6a3a6568dcfa9f610a46075cc)
+- [ ] [<code>Simplify "stop-search" on tree-view</code>](https://github.com/xfce-mirror/thunar/commit/a62b3ebf386698912af77544ea76d2c48c1110db)
+- [ ] [<code>Fix tab binds on view switch (#1818)</code>](https://github.com/xfce-mirror/thunar/commit/77d9a041ab2176ced155a8dcc8042455e27b3db4)
+- [ ] [<code>Use "redo" notify for redo (#1921)</code>](https://github.com/xfce-mirror/thunar/commit/984a456bf524d0ce5624251f69404abf85b5a5fe)
+- [ ] [<code>Add configurable password saving preference (#1925)</code>](https://github.com/xfce-mirror/thunar/commit/8156250ef4b9846e2f047bad421c61d71bcf579f)
+- [ ] [<code>Properties-dialog: Add missing NULL check</code>](https://github.com/xfce-mirror/thunar/commit/9620189844cf9bab0c57e44d1bbbc5bcdca888da)
+- [ ] [<code>Add missing NULL check (#1926)</code>](https://github.com/xfce-mirror/thunar/commit/da505b32049d9e15bfb3ffeeff3a0ae8232d600d)
+- [ ] [<code>uca-editor-validation: Check if name is filled ()</code>](https://github.com/xfce-mirror/thunar/commit/a100dca51f002ed78fa0ae0f22e1688d9b91cffa)
+- [ ] [<code>Accept image drops from Chromium-based browsers on Wayland ()</code>](https://github.com/xfce-mirror/thunar/commit/626c184df406c0b0fbafc3992472dec0b3c52153)
+- [ ] [<code>Reject empty file names in Chromium image drops</code>](https://github.com/xfce-mirror/thunar/commit/5ce4a9757687f5f1e76feaa9a69ad74feabbc58e)
+- [ ] [<code>Remove unused variable</code>](https://github.com/xfce-mirror/thunar/commit/8d7e19a7ddf931c8bce70385a0090ce2985e75f7)
+- [ ] [<code>Set the preferences dialog's transient parent (#1920)</code>](https://github.com/xfce-mirror/thunar/commit/5a9aedf6b9db2ea3a953f9e3888b634436714141)
+- [ ] [<code>Fix file highlight colours after theme changes (#1927)</code>](https://github.com/xfce-mirror/thunar/commit/da752cfd2ff22430fdda2a201b4ca9b42d908acb)
+- [ ] [<code>Migrate exo-open for ucas (#1869) (Closes #1869)</code>](https://github.com/xfce-mirror/thunar/commit/16087a81ec39f59d81ef90caba1b99799124819e)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>Disallow some symbols for uca name</code>](https://github.com/xfce-mirror/thunar/commit/5f64a298838b6b2425860aa30a1b9e01e85f2be2)
+- [ ] [<code>Save the image, not its link, when dropping from Firefox</code>](https://github.com/xfce-mirror/thunar/commit/0ea2c6637e2016c8afda6931097301f444ffac51)
+- [ ] [<code>Allow menu items of extensions in the location toolbar</code>](https://github.com/xfce-mirror/thunar/commit/d2d9f5adc73d1233e15405210bb40ee8640c3ab8)
+- [ ] [<code>Activate only the first sensitive toolbar item of an extension</code>](https://github.com/xfce-mirror/thunar/commit/bad730cf4add652380e1a09b3d36bf26b77d46c7)
+- [ ] [<code>relax checks for adding items to the toolbar</code>](https://github.com/xfce-mirror/thunar/commit/eacc63b326d3873a08ce81cb638823b5a5214503)
+- [ ] [<code>rename some toolbar methods</code>](https://github.com/xfce-mirror/thunar/commit/e3644a63614573dbc294af4ea800bf9bed657bb9)
+- [ ] [<code>Remount remote locations after connection loss</code>](https://github.com/xfce-mirror/thunar/commit/881e8ae4c2e43e701843c2058925c223288e6543)
+- [ ] [<code>Remount locations when going back or forward</code>](https://github.com/xfce-mirror/thunar/commit/b5904116727fa615181da619571a564b602e3bc7)
+- [ ] [<code>Remount folder when reloading after mount was lost</code>](https://github.com/xfce-mirror/thunar/commit/b000cbe01a71a4749fadec9aadc7e8a36d1bce62)
+- [ ] [<code>Implement checkmarks for multi-select (#1791)</code>](https://github.com/xfce-mirror/thunar/commit/400369f4a883afc247dc77964633f0060b55c10b)
+- [ ] [<code>Updates for release</code>](https://github.com/xfce-mirror/thunar/commit/8b03951aa85c3e3982b2e675044fde11431b74bc)
+  - <sub>Tags: <code>thunar-4.21.8</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
+- [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/thunar/commit/a319e458eaab34b73d7de3969b3f3610867adac7)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
+- [ ] [<code>TWP: Fix "set as wallpaper" on wayland</code>](https://github.com/xfce-mirror/thunar/commit/011a4e71f3ecacb367903ee3fd7666d98e76853e)
+- [ ] [<code>Revert "Disallow some symbols for uca name"</code>](https://github.com/xfce-mirror/thunar/commit/0d919b9fccda4da00681b40058fd55014de69ea8)
+- [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/thunar/commit/a7451b0ba98dab4c6df6f5d445fdd8e9b2a80926)
+- [ ] [<code>Fix invalid characters when setting ThunarxMenuItem:name</code>](https://github.com/xfce-mirror/thunar/commit/23dc919e96ee8d60da406027726177f0bf2d0e4a)
+- [ ] [<code>Updates for release</code>](https://github.com/xfce-mirror/thunar/commit/9b0c481ad65587a797d0f49fabfe17eba3165a25)
+  - <sub>Tags: <code>thunar-4.21.9</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
+- [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/thunar/commit/81d1e52c39315b8160e48c32f6b774da555b51e0)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
 
 #### [thunar-volman](https://github.com/xfce-mirror/thunar-volman): [thunar-volman-4.20.0 → HEAD](https://github.com/xfce-mirror/thunar-volman/compare/thunar-volman-4.20.0...HEAD)
 
@@ -1911,6 +2068,16 @@
 - [ ] [<code>wayland: tasklist: Enable workspace related properties in xfwl4</code>](https://github.com/xfce-mirror/xfce4-panel/commit/38347a2e8c786f984336820509e40c694689f3bc)
 - [ ] [<code>wayland: pager: Show workspace settings in xfwl4</code>](https://github.com/xfce-mirror/xfce4-panel/commit/ca99315a771e142e85ce17117ccbbc24c7126674)
 - [ ] [<code>wayland: windowmenu: Enable workspace related properties in xfwl4</code>](https://github.com/xfce-mirror/xfce4-panel/commit/3d66e0b2f2d6ea098f61bd5a5585afd35c842c9f)
+- [ ] [<code>tasklist: Use xfw_window_set_highlighted() for wireframes</code>](https://github.com/xfce-mirror/xfce4-panel/commit/bc211e7e3f9324443caf527cd65f2bf86d1df3bc)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>Updates for release</code>](https://github.com/xfce-mirror/xfce4-panel/commit/96fc81547112e3fc93a99bfc330cd0cd9ee2a3e2)
+  - <sub>Tags: <code>xfce4-panel-4.21.4</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
+- [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/xfce4-panel/commit/bd25bdc31af99799236262fb8143ec8d64d45b04)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
 
 #### [xfce4-power-manager](https://github.com/xfce-mirror/xfce4-power-manager): [xfce4-power-manager-4.20.0 → HEAD](https://github.com/xfce-mirror/xfce4-power-manager/compare/xfce4-power-manager-4.20.0...HEAD)
 
