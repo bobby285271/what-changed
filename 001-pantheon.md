@@ -397,6 +397,7 @@
 
 - [ ] [<code>Update release.yml</code>](https://github.com/elementary/settings-keyboard/commit/151314c9abce7eefebd2e0e799d239e0b7051e89)
 - [ ] [<code>Adjust to new gala dbus name (#583)</code>](https://github.com/elementary/settings-keyboard/commit/284178776b8c83fac2ef9606f78ef6242cb15f1e)
+- [ ] [<code>Metainfo: add 9.1.0 (#584)</code>](https://github.com/elementary/settings-keyboard/commit/762ebe7765d1cdf761ec000119fbb22799bb4826)
 
 #### [pantheon.switchboard-plug-mouse-touchpad](https://github.com/elementary/settings-mouse-touchpad): [refs/tags/8.1.0 → HEAD](https://github.com/elementary/settings-mouse-touchpad/compare/refs/tags/8.1.0...HEAD)
 
@@ -818,6 +819,7 @@
 - [ ] [<code>Cleanup systemd units (#3009)</code>](https://github.com/elementary/gala/commit/8608015f62fe2af6fddfc0174600153766efeda6)
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>DwellClickTimer: fix crash in signal handler (#3001)</code>](https://github.com/elementary/gala/commit/96b6801e4af7cfd779ee5eb9e3e2106ea443e6f3)
+- [ ] [<code>ManagedClient: Drop make_dock/desktop (#3011)</code>](https://github.com/elementary/gala/commit/408ac96bdc31dc8f875c51d098a2bf50b6836261)
 
 #### [pantheon.wingpanel](https://github.com/elementary/wingpanel): [refs/tags/8.0.4 → HEAD](https://github.com/elementary/wingpanel/compare/refs/tags/8.0.4...HEAD)
 
@@ -908,6 +910,7 @@
 - [ ] [<code>PopoverManager: DRY and organize current_indicator setter (#734)</code>](https://github.com/elementary/wingpanel/commit/f5f0f9de76219782f914902241b1205bad45f756)
 - [ ] [<code>Metainfo: Add 9.0.0 (#750)</code>](https://github.com/elementary/wingpanel/commit/f3db70302cc6995cfdfd6c55a65db5f9f45b9db1)
 - [ ] [<code>Adjust to new gala dbus name (#753)</code>](https://github.com/elementary/wingpanel/commit/5a62002d52064f6b7fde7ea166a7856a4e279951)
+- [ ] [<code>Use new gala dbus name (#572)</code>](https://github.com/elementary/wingpanel/commit/b8c8d69fd93d5b0b07f5432e1e77f069386759d6)
 ## desktop/wingpanel-indicators
 
 #### [pantheon.wingpanel-applications-menu](https://github.com/elementary/applications-menu): [refs/tags/8.0.4 → HEAD](https://github.com/elementary/applications-menu/compare/refs/tags/8.0.4...HEAD)
@@ -1578,6 +1581,7 @@
   - <sub>Tags: <code>9.0.0</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>Adjust to new gala dbus name (#258)</code>](https://github.com/elementary/settings-daemon/commit/403e5e56d645bb40166a8b203c02f1961b522da7)
+- [ ] [<code>Metainfo: add 9.1.0 (#261)</code>](https://github.com/elementary/settings-daemon/commit/1f31f07476c5917e3c06d7be74ceedc7980c34a3)
 
 #### [pantheon.pantheon-agent-geoclue2](https://github.com/elementary/pantheon-agent-geoclue2): [1.0.6 → HEAD](https://github.com/elementary/pantheon-agent-geoclue2/compare/1.0.6...HEAD)
 
@@ -1593,6 +1597,7 @@
 #### [pantheon.xdg-desktop-portal-pantheon](https://github.com/elementary/portals): [refs/tags/8.3.0 → HEAD](https://github.com/elementary/portals/compare/refs/tags/8.3.0...HEAD)
 
 - [ ] [<code>DesktopIntegration: Use new dbus name (#206)</code>](https://github.com/elementary/portals/commit/536631d1afe338b65c7cb3cb13f1e717b5a87e69)
+- [ ] [<code>Metainfo: add 9.0.0 (#209)</code>](https://github.com/elementary/portals/commit/c04fbc5f02e98ab250f9e61bfe738acab4df3da0)
 ## repos
 
 #### [os](https://github.com/elementary/os): [8.0.0-rc3 → HEAD](https://github.com/elementary/os/compare/8.0.0-rc3...HEAD)
