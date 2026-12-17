@@ -2078,6 +2078,7 @@
 - [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/xfce4-panel/commit/bd25bdc31af99799236262fb8143ec8d64d45b04)
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
+- [ ] [<code>autohide: Fix possible division by zero during animation</code>](https://github.com/xfce-mirror/xfce4-panel/commit/0c743f9ec31acd46b4bddd053f5db1701b6ab9ea)
 
 #### [xfce4-power-manager](https://github.com/xfce-mirror/xfce4-power-manager): [xfce4-power-manager-4.20.0 → HEAD](https://github.com/xfce-mirror/xfce4-power-manager/compare/xfce4-power-manager-4.20.0...HEAD)
 
