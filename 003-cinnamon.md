@@ -186,7 +186,9 @@
 #### [lightdm-slick-greeter](https://github.com/linuxmint/slick-greeter): [2.2.14 → HEAD](https://github.com/linuxmint/slick-greeter/compare/2.2.14...HEAD)
 
 - [ ] [<code>user-list.vala: Don't assume the live session user is logged in</code>](https://github.com/linuxmint/slick-greeter/commit/1c5da3f1e953714ad380b90ef1d0d0d8c4f06680)
-  - <sub>Tags: <code>master.lmde7</code></sub>
+- [ ] [<code>2.2.15</code>](https://github.com/linuxmint/slick-greeter/commit/4cc03d55871c7259227da05b40cdb967d7d00cad)
+  - <sub>Tags: <code>2.2.15</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [sticky](https://github.com/linuxmint/sticky): [1.36 → HEAD](https://github.com/linuxmint/sticky/compare/1.36...HEAD)
 
