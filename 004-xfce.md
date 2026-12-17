@@ -1782,6 +1782,8 @@
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/xfce4-dev-tools/commit/67c9c006b4d588f4fd79382461a60d3ddded6eb3)
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Upload potfile to transifex if UPLOAD_POTFILE is set</code>](https://github.com/xfce-mirror/xfce4-dev-tools/commit/0807e9d8a8d852e97c339b6fa8658b39e7cbe312)
+  - <sub>Keywords: <code>bin</code></sub>
 
 #### [xfce4-panel](https://github.com/xfce-mirror/xfce4-panel): [xfce4-panel-4.20.0 → HEAD](https://github.com/xfce-mirror/xfce4-panel/compare/xfce4-panel-4.20.0...HEAD)
 
