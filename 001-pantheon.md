@@ -1548,6 +1548,9 @@
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>bin</code></sub>
 - [ ] [<code>Metainfo: add 9.0.0 (#305)</code>](https://github.com/elementary/notifications/commit/dbd3584d130b6d30697593b75554e2e1b8b0e1de)
+- [ ] [<code>Release 9.0.0 (#306)</code>](https://github.com/elementary/notifications/commit/a3558e28f19194c1d90f1efb87c782a19abb91fd)
+  - <sub>Tags: <code>9.0.0</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [pantheon.elementary-settings-daemon](https://github.com/elementary/settings-daemon): [refs/tags/8.5.0 → HEAD](https://github.com/elementary/settings-daemon/compare/refs/tags/8.5.0...HEAD)
 
