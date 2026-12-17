@@ -253,6 +253,8 @@
 - [ ] [<code>Fix incorrect process application matching (#586)</code>](https://github.com/elementary/monitor/commit/b3027ea1f4f06b94fa94d8aea55b5d6175201e93)
   - <sub>Keywords: <code>commandline</code></sub>
 - [ ] [<code>Fix issues with the height measure (#588)</code>](https://github.com/elementary/monitor/commit/f06d1770fe4dbda67d5ed8dde7ab60a526c6d5ec)
+- [ ] [<code>Update release.yml</code>](https://github.com/elementary/monitor/commit/38851d4f374e54aaab58afadc447c5565f16ce49)
+- [ ] [<code>Metainfo: add 9.0.0 (#590)</code>](https://github.com/elementary/monitor/commit/90a5274e92825da836fd92d2c380b8b04852a189)
 
 #### [pantheon.elementary-music](https://github.com/elementary/music): [9.0.0 → HEAD](https://github.com/elementary/music/compare/9.0.0...HEAD)
 
@@ -1545,6 +1547,7 @@
 - [ ] [<code>Confirmation: Use Granite.Symbol (#304)</code>](https://github.com/elementary/notifications/commit/55ca0cef82f3054fdc29eaa72aea331d9295561c)
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Metainfo: add 9.0.0 (#305)</code>](https://github.com/elementary/notifications/commit/dbd3584d130b6d30697593b75554e2e1b8b0e1de)
 
 #### [pantheon.elementary-settings-daemon](https://github.com/elementary/settings-daemon): [refs/tags/8.5.0 → HEAD](https://github.com/elementary/settings-daemon/compare/refs/tags/8.5.0...HEAD)
 
