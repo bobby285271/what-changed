@@ -526,6 +526,7 @@
   - <sub>Keywords: <code>dependency</code></sub>
 - [ ] [<code>Adding release notes for 3.1.1.</code>](https://github.com/phase1geo/minder/commit/04e95c19364d305f7c901676c37dd9f3ebde6fed)
   - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>Update README.md</code>](https://github.com/phase1geo/minder/commit/791edb91e136f7488915bb9a1a5c9f39fa29359b)
 
 #### [pantheon-tweaks](https://github.com/pantheon-tweaks/pantheon-tweaks): [2.6.0 → HEAD](https://github.com/pantheon-tweaks/pantheon-tweaks/compare/2.6.0...HEAD)
 
