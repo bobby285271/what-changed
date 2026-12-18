@@ -822,6 +822,9 @@
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>DwellClickTimer: fix crash in signal handler (#3001)</code>](https://github.com/elementary/gala/commit/96b6801e4af7cfd779ee5eb9e3e2106ea443e6f3)
 - [ ] [<code>ManagedClient: Drop make_dock/desktop (#3011)</code>](https://github.com/elementary/gala/commit/408ac96bdc31dc8f875c51d098a2bf50b6836261)
+- [ ] [<code>Release 9.0.0 (#3000)</code>](https://github.com/elementary/gala/commit/b5509a040c6aa95603282e7fc2a215b67fbe44d9)
+  - <sub>Tags: <code>9.0.0</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [pantheon.wingpanel](https://github.com/elementary/wingpanel): [refs/tags/8.0.4 → HEAD](https://github.com/elementary/wingpanel/compare/refs/tags/8.0.4...HEAD)
 
@@ -943,6 +946,7 @@
   - <sub>Keywords: <code>bin</code></sub>
 - [ ] [<code>Indicator: use Granite.Box for display widget (#727)</code>](https://github.com/elementary/applications-menu/commit/cd14bd318e57620972e7bede719dc926337b1019)
 - [ ] [<code>Fix keyboard navigation and focus handling in GridView (#723)</code>](https://github.com/elementary/applications-menu/commit/1d24efd1bf6c12e63f4567bd66d8b25ca908780b)
+- [ ] [<code>Serialize Zeitgeist relevancy queries (#722)</code>](https://github.com/elementary/applications-menu/commit/31fb53c8a1f3e81cec4fcb74bbbe3d8c4423c873)
 
 #### [pantheon.wingpanel-indicator-a11y](https://github.com/elementary/wingpanel-indicator-a11y): [1.0.2 → HEAD](https://github.com/elementary/wingpanel-indicator-a11y/compare/1.0.2...HEAD)
 
