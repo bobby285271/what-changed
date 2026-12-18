@@ -660,6 +660,21 @@
 - [ ] [<code>Move the focused task with Alt+Up and Alt+Down (#2948)</code>](https://github.com/alainm23/planify/commit/592f8bfbbfd79e2684971c63fbf979e8f0a0219b)
   - <sub>Keywords: <code>bin</code></sub>
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/88052670616e9bd6a97a0cb025462f5e9abc2a1b)
+- [ ] [<code>Move between and act on tasks from the keyboard (#2959)</code>](https://github.com/alainm23/planify/commit/159fcd2f4cbe2e8421d0ee5f7be78a2f433f66fd)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/82c6516d527bc73ab25a378e27e87933499a64f4)
+- [ ] [<code>[verified] CalDAV: defer conflicting task UIDs across lists (#2949)</code>](https://github.com/alainm23/planify/commit/fb1e5170f9ee40a0a4201f3ab7972608ddd15707)
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/a204bb1101ffa5bee59c624985e7c27c3fb24d68)
+- [ ] [<code>[verified] fix(caldav): reconcile absolute reminders after batch insertion (#2950)</code>](https://github.com/alainm23/planify/commit/a062acb1115a3d764d25e1853ac64493aaeb05e6)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/f2e525a3b7dfab9ec6c1c4b07dad446fac716737)
+- [ ] [<code>[verified] fix: handle subtask imports before and after the parent (#2951)</code>](https://github.com/alainm23/planify/commit/75932e7cfe361cb824ff12291aa0265e4579d390)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/895faf732bca55c930f566be4ba9338dc39c55da)
+- [ ] [<code>[verified] fix(caldav): save the automatic reminder with the due date (#2952)</code>](https://github.com/alainm23/planify/commit/2f028cd4260fafa7e6b501fc8086beefdf2e7484)
+- [ ] [<code>[verified] fix(caldav): avoid replaying stale completions after a conflict (#2953)</code>](https://github.com/alainm23/planify/commit/984b1c1cb2ad230a6c223f6ece3a203bfba1cf14)
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/cac5ef88571569a6266072a478c4dd51b3f50e24)
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.4 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.4...HEAD)
 
