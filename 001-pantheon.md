@@ -50,6 +50,11 @@
 - [ ] [<code>Release 9.0.0 (#987)</code>](https://github.com/elementary/calendar/commit/7aec852b8468de16e97a70f9659ebb940d45e882)
   - <sub>Tags: <code>9.0.0</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Fix recurring event start date when editing (#981)</code>](https://github.com/elementary/calendar/commit/18779161ecb5bafb0a45d2b28fd31600bb08c7c8)
+- [ ] [<code>Fix duplicate events in month view (#980)</code>](https://github.com/elementary/calendar/commit/5b8eb3c40dbe1856b19c536c6e09886f618901cb)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Fix duplicate events in agenda view (#979)</code>](https://github.com/elementary/calendar/commit/9c9136ead315e61715fdbe44fd8de24ff538cda9)
+  - <sub>Keywords: <code>bin</code></sub>
 
 #### [pantheon.elementary-camera](https://github.com/elementary/camera): [9.0.0 → HEAD](https://github.com/elementary/camera/compare/9.0.0...HEAD)
 
@@ -916,6 +921,7 @@
 - [ ] [<code>Metainfo: Add 9.0.0 (#750)</code>](https://github.com/elementary/wingpanel/commit/f3db70302cc6995cfdfd6c55a65db5f9f45b9db1)
 - [ ] [<code>Adjust to new gala dbus name (#753)</code>](https://github.com/elementary/wingpanel/commit/5a62002d52064f6b7fde7ea166a7856a4e279951)
 - [ ] [<code>Use new gala dbus name (#572)</code>](https://github.com/elementary/wingpanel/commit/b8c8d69fd93d5b0b07f5432e1e77f069386759d6)
+- [ ] [<code>Css: add settings-toggle (#759)</code>](https://github.com/elementary/wingpanel/commit/d9fc6868e09f50e0f42668535e55c0d44db590c3)
 ## desktop/wingpanel-indicators
 
 #### [pantheon.wingpanel-applications-menu](https://github.com/elementary/applications-menu): [refs/tags/8.0.4 → HEAD](https://github.com/elementary/applications-menu/compare/refs/tags/8.0.4...HEAD)
@@ -1326,6 +1332,8 @@
 - [ ] [<code>Use new ServerType enum (#346)</code>](https://github.com/elementary/wingpanel-indicator-sound/commit/8b7991c9156ac8127d27559506baea8e6fb72e5b)
 - [ ] [<code>Indicator: send notification icon as summary (#347)</code>](https://github.com/elementary/wingpanel-indicator-sound/commit/649ec3ca43556b6805865452cc10abbee4ec1659)
 - [ ] [<code>Metainfo: add 9.0.0 (#349)</code>](https://github.com/elementary/wingpanel-indicator-sound/commit/3b04fff6e945a71c5bef09b1a376097fd608e769)
+- [ ] [<code>Symbol: throttle state changes (#351)</code>](https://github.com/elementary/wingpanel-indicator-sound/commit/8cedd76b05b79408efbb58510f78b2d9e4ba5599)
+  - <sub>Keywords: <code>bin</code></sub>
 
 #### [pantheon.wingpanel-quick-settings](https://github.com/elementary/quick-settings): [1.4.0 → HEAD](https://github.com/elementary/quick-settings/compare/1.4.0...HEAD)
 
