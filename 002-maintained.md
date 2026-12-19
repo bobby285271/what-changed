@@ -529,6 +529,14 @@
 - [ ] [<code>Update README.md</code>](https://github.com/phase1geo/minder/commit/791edb91e136f7488915bb9a1a5c9f39fa29359b)
 - [ ] [<code>Revise Italian translations in it.po</code>](https://github.com/phase1geo/minder/commit/56e7372ce200480f4de9acdf2cbdb80e03c4626a)
 - [ ] [<code>Merge pull request #772 from albanobattistella/patch-39</code>](https://github.com/phase1geo/minder/commit/a9e71a4d68b56d466c5499c9f73619f840cc8d97)
+- [ ] [<code>Fixing issue #771</code>](https://github.com/phase1geo/minder/commit/f3a1bb898ae3da0bc454463429e2fd84b319d3a1)
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Updating release notes.</code>](https://github.com/phase1geo/minder/commit/d1d8eef7f7dc29c5e307135d2d10097aeace3b14)
+  - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>Fixing issues with displaying keyboard shortcuts.</code>](https://github.com/phase1geo/minder/commit/4e5c381246fef2d2e363af7a2633bf35772dafff)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>Updating release notes.</code>](https://github.com/phase1geo/minder/commit/e1db6b1d8bdc17e22dbb22975408ce82d4fe0cff)
 
 #### [pantheon-tweaks](https://github.com/pantheon-tweaks/pantheon-tweaks): [2.6.0 → HEAD](https://github.com/pantheon-tweaks/pantheon-tweaks/compare/2.6.0...HEAD)
 
