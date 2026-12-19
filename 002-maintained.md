@@ -527,6 +527,8 @@
 - [ ] [<code>Adding release notes for 3.1.1.</code>](https://github.com/phase1geo/minder/commit/04e95c19364d305f7c901676c37dd9f3ebde6fed)
   - <sub>Keywords: <code>dependency</code></sub>
 - [ ] [<code>Update README.md</code>](https://github.com/phase1geo/minder/commit/791edb91e136f7488915bb9a1a5c9f39fa29359b)
+- [ ] [<code>Revise Italian translations in it.po</code>](https://github.com/phase1geo/minder/commit/56e7372ce200480f4de9acdf2cbdb80e03c4626a)
+- [ ] [<code>Merge pull request #772 from albanobattistella/patch-39</code>](https://github.com/phase1geo/minder/commit/a9e71a4d68b56d466c5499c9f73619f840cc8d97)
 
 #### [pantheon-tweaks](https://github.com/pantheon-tweaks/pantheon-tweaks): [2.6.0 → HEAD](https://github.com/pantheon-tweaks/pantheon-tweaks/compare/2.6.0...HEAD)
 
@@ -676,6 +678,10 @@
 - [ ] [<code>[verified] fix(caldav): avoid replaying stale completions after a conflict (#2953)</code>](https://github.com/alainm23/planify/commit/984b1c1cb2ad230a6c223f6ece3a203bfba1cf14)
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/cac5ef88571569a6266072a478c4dd51b3f50e24)
+- [ ] [<code>Match the filter counts to the project counts in list view (#2964)</code>](https://github.com/alainm23/planify/commit/74ef305177b365b870e70ba86b49206b7ced1e55)
+- [ ] [<code>Don't truncate filter card names when the count is large (#2966)</code>](https://github.com/alainm23/planify/commit/22914b529bf6cd7584ca5e8a5e20dbb65a042300)
+- [ ] [<code>Don't list an automatic backup twice (#2967)</code>](https://github.com/alainm23/planify/commit/62be9f8f8417847aa6360aaa5c8136549379473d)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/d2e6812938033e69a5ad318e7807782cea229e17)
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.4 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.4...HEAD)
 
