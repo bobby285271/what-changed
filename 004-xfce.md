@@ -3064,6 +3064,7 @@
 - [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/xfdesktop/commit/daa2d9bf5702797fc2373cf11dc1b1fdb7131610)
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>do not copy items out of the trash, move them instead</code>](https://github.com/xfce-mirror/xfdesktop/commit/9c7ae04a7293dd24b7b2b7dd8b6444cbbe03e161)
+- [ ] [<code>Keep the icon alignment for files renamed from a hidden name</code>](https://github.com/xfce-mirror/xfdesktop/commit/b91a8aae1c27668609025ac5202b699ea3fee1ed)
 
 #### [xfwm4](https://github.com/xfce-mirror/xfwm4): [xfwm4-4.20.0 → HEAD](https://github.com/xfce-mirror/xfwm4/compare/xfwm4-4.20.0...HEAD)
 
