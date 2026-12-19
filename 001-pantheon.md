@@ -55,6 +55,7 @@
   - <sub>Keywords: <code>bin</code></sub>
 - [ ] [<code>Fix duplicate events in agenda view (#979)</code>](https://github.com/elementary/calendar/commit/9c9136ead315e61715fdbe44fd8de24ff538cda9)
   - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>CalendarView: handle all popover actions (#990)</code>](https://github.com/elementary/calendar/commit/1c3c2ad68ba2d1bb20e99f3c7bc1b89d9d28d9b9)
 
 #### [pantheon.elementary-camera](https://github.com/elementary/camera): [9.0.0 → HEAD](https://github.com/elementary/camera/compare/9.0.0...HEAD)
 
@@ -690,6 +691,10 @@
 - [ ] [<code>Drop X11 session (#114)</code>](https://github.com/elementary/session-settings/commit/e05b0ad0d902d4db905c89aa8f6897d25001c719)
   - <sub>Files: <code>meson.build</code> <code>meson_options.txt</code></sub>
   - <sub>Keywords: <code>exec</code></sub>
+- [ ] [<code>Release 9.1.0 (#115)</code>](https://github.com/elementary/session-settings/commit/8e7d892e49c118dbc3042f697bcce769c102e427)
+  - <sub>Tags: <code>9.1.0</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Update POTFILES</code>](https://github.com/elementary/session-settings/commit/12e795ab2b3ab899f8249207df99fc462c1f67c2)
 
 #### [pantheon.elementary-shortcut-overlay](https://github.com/elementary/shortcut-overlay): [8.1.0 → HEAD](https://github.com/elementary/shortcut-overlay/compare/8.1.0...HEAD)
 
@@ -922,6 +927,11 @@
 - [ ] [<code>Adjust to new gala dbus name (#753)</code>](https://github.com/elementary/wingpanel/commit/5a62002d52064f6b7fde7ea166a7856a4e279951)
 - [ ] [<code>Use new gala dbus name (#572)</code>](https://github.com/elementary/wingpanel/commit/b8c8d69fd93d5b0b07f5432e1e77f069386759d6)
 - [ ] [<code>Css: add settings-toggle (#759)</code>](https://github.com/elementary/wingpanel/commit/d9fc6868e09f50e0f42668535e55c0d44db590c3)
+- [ ] [<code>Hard code so version (#760)</code>](https://github.com/elementary/wingpanel/commit/426ac8de474dd8b1f355c82592169a9ea2eb27b0)
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Add support for Mutter 51 (#742)</code>](https://github.com/elementary/wingpanel/commit/16a8e884aaae53551ddd40094756f93c1dd00c98)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>command</code> <code>dependency</code></sub>
 ## desktop/wingpanel-indicators
 
 #### [pantheon.wingpanel-applications-menu](https://github.com/elementary/applications-menu): [refs/tags/8.0.4 → HEAD](https://github.com/elementary/applications-menu/compare/refs/tags/8.0.4...HEAD)
@@ -1490,6 +1500,7 @@
 
 - [ ] [<code>pantheon-desktop-shell: Manually bind the free function (#10)</code>](https://github.com/elementary/pantheon-wayland/commit/d45befac4482d4c7b26315ebc3c894ed136f5e5c)
 - [ ] [<code>Add the make_monitor_label method (#3)</code>](https://github.com/elementary/pantheon-wayland/commit/74020b3651bd4a11b5b3d672454d6ee4064237f2)
+- [ ] [<code>Update release.yml</code>](https://github.com/elementary/pantheon-wayland/commit/a3b404a3cb836ab55a896d485c829d3dc7e63115)
 ## services
 
 #### [pantheon.contractor](https://github.com/elementary/contractor): [0.3.5 → HEAD](https://github.com/elementary/contractor/compare/0.3.5...HEAD)
@@ -1600,6 +1611,9 @@
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>Adjust to new gala dbus name (#258)</code>](https://github.com/elementary/settings-daemon/commit/403e5e56d645bb40166a8b203c02f1961b522da7)
 - [ ] [<code>Metainfo: add 9.1.0 (#261)</code>](https://github.com/elementary/settings-daemon/commit/1f31f07476c5917e3c06d7be74ceedc7980c34a3)
+- [ ] [<code>Release 9.1.0 (#262)</code>](https://github.com/elementary/settings-daemon/commit/6718beb5c4afa07c026dfc3fcccbcde35cbed48b)
+  - <sub>Tags: <code>9.1.0</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [pantheon.pantheon-agent-geoclue2](https://github.com/elementary/pantheon-agent-geoclue2): [1.0.6 → HEAD](https://github.com/elementary/pantheon-agent-geoclue2/compare/1.0.6...HEAD)
 
@@ -1616,6 +1630,9 @@
 
 - [ ] [<code>DesktopIntegration: Use new dbus name (#206)</code>](https://github.com/elementary/portals/commit/536631d1afe338b65c7cb3cb13f1e717b5a87e69)
 - [ ] [<code>Metainfo: add 9.0.0 (#209)</code>](https://github.com/elementary/portals/commit/c04fbc5f02e98ab250f9e61bfe738acab4df3da0)
+- [ ] [<code>Release 9.0.0 (#210)</code>](https://github.com/elementary/portals/commit/feebeab40e13c9d3f23c20ec0750ebf6a0ba6b7e)
+  - <sub>Tags: <code>9.0.0</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 ## repos
 
 #### [os](https://github.com/elementary/os): [8.0.0-rc3 → HEAD](https://github.com/elementary/os/compare/8.0.0-rc3...HEAD)
