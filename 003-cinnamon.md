@@ -38,21 +38,11 @@
 #### [cinnamon-screensaver](https://github.com/linuxmint/cinnamon-screensaver): [refs/tags/6.8.2 → HEAD](https://github.com/linuxmint/cinnamon-screensaver/compare/refs/tags/6.8.2...HEAD)
 
 
-#### [cinnamon-session](https://github.com/linuxmint/cinnamon-session): [refs/tags/6.8.0 → HEAD](https://github.com/linuxmint/cinnamon-session/compare/refs/tags/6.8.0...HEAD)
+#### [cinnamon-session](https://github.com/linuxmint/cinnamon-session): [refs/tags/6.8.1 → HEAD](https://github.com/linuxmint/cinnamon-session/compare/refs/tags/6.8.1...HEAD)
 
-- [ ] [<code>main.c: Wait for the compositor to exit when logging out of Wayland</code>](https://github.com/linuxmint/cinnamon-session/commit/2d7ea13d8ad74067020ae34cc7199f8464db54d2)
-  - <sub>Tags: <code>master.mint22</code></sub>
-- [ ] [<code>6.8.1</code>](https://github.com/linuxmint/cinnamon-session/commit/1833d84585a855120a6f2e008df582b46c463b3a)
-  - <sub>Tags: <code>6.8.1</code> <code>master.lmde7</code> <code>master.mint27</code></sub>
-  - <sub>Files: <code>meson.build</code></sub>
 
-#### [cinnamon-settings-daemon](https://github.com/linuxmint/cinnamon-settings-daemon): [refs/tags/6.8.4 → HEAD](https://github.com/linuxmint/cinnamon-settings-daemon/compare/refs/tags/6.8.4...HEAD)
+#### [cinnamon-settings-daemon](https://github.com/linuxmint/cinnamon-settings-daemon): [refs/tags/6.8.5 → HEAD](https://github.com/linuxmint/cinnamon-settings-daemon/compare/refs/tags/6.8.5...HEAD)
 
-- [ ] [<code>csd-backlight: Prefer raw backlights attached to a drm connector</code>](https://github.com/linuxmint/cinnamon-settings-daemon/commit/2c52f27a663fc6544025bf0c426a088340970484)
-  - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code></sub>
-- [ ] [<code>6.8.5</code>](https://github.com/linuxmint/cinnamon-settings-daemon/commit/27c16fca163cd44cce7baaa381353461da5f106c)
-  - <sub>Tags: <code>6.8.5</code> <code>master.mint27</code></sub>
-  - <sub>Files: <code>meson.build</code></sub>
 
 #### [cinnamon-translations](https://github.com/linuxmint/cinnamon-translations): [refs/tags/6.8.3 → HEAD](https://github.com/linuxmint/cinnamon-translations/compare/refs/tags/6.8.3...HEAD)
 
@@ -86,15 +76,10 @@
 #### [mint-y-icons](https://github.com/linuxmint/mint-y-icons): [1.9.9 → HEAD](https://github.com/linuxmint/mint-y-icons/compare/1.9.9...HEAD)
 
 
-#### [muffin](https://github.com/linuxmint/muffin): [6.8.8 → HEAD](https://github.com/linuxmint/muffin/compare/6.8.8...HEAD)
+#### [muffin](https://github.com/linuxmint/muffin): [6.8.9 → HEAD](https://github.com/linuxmint/muffin/compare/6.8.9...HEAD)
 
-- [ ] [<code>x11: Fix "Adjust for TV" (underscan) not applying or updating correctly</code>](https://github.com/linuxmint/muffin/commit/b744724af55ebfd2d9bf56785724c5000ecf377b)
-- [ ] [<code>meta-seat-native.c: Fix keyboard LED sync</code>](https://github.com/linuxmint/muffin/commit/844c1d998f590b84d72e264f6f467bd12139eaf4)
-- [ ] [<code>main.c: Release logind session control before exiting</code>](https://github.com/linuxmint/muffin/commit/ab124865c61a6985d3f6a960034cae38f4bd6332)
-- [ ] [<code>6.8.9</code>](https://github.com/linuxmint/muffin/commit/479957e9a7a2e6e13eb3a90fe75b4731d181acf2)
-  - <sub>Tags: <code>6.8.9</code></sub>
-  - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>window: Don't unstick a window when a transient changes workspace</code>](https://github.com/linuxmint/muffin/commit/b97f3732c3fd35646c79e1520b310f0759b93526)
+- [ ] [<code>x11: Restore monitor size check (#932)</code>](https://github.com/linuxmint/muffin/commit/0941abcaf6e44fa7418608fce6cdfa0cdc529528)
   - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
 #### [nemo](https://github.com/linuxmint/nemo): [6.8.6 → HEAD](https://github.com/linuxmint/nemo/compare/6.8.6...HEAD)
@@ -183,12 +168,8 @@
 - [ ] [<code>5.13</code>](https://github.com/linuxmint/hypnotix/commit/a9323bb689008f28318d7d3209d8260530db06c8)
   - <sub>Tags: <code>5.13</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
-#### [lightdm-slick-greeter](https://github.com/linuxmint/slick-greeter): [2.2.14 → HEAD](https://github.com/linuxmint/slick-greeter/compare/2.2.14...HEAD)
+#### [lightdm-slick-greeter](https://github.com/linuxmint/slick-greeter): [2.2.15 → HEAD](https://github.com/linuxmint/slick-greeter/compare/2.2.15...HEAD)
 
-- [ ] [<code>user-list.vala: Don't assume the live session user is logged in</code>](https://github.com/linuxmint/slick-greeter/commit/1c5da3f1e953714ad380b90ef1d0d0d8c4f06680)
-- [ ] [<code>2.2.15</code>](https://github.com/linuxmint/slick-greeter/commit/4cc03d55871c7259227da05b40cdb967d7d00cad)
-  - <sub>Tags: <code>2.2.15</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
-  - <sub>Files: <code>meson.build</code></sub>
 
 #### [sticky](https://github.com/linuxmint/sticky): [1.36 → HEAD](https://github.com/linuxmint/sticky/compare/1.36...HEAD)
 
