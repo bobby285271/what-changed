@@ -1395,6 +1395,7 @@
 - [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/thunar/commit/81d1e52c39315b8160e48c32f6b774da555b51e0)
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
+- [ ] [<code>Fix name of uca thunarx-menu-item (#1934)</code>](https://github.com/xfce-mirror/thunar/commit/375762314bc8ea60aebd24ee712459570fc54262)
 
 #### [thunar-volman](https://github.com/xfce-mirror/thunar-volman): [thunar-volman-4.20.0 → HEAD](https://github.com/xfce-mirror/thunar-volman/compare/thunar-volman-4.20.0...HEAD)
 
@@ -2246,6 +2247,8 @@
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>command</code> <code>dependency</code></sub>
 - [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/xfce4-power-manager/commit/63327c44e1c8541071e0a4c9be1531a5fcd0117f)
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Make power and brightness keys work on Wayland</code>](https://github.com/xfce-mirror/xfce4-power-manager/commit/8460f1d4aa88f89cd3acf17103a52bbd9e1632bc)
   - <sub>Files: <code>meson.build</code></sub>
 
 #### [xfce4-session](https://github.com/xfce-mirror/xfce4-session): [xfce4-session-4.20.0 → HEAD](https://github.com/xfce-mirror/xfce4-session/compare/xfce4-session-4.20.0...HEAD)
