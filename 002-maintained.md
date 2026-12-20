@@ -542,38 +542,8 @@
 
 - [ ] [<code>README: DRY supported table</code>](https://github.com/pantheon-tweaks/pantheon-tweaks/commit/e0097ab84be58964ffe40f14956b4eeea24e67c9)
 
-#### [planify](https://github.com/alainm23/planify): [refs/tags/v4.21.2 → HEAD](https://github.com/alainm23/planify/compare/refs/tags/v4.21.2...HEAD)
+#### [planify](https://github.com/alainm23/planify): [refs/tags/v4.21.3 → HEAD](https://github.com/alainm23/planify/compare/refs/tags/v4.21.3...HEAD)
 
-- [ ] [<code>Place duplicated tasks by the new task position setting (#2880)</code>](https://github.com/alainm23/planify/commit/3e105425bdcec403499568fb1bdcf07e09280577)
-- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/809c44df9811acc4fe1c4694a8fe2af1bf450848)
-- [ ] [<code>Make heatmap weekday labels translatable (#2881)</code>](https://github.com/alainm23/planify/commit/0ef1aaabc02b98c66486461a0bf6072f282ab5dd)
-  - <sub>Keywords: <code>bin</code></sub>
-- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/ec3aedc791efcffed91ed29c407157e3a31e7fe0)
-- [ ] [<code>remove comments (#2882)</code>](https://github.com/alainm23/planify/commit/ef10f4bae551ae56e3a6390bd8fe2eebad2cc33d)
-- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/0269036b98d9d09243364b3cbfb2d2161e408c55)
-- [ ] [<code>update release (#2883)</code>](https://github.com/alainm23/planify/commit/01221b9554741345149ec7776b5c41606f549905)
-- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/6f8822af30865404182b0e5a64f5ecdfefe42063)
-- [ ] [<code>remove comments (#2884)</code>](https://github.com/alainm23/planify/commit/fc1b7d96c08645bc3fb6c205cb8d2dc2c7b704c9)
-  - <sub>Keywords: <code>bin</code></sub>
-- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/7b0b1d3f79450189fcbdff2e1de8e1b2cd0fc2a3)
-- [ ] [<code>remove comments (#2886)</code>](https://github.com/alainm23/planify/commit/b7d7c46b05855c7b0a248fad15225f160ef1a8d5)
-- [ ] [<code>Filters: exclude labels in Filter by Labels (#2887)</code>](https://github.com/alainm23/planify/commit/5f95e54ba9d2f359682d1f6fe7c587a186757b37)
-  - <sub>Keywords: <code>bin</code></sub>
-- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/3e633adc657cb440a9a8e712d2087c87c952ad21)
-- [ ] [<code>remove comments (#2894)</code>](https://github.com/alainm23/planify/commit/c18d1ace9f67b2c4f57c0ae8481b55e0497f3d51)
-  - <sub>Files: <code>meson.build</code></sub>
-- [ ] [<code>Fix reminders not showing after the computer wakes up (#2895)</code>](https://github.com/alainm23/planify/commit/e60f24aaf011d26b850b6729a433943ec53d5f33)
-  - <sub>Files: <code>meson.build</code></sub>
-  - <sub>Keywords: <code>bin</code></sub>
-- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/8eda66e2f6dc778c1c7f14b31cee4c2af114ccd9)
-- [ ] [<code>remove comments (#2896)</code>](https://github.com/alainm23/planify/commit/c65df4924c1ae20248ffe71f0452648abefe493e)
-- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/a421328052f72b503fbb92a1f817e78e19db37fd)
-- [ ] [<code>remove comments (#2897)</code>](https://github.com/alainm23/planify/commit/5f4ff528d6312f1e4cb4bae2bab5f120fde4e4a1)
-  - <sub>Keywords: <code>bin</code></sub>
-- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/c34ea4150935081b298e7b1168ceba920bee9550)
-- [ ] [<code>remove comments (#2898)</code>](https://github.com/alainm23/planify/commit/410d81c50b5a511751f93bb84d5c6780fea5255f)
-  - <sub>Tags: <code>v4.21.3</code></sub>
-  - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>remove comments (#2902)</code>](https://github.com/alainm23/planify/commit/22a9a002add7c3f11434d27699c9dd100b64bd82)
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/08eb3fa11bd38ce9b28bf90a17c1e609e66ef14a)
 - [ ] [<code>remove comments (#2903)</code>](https://github.com/alainm23/planify/commit/d21b2acbcf01903a7513bf65714679b4022535d3)
@@ -690,6 +660,27 @@
 - [ ] [<code>Don't truncate filter card names when the count is large (#2966)</code>](https://github.com/alainm23/planify/commit/22914b529bf6cd7584ca5e8a5e20dbb65a042300)
 - [ ] [<code>Don't list an automatic backup twice (#2967)</code>](https://github.com/alainm23/planify/commit/62be9f8f8417847aa6360aaa5c8136549379473d)
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/d2e6812938033e69a5ad318e7807782cea229e17)
+- [ ] [<code>Remove es updated.po (#2972)</code>](https://github.com/alainm23/planify/commit/db42514e56b840cdf7081a644edfb2864cea94bb)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>Show the window buttons while tasks are loading (#2969)</code>](https://github.com/alainm23/planify/commit/0e86636c7ca1e36c15101342356a12f8dfcedff0)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/f08cdf0b1eef005df1286ee175ed3aa79ccf6c1a)
+- [ ] [<code>Index reminders and attachments by task (#2970)</code>](https://github.com/alainm23/planify/commit/8621197ce4eb8dfc8894189d036961d6c3348ce0)
+  - <sub>Keywords: <code>exec</code></sub>
+- [ ] [<code>Fewer timezone & date lookups (#2973)</code>](https://github.com/alainm23/planify/commit/7fd0efa4a5b5c6edbf9c78ee7520cee101d797db)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/d8374208bb682a4836bd6ddc93ea33500f431190)
+- [ ] [<code>fix/todoist-project-move (#2975)</code>](https://github.com/alainm23/planify/commit/1cbe9fddccb8384cc53698fe1e492a440f4dea90)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/08dbe2fcae92991f9bad3ce8b8328c59d4bdf7b4)
+- [ ] [<code>CalDAV: pick up label capitalization changes from the server (#2976)</code>](https://github.com/alainm23/planify/commit/dea46b5362b3b781c70bbcda3297983b421d7922)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/dc34d01bf8a2022977433d2764a71405be78758e)
+- [ ] [<code>Simplify the Labels view and add 'Remove Unused Labels' (#2978)</code>](https://github.com/alainm23/planify/commit/18766a23772b74647955164eac05162694b00403)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/4b81ebaa021b000bcd1edb4a842f9daf77b8855d)
+- [ ] [<code>refactor: deduplicate code from Row & Board (#2977)</code>](https://github.com/alainm23/planify/commit/75cfa7a5913636beee5d1d0c183c8955b9a0c931)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/f836888c51df46ddbbad030e8f7f285e578b494f)
+- [ ] [<code>Fix Title Consistency (#2979)</code>](https://github.com/alainm23/planify/commit/949fd875f2763de3efbcc36e9c04ad20582eb18f)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/cfbee8534f25d4e0a62d765e131cfda8cf6eb769)
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.4 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.4...HEAD)
 
