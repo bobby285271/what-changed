@@ -287,6 +287,7 @@
 - [ ] [<code>Fix WebP metadata loading (#858)</code>](https://github.com/elementary/photos/commit/cdbeca1c645d81b8ba18d397a3a6a7f096c4f341)
 - [ ] [<code>Rename RDNN to io.elementary.contractor (#835)</code>](https://github.com/elementary/photos/commit/3361854b254d365ed3f4ab826d4c1a61cbd574ee)
 - [ ] [<code>Add Send via Email feature (#848)</code>](https://github.com/elementary/photos/commit/61f734bf4aa1250cc72d7acc68f11e5fc11a08cb)
+- [ ] [<code>plugins: Avoid 'using' (#862)</code>](https://github.com/elementary/photos/commit/e057217626ac2a61f4b0d7bb30e2e2a67209bbe7)
 
 #### [pantheon.elementary-screenshot](https://github.com/elementary/screenshot): [9.0.0 → HEAD](https://github.com/elementary/screenshot/compare/9.0.0...HEAD)
 
