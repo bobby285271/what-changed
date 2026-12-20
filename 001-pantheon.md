@@ -286,6 +286,7 @@
 - [ ] [<code>Hardcode elementary styles (#860)</code>](https://github.com/elementary/photos/commit/77dc038b7f5feacc9d7006d69bd1da3273ef42b5)
 - [ ] [<code>Fix WebP metadata loading (#858)</code>](https://github.com/elementary/photos/commit/cdbeca1c645d81b8ba18d397a3a6a7f096c4f341)
 - [ ] [<code>Rename RDNN to io.elementary.contractor (#835)</code>](https://github.com/elementary/photos/commit/3361854b254d365ed3f4ab826d4c1a61cbd574ee)
+- [ ] [<code>Add Send via Email feature (#848)</code>](https://github.com/elementary/photos/commit/61f734bf4aa1250cc72d7acc68f11e5fc11a08cb)
 
 #### [pantheon.elementary-screenshot](https://github.com/elementary/screenshot): [9.0.0 → HEAD](https://github.com/elementary/screenshot/compare/9.0.0...HEAD)
 
@@ -491,6 +492,10 @@
 - [ ] [<code>Use gala's brightness interface (#301)</code>](https://github.com/elementary/settings-power/commit/1fbd2ce977d41201c599f82d68def558092041c0)
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>org.gnome.desktop</code></sub>
+- [ ] [<code>release: Update release_branch to resolute (#305)</code>](https://github.com/elementary/settings-power/commit/09191f3fa530f40d0a77cf7fce5486c9f18c38d5)
+- [ ] [<code>Release 9.0.0 (#303)</code>](https://github.com/elementary/settings-power/commit/f2a1d73aba22c513071cd8b683e0945fb389e4d0)
+  - <sub>Tags: <code>9.0.0</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [pantheon.switchboard-plug-printers](https://github.com/elementary/settings-printers): [refs/tags/8.0.2 → HEAD](https://github.com/elementary/settings-printers/compare/refs/tags/8.0.2...HEAD)
 
@@ -1501,6 +1506,9 @@
 - [ ] [<code>pantheon-desktop-shell: Manually bind the free function (#10)</code>](https://github.com/elementary/pantheon-wayland/commit/d45befac4482d4c7b26315ebc3c894ed136f5e5c)
 - [ ] [<code>Add the make_monitor_label method (#3)</code>](https://github.com/elementary/pantheon-wayland/commit/74020b3651bd4a11b5b3d672454d6ee4064237f2)
 - [ ] [<code>Update release.yml</code>](https://github.com/elementary/pantheon-wayland/commit/a3b404a3cb836ab55a896d485c829d3dc7e63115)
+- [ ] [<code>Release 9.0.0 (#13)</code>](https://github.com/elementary/pantheon-wayland/commit/07aba22def28f9fa9d1d862fd7b06976b130d722)
+  - <sub>Tags: <code>9.0.0</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 ## services
 
 #### [pantheon.contractor](https://github.com/elementary/contractor): [0.3.5 → HEAD](https://github.com/elementary/contractor/compare/0.3.5...HEAD)
@@ -1823,3 +1831,4 @@
 - [ ] [<code>Add wireguard (#180)</code>](https://github.com/elementary/seeds/commit/1458e331b3ad5e0dd2de1a6b5c882f0ad81ea56a)
 - [ ] [<code>Add xdg-native-messaging-proxy (#179)</code>](https://github.com/elementary/seeds/commit/a7561d92051af6ed888860076763e4b455bfe816)
 - [ ] [<code>LIVE: replace gparted with GNOME Disks (#181)</code>](https://github.com/elementary/seeds/commit/4028946e0d1ba0479247ca4c35fe42641210bc35)
+- [ ] [<code>pantheon: Rename to io.elementary.calendar (#183)</code>](https://github.com/elementary/seeds/commit/8439e27ebdbc7e1127e3692d3d7a6d06d629383d)
