@@ -424,6 +424,9 @@
 - [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/libxfce4ui/commit/a9177ee01a0f06b5b43d97c1faf850e8940b33a0)
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
+- [ ] [<code>Put XfceShortcutsPortal behind a XfceShortcutsManager facade</code>](https://github.com/xfce-mirror/libxfce4ui/commit/31950b110adacc4b4b1c899686b7022f9508a45e)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>dependency</code></sub>
 
 #### [libxfce4util](https://github.com/xfce-mirror/libxfce4util): [libxfce4util-4.20.0 → HEAD](https://github.com/xfce-mirror/libxfce4util/compare/libxfce4util-4.20.0...HEAD)
 
