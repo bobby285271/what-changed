@@ -681,6 +681,17 @@
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>bin</code></sub>
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/cfbee8534f25d4e0a62d765e131cfda8cf6eb769)
+- [ ] [<code>Fix Section & ItemBase critical warnings (#2981)</code>](https://github.com/alainm23/planify/commit/518733d7dae43099e6619a441b77c9f922456518)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/a7d661b887e41938130090d929bd387d535009b9)
+- [ ] [<code>Optimize task handling and improve performance across components (#2982)</code>](https://github.com/alainm23/planify/commit/604071af2d5750a300ef45faa0ce4dc71f699987)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>bin</code> <code>exec</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/c2d297e1fca4506e63128acba7c4fcdde52bc5c2)
+- [ ] [<code>Quick Add: remove the detected date from the task title (#2983)</code>](https://github.com/alainm23/planify/commit/f0b3ba3b767eac6bdbbe4014fbc15a27e5555530)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/cca4db3d10c3147e06d42a6f3e27b8f00f6a2efe)
+- [ ] [<code>Fix project notes not being saved for local projects (#2984)</code>](https://github.com/alainm23/planify/commit/851cde2ec11ae367d66c703659773842e055d4a9)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/55480336d017c0364b4edcb91c7de2c1d1467d12)
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.4 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.4...HEAD)
 
