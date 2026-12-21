@@ -1797,6 +1797,8 @@
   - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
 - [ ] [<code>remove elementary-install script now that copied to installer (#950)</code>](https://github.com/elementary/os/commit/dd96d4ffa0bb0af34079f86908f3eba7de51d946)
   - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
+- [ ] [<code>Add alsa factory symlink (#946)</code>](https://github.com/elementary/os/commit/bb03ae11347f53a68c36f01afd10a5a109198bd0)
+  - <sub>Keywords: <code>usr</code></sub>
 
 #### [seeds](https://github.com/elementary/seeds): [f235eee19c539d3ff73a8872ad5be98c81e8516b → HEAD](https://github.com/elementary/seeds/compare/f235eee19c539d3ff73a8872ad5be98c81e8516b...HEAD)
 
