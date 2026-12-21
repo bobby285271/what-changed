@@ -138,6 +138,9 @@
             "attr_path": "unfold"
         },
         {
+            "attr_path": "velocitty"
+        },
+        {
             "attr_path": "xapp-symbolic-icons"
         },
         {
