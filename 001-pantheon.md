@@ -8,48 +8,8 @@
 
 - [ ] [<code>Button: Remove image-button class to look better with text buttons (#313)</code>](https://github.com/elementary/calculator/commit/db503aa54a1b2bb1bf2802a441f7e2c6bb81c8f4)
 
-#### [pantheon.elementary-calendar](https://github.com/elementary/calendar): [refs/tags/8.0.2 → HEAD](https://github.com/elementary/calendar/compare/refs/tags/8.0.2...HEAD)
+#### [pantheon.elementary-calendar](https://github.com/elementary/calendar): [refs/tags/9.0.0 → HEAD](https://github.com/elementary/calendar/compare/refs/tags/9.0.0...HEAD)
 
-- [ ] [<code>Update gettext.yml</code>](https://github.com/elementary/calendar/commit/b7b3cbe50094adac791298a428c54677403707b4)
-- [ ] [<code>Update gettext.yml</code>](https://github.com/elementary/calendar/commit/ba530b6effc9b713a2b93c06058478f0023eb4da)
-- [ ] [<code>Icons: use red binding (#953)</code>](https://github.com/elementary/calendar/commit/ee7acbeb5854cf1b50cbe8ab7213decc600e5d1d)
-- [ ] [<code>Fix import dialog frame not being visible (#957)</code>](https://github.com/elementary/calendar/commit/42393174960f8c4d88260e51e4a086d1c5f9c19f)
-- [ ] [<code>evolution-data-server: Update evolution-data-server-3.61.2.tar.xz to 3.61.3 (#958)</code>](https://github.com/elementary/calendar/commit/51a82c0c9c2d8799759be0592d1351101ce9a07a)
-- [ ] [<code>Bump flatpak/flatpak-github-actions from 6.7 to 6.8</code>](https://github.com/elementary/calendar/commit/67db2874457b9e5cf9e109ea98439ead53f2bdf7)
-- [ ] [<code>evolution-data-server: Update evolution-data-server-3.61.3.tar.xz to 3.62.0 (#960)</code>](https://github.com/elementary/calendar/commit/f94550990c911e699a56865c6bcb03dd2d1ab4dc)
-- [ ] [<code>evolution-data-server: Update evolution-data-server-3.62.0.tar.xz to 3.62.1 (#964)</code>](https://github.com/elementary/calendar/commit/1f317ff22bcb587483d4181283719d2c9b42bf3b)
-- [ ] [<code>Flatpak: Bump platform to 9.1</code>](https://github.com/elementary/calendar/commit/1e44f00caaa31d2a13b68658e98dd335f348f5d5)
-- [ ] [<code>libical: Update v3.0.9 to v3.0.20</code>](https://github.com/elementary/calendar/commit/9c4dae670768e1c4617e5bde3a223fa45aabb583)
-- [ ] [<code>Port to GTK4 (#849)</code>](https://github.com/elementary/calendar/commit/99af45d9fcca57b2dfe3f7e615d4056ff0ff52e5)
-  - <sub>Files: <code>meson.build</code></sub>
-  - <sub>Keywords: <code>bin</code> <code>command</code> <code>dependency</code></sub>
-- [ ] [<code>Workflows: master → main</code>](https://github.com/elementary/calendar/commit/6296af6b633593c438aafe371e4bd07c91f2665e)
-- [ ] [<code>Add support for ICal >= 4.0.0 (#961)</code>](https://github.com/elementary/calendar/commit/23e57b70c1dbc053c0e6de27e5b17ffd06fa2836)
-  - <sub>Files: <code>meson.build</code></sub>
-  - <sub>Keywords: <code>bin</code></sub>
-- [ ] [<code>Remove no longer used libchamplain subpoject (#971)</code>](https://github.com/elementary/calendar/commit/6ade64c21eb6955587c65d520322a2c4f112e74b)
-- [ ] [<code>AgendaView: use ToolbarView (#970)</code>](https://github.com/elementary/calendar/commit/1144cb37ef65400440e9ac18f9f09bcf6cdea8f4)
-  - <sub>Keywords: <code>bin</code></sub>
-- [ ] [<code>AgendaView: use Granite.HeaderLabel (#969)</code>](https://github.com/elementary/calendar/commit/871f52f688365bb8a844c231b75067754c6692c5)
-  - <sub>Keywords: <code>bin</code></sub>
-- [ ] [<code>SourcePopover: port to Gtk.FileDialog (#968)</code>](https://github.com/elementary/calendar/commit/045195d933bf1f6167d215fd7b42115ba8e212e7)
-- [ ] [<code>Use document-edit-symbolic for the edit button (#972)</code>](https://github.com/elementary/calendar/commit/97de059e9ce4ff82e90c322cafba40796b81c64c)
-- [ ] [<code>libshumate: Update libshumate-1.6.3.tar.xz to 1.7.0 (#977)</code>](https://github.com/elementary/calendar/commit/30f99889e07cd6e637662ab1132951332a6f91c6)
-- [ ] [<code>Fix removing reminders from event editor (#973)</code>](https://github.com/elementary/calendar/commit/f1190eacf52e79004f2e4d2059fb1b9640651526)
-- [ ] [<code>CSS: use color-mix instead of alpha and shade (#982)</code>](https://github.com/elementary/calendar/commit/577232c7c1285d1839e89413af47d9e42a8af5c6)
-  - <sub>Files: <code>meson.build</code></sub>
-  - <sub>Keywords: <code>dependency</code></sub>
-- [ ] [<code>Icons: replace grid with dots (#955)</code>](https://github.com/elementary/calendar/commit/446df79a4447af3164735bf9c89613c22982db88)
-- [ ] [<code>libshumate: Update libshumate-1.7.0.tar.xz to 1.7.1</code>](https://github.com/elementary/calendar/commit/c99f5c45a6f2040101d05a5da3a4d71fef5c9556)
-- [ ] [<code>Fix event overflow in month view (#978)</code>](https://github.com/elementary/calendar/commit/6f0a89064e148c8ca159aead0f1f68f1a1b115e1)
-  - <sub>Keywords: <code>bin</code></sub>
-- [ ] [<code>Grid: inline namespace, explicit scope, SPDX header (#984)</code>](https://github.com/elementary/calendar/commit/d50c4611f25218465ac68b1528ae669e83576d35)
-- [ ] [<code>evolution-data-server: Update evolution-data-server-3.62.1.tar.xz to 3.62.2 (#985)</code>](https://github.com/elementary/calendar/commit/de3d061e16b6f6ffc7da7ea813527f81a813c9c9)
-- [ ] [<code>Metainfo: add 9.0.0 (#986)</code>](https://github.com/elementary/calendar/commit/8fdb36819c2c413d52cd23f7c5644565904237b9)
-- [ ] [<code>Fix recurrence ID check in event updates (#975)</code>](https://github.com/elementary/calendar/commit/994b86e00191b432f4fe3f0b7b731010445f7621)
-- [ ] [<code>Release 9.0.0 (#987)</code>](https://github.com/elementary/calendar/commit/7aec852b8468de16e97a70f9659ebb940d45e882)
-  - <sub>Tags: <code>9.0.0</code></sub>
-  - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>Fix recurring event start date when editing (#981)</code>](https://github.com/elementary/calendar/commit/18779161ecb5bafb0a45d2b28fd31600bb08c7c8)
 - [ ] [<code>Fix duplicate events in month view (#980)</code>](https://github.com/elementary/calendar/commit/5b8eb3c40dbe1856b19c536c6e09886f618901cb)
   - <sub>Keywords: <code>bin</code></sub>
@@ -323,46 +283,8 @@
 - [ ] [<code>Actions: Update gettext-template (#186)</code>](https://github.com/elementary/sideload/commit/24d818a7bdc356cec5a25aeeacbda3efb35a5c3c)
 - [ ] [<code>Actions: Migrate to ubuntu-latest (#187)</code>](https://github.com/elementary/sideload/commit/f8b89be464a3a6c3748d4a6a97e4a243d97dcc60)
 
-#### [pantheon.switchboard](https://github.com/elementary/switchboard): [8.0.3 → HEAD](https://github.com/elementary/switchboard/compare/8.0.3...HEAD)
+#### [pantheon.switchboard](https://github.com/elementary/switchboard): [9.0.0 → HEAD](https://github.com/elementary/switchboard/compare/9.0.0...HEAD)
 
-- [ ] [<code>Actions: Use main branch (#360)</code>](https://github.com/elementary/switchboard/commit/a3bac631efc9a1be9709be62a8a39a69a12a24c2)
-- [ ] [<code>PlugsManager: Replace deprecated Module.SUFFIX (#358)</code>](https://github.com/elementary/switchboard/commit/784cf872cd29f3aa61bde9a02cc4e2b08272a59d)
-  - <sub>Files: <code>meson.build</code></sub>
-  - <sub>Keywords: <code>dependency</code></sub>
-- [ ] [<code>Bump actions/checkout from 4 to 5</code>](https://github.com/elementary/switchboard/commit/b22602cfdfb62882f7376d7040391b69f88b4084)
-- [ ] [<code>LINGUAS: remove zh_HK</code>](https://github.com/elementary/switchboard/commit/216c13fa33eb1d211c79691f74f19b656df92a1b)
-- [ ] [<code>Update Granite label styles (#364)</code>](https://github.com/elementary/switchboard/commit/72bde971ccf4bc2054244c19b28245ae1db981ac)
-  - <sub>Files: <code>meson.build</code></sub>
-  - <sub>Keywords: <code>dependency</code></sub>
-- [ ] [<code>Only run in Pantheon (#367)</code>](https://github.com/elementary/switchboard/commit/859cb3d33b4e2e073b526182723823f541944016)
-- [ ] [<code>Rename Switchboard to System Settings in README</code>](https://github.com/elementary/switchboard/commit/0065f5cf352753b25c1a80151d5ec7a782e1e9ef)
-- [ ] [<code>Update URLs for settings</code>](https://github.com/elementary/switchboard/commit/3c324a9bab49a01c9067e1423203400ac40d04f6)
-- [ ] [<code>AppData → Metainfo (#372)</code>](https://github.com/elementary/switchboard/commit/36e88927cfdbd8b56da1ea3f90f4cd98600c8c51)
-  - <sub>Files: <code>meson.build</code></sub>
-- [ ] [<code>Bump actions/checkout from 5 to 6</code>](https://github.com/elementary/switchboard/commit/f8139342cdb1245b76a7452dc93e5edcacf046ce)
-- [ ] [<code>Application: rely on Granite.StyleManager (#377)</code>](https://github.com/elementary/switchboard/commit/11c067223b6ebaccc6ccbba1a0de6c028113c7e3)
-- [ ] [<code>Bump actions/checkout from 6 to 7 (#393)</code>](https://github.com/elementary/switchboard/commit/64d3e5ca8f4e0caaf6e1c40e0581d6b3d29e8c54)
-- [ ] [<code>CategoryView: make search bar full width (#396)</code>](https://github.com/elementary/switchboard/commit/5fc894160388f8edb57e4562d2fae5addcf58077)
-- [ ] [<code>Actions: Update gettext-template (#397)</code>](https://github.com/elementary/switchboard/commit/1be070e543336cf6c9fee4af51d0a06b110e813f)
-- [ ] [<code>PlugsManager: load local plugins (#398)</code>](https://github.com/elementary/switchboard/commit/5641b811c33e772f4a8b24980c2ce93687c12067)
-  - <sub>Files: <code>meson.build</code></sub>
-  - <sub>Keywords: <code>usr</code></sub>
-- [ ] [<code>SettingsPage: use Granite.HeaderLabel (#400)</code>](https://github.com/elementary/switchboard/commit/d1200fea1c3ed514bd161afc948079389769ec3b)
-- [ ] [<code>SearchView: use bind_model (#405)</code>](https://github.com/elementary/switchboard/commit/1a09660cad09c906e3cd4ba3face93a47ee13ea9)
-  - <sub>Keywords: <code>bin</code></sub>
-- [ ] [<code>CategoryView: Use Granite.Box</code>](https://github.com/elementary/switchboard/commit/35c5410484d2366c5e681b497e440a1ac0cdfe5c)
-- [ ] [<code>CategoryIcon: Use Granite.Box, CSS margins and icon size</code>](https://github.com/elementary/switchboard/commit/27e7582459fa7b6c06db7106dec0d13dd695f3f6)
-- [ ] [<code>Styles/SettingsSidebar: strip margin from headerlabel in row (#401)</code>](https://github.com/elementary/switchboard/commit/e0a532f4ee1a7d9a0afeff9c1730a85d26d53f42)
-- [ ] [<code>SettingsPage.scss: modernize (#403)</code>](https://github.com/elementary/switchboard/commit/935bde19ed0a73b41a159508ac9b66c029b2a8df)
-- [ ] [<code>SettingsSidebarRow: use Granite.HeaderLabel (#409)</code>](https://github.com/elementary/switchboard/commit/f38c6b600fe7c713e22c81746d7996642353b636)
-- [ ] [<code>Metainfo: add 9.0.0 (#411)</code>](https://github.com/elementary/switchboard/commit/1bfd4e08cfa835afb0632e150e0bb0898726bb56)
-- [ ] [<code>Require Gtk 4.20 (#412)</code>](https://github.com/elementary/switchboard/commit/0381af7c534f3b9c50bcf4ba413235d7a9c850eb)
-  - <sub>Files: <code>meson.build</code></sub>
-  - <sub>Keywords: <code>dependency</code></sub>
-- [ ] [<code>Update release.yml</code>](https://github.com/elementary/switchboard/commit/33f06cc5bde47031f9452034a3accc29ac9ce0a7)
-- [ ] [<code>Release 9.0.0 (#413)</code>](https://github.com/elementary/switchboard/commit/5ee064b6ca78323317b209d1891aa549f5460f79)
-  - <sub>Tags: <code>9.0.0</code></sub>
-  - <sub>Files: <code>meson.build</code></sub>
 ## apps/switchboard-plugs
 
 #### [pantheon.switchboard-plug-about](https://github.com/elementary/settings-system): [refs/tags/8.2.3 → HEAD](https://github.com/elementary/settings-system/compare/refs/tags/8.2.3...HEAD)
@@ -1502,14 +1424,8 @@
 - [ ] [<code>Build: allow building as a subproject</code>](https://github.com/elementary/granite/commit/fb86248e18291c21bcfc9d6efff5ac2505112190)
   - <sub>Files: <code>meson.build</code></sub>
 
-#### [pantheon.pantheon-wayland](https://github.com/elementary/pantheon-wayland): [1.1.0 → HEAD](https://github.com/elementary/pantheon-wayland/compare/1.1.0...HEAD)
+#### [pantheon.pantheon-wayland](https://github.com/elementary/pantheon-wayland): [9.0.0 → HEAD](https://github.com/elementary/pantheon-wayland/compare/9.0.0...HEAD)
 
-- [ ] [<code>pantheon-desktop-shell: Manually bind the free function (#10)</code>](https://github.com/elementary/pantheon-wayland/commit/d45befac4482d4c7b26315ebc3c894ed136f5e5c)
-- [ ] [<code>Add the make_monitor_label method (#3)</code>](https://github.com/elementary/pantheon-wayland/commit/74020b3651bd4a11b5b3d672454d6ee4064237f2)
-- [ ] [<code>Update release.yml</code>](https://github.com/elementary/pantheon-wayland/commit/a3b404a3cb836ab55a896d485c829d3dc7e63115)
-- [ ] [<code>Release 9.0.0 (#13)</code>](https://github.com/elementary/pantheon-wayland/commit/07aba22def28f9fa9d1d862fd7b06976b130d722)
-  - <sub>Tags: <code>9.0.0</code></sub>
-  - <sub>Files: <code>meson.build</code></sub>
 ## services
 
 #### [pantheon.contractor](https://github.com/elementary/contractor): [0.3.5 → HEAD](https://github.com/elementary/contractor/compare/0.3.5...HEAD)
@@ -1530,59 +1446,15 @@
   - <sub>Tags: <code>9.0.0</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
 
-#### [pantheon.elementary-bluetooth-daemon](https://github.com/elementary/bluetooth-daemon): [1.1.0 → HEAD](https://github.com/elementary/bluetooth-daemon/compare/1.1.0...HEAD)
+#### [pantheon.elementary-bluetooth-daemon](https://github.com/elementary/bluetooth-daemon): [8.0.0 → HEAD](https://github.com/elementary/bluetooth-daemon/compare/8.0.0...HEAD)
 
-- [ ] [<code>Bump actions/checkout from 4 to 5 (#44)</code>](https://github.com/elementary/bluetooth-daemon/commit/d14f0078011a9bee0573ec88cd1c4ff3c8d31183)
-- [ ] [<code>LINGUAS: remove zh_HK</code>](https://github.com/elementary/bluetooth-daemon/commit/eeb9db35bf26a2f8e279c90af9a0d8bb0e85a188)
-- [ ] [<code>LINGUAS: remove unused languages</code>](https://github.com/elementary/bluetooth-daemon/commit/81984445db609af78d7a35050b8662d73e79fc85)
-- [ ] [<code>Bump actions/checkout from 5 to 6 (#46)</code>](https://github.com/elementary/bluetooth-daemon/commit/783e0f226176490f04fec898fe57973daeaf17d4)
-- [ ] [<code>ScanDialog: GTK4 prep (#33)</code>](https://github.com/elementary/bluetooth-daemon/commit/575f6212aff016b448a749d1629cb8fd7e26f096)
-  - <sub>Files: <code>meson.build</code></sub>
-- [ ] [<code>ReceiverDialog: GTK4 prep (#30)</code>](https://github.com/elementary/bluetooth-daemon/commit/76ab3e53eb38fcf85bb1b6b8f6892d8c952667d3)
-  - <sub>Files: <code>meson.build</code></sub>
-- [ ] [<code>Replace show_all with present where appropriate (#48)</code>](https://github.com/elementary/bluetooth-daemon/commit/9730d0282ba462a65bc39b83a60e6af2cf9e85b6)
-- [ ] [<code>Bump actions/checkout from 6 to 7</code>](https://github.com/elementary/bluetooth-daemon/commit/39ae00c58d9b3174f635fd80f50d51f1ff869f3e)
-- [ ] [<code>Autostart using systemd instead of gnome-session (#52)</code>](https://github.com/elementary/bluetooth-daemon/commit/3658cba12d819bbd5562369ef1173b7db5eb3fb5)
-  - <sub>Files: <code>meson.build</code> <code>meson_options.txt</code></sub>
-  - <sub>Keywords: <code>exec</code> <code>dependency</code></sub>
-- [ ] [<code>Port to GTK4 (#29)</code>](https://github.com/elementary/bluetooth-daemon/commit/50e94329792a4be23d118d3c2289c3ffeb3ff9fa)
-  - <sub>Files: <code>meson.build</code></sub>
-  - <sub>Keywords: <code>dependency</code></sub>
-- [ ] [<code>Metainfo: add 8.0.0 (#55)</code>](https://github.com/elementary/bluetooth-daemon/commit/b4f676ff428707ee831d29ea2a32d8ea90b013dd)
-- [ ] [<code>Release 8.0.0 (#56)</code>](https://github.com/elementary/bluetooth-daemon/commit/b08a820e9b0cb44492da6e8a876ea922f295898c)
-  - <sub>Tags: <code>8.0.0</code></sub>
-  - <sub>Files: <code>meson.build</code></sub>
 
 #### [pantheon.elementary-capnet-assist](https://github.com/elementary/capnet-assist): [9.0.0 → HEAD](https://github.com/elementary/capnet-assist/compare/9.0.0...HEAD)
 
 - [ ] [<code>Set window title</code>](https://github.com/elementary/capnet-assist/commit/52b312f7dd8ba475d3462daa8b4f140a5555957b)
 
-#### [pantheon.elementary-notifications](https://github.com/elementary/notifications): [refs/tags/8.1.2 → HEAD](https://github.com/elementary/notifications/compare/refs/tags/8.1.2...HEAD)
+#### [pantheon.elementary-notifications](https://github.com/elementary/notifications): [refs/tags/9.0.0 → HEAD](https://github.com/elementary/notifications/compare/refs/tags/9.0.0...HEAD)
 
-- [ ] [<code>Demo/Application: rely on Granite.StyleManager (#287)</code>](https://github.com/elementary/notifications/commit/48f20edff6da82ff6c30efa71ba6ba1a218201ba)
-- [ ] [<code>ISSUE_TEMPLATE: Sync with .github repository (#288)</code>](https://github.com/elementary/notifications/commit/07e1b6cc6c12df1871e912f9b1945511abef815b)
-- [ ] [<code>Bump actions/checkout from 6 to 7</code>](https://github.com/elementary/notifications/commit/506fefb276165b211c29b1a67229c546525767c7)
-- [ ] [<code>Resource: add 48px symbolic icons (#293)</code>](https://github.com/elementary/notifications/commit/7c44a3672fb1e7d1fef9ee41d83099e2de86fec7)
-- [ ] [<code>Icons: redesign</code>](https://github.com/elementary/notifications/commit/baaa5ec474d7eef3784964d207771965a9fcc835)
-- [ ] [<code>add 48</code>](https://github.com/elementary/notifications/commit/eb053af2fb70aadfd2c21e5b668baa7fa3ec6884)
-  - <sub>Files: <code>meson.build</code></sub>
-  - <sub>Keywords: <code>exec</code></sub>
-- [ ] [<code>Styles: use OSD for close button (#301)</code>](https://github.com/elementary/notifications/commit/2e0a5dcd9c643946eda2262c6bc18045510cc63c)
-- [ ] [<code>CSS: modernize for Gtk 4.20+ (#299)</code>](https://github.com/elementary/notifications/commit/5130c1949c248aa1f628f7cf9aacbd4744fd8f77)
-  - <sub>Files: <code>meson.build</code></sub>
-  - <sub>Keywords: <code>dependency</code></sub>
-- [ ] [<code>Bubble: don't rely on system text styles (#302)</code>](https://github.com/elementary/notifications/commit/24227432bebe4fc7b28772904dd28e132cb62ce5)
-- [ ] [<code>Drop X11 support (#297)</code>](https://github.com/elementary/notifications/commit/2d441aaedd2e7b1b29fbc4ebd7c68bfea80d040e)
-  - <sub>Files: <code>meson.build</code></sub>
-  - <sub>Keywords: <code>dependency</code></sub>
-- [ ] [<code>Bubble: Use Granite.Box for action area (#300)</code>](https://github.com/elementary/notifications/commit/9577e3a225c7dbb7053c6c608beda92bf66fa255)
-- [ ] [<code>Confirmation: Use Granite.Symbol (#304)</code>](https://github.com/elementary/notifications/commit/55ca0cef82f3054fdc29eaa72aea331d9295561c)
-  - <sub>Files: <code>meson.build</code></sub>
-  - <sub>Keywords: <code>bin</code></sub>
-- [ ] [<code>Metainfo: add 9.0.0 (#305)</code>](https://github.com/elementary/notifications/commit/dbd3584d130b6d30697593b75554e2e1b8b0e1de)
-- [ ] [<code>Release 9.0.0 (#306)</code>](https://github.com/elementary/notifications/commit/a3558e28f19194c1d90f1efb87c782a19abb91fd)
-  - <sub>Tags: <code>9.0.0</code></sub>
-  - <sub>Files: <code>meson.build</code></sub>
 
 #### [pantheon.elementary-settings-daemon](https://github.com/elementary/settings-daemon): [refs/tags/8.5.0 → HEAD](https://github.com/elementary/settings-daemon/compare/refs/tags/8.5.0...HEAD)
 
