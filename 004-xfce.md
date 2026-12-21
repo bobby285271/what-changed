@@ -119,6 +119,9 @@
 - [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/garcon/commit/a46afb8b388e449bd68e2de40cd76665a56e8865)
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
+- [ ] [<code>tests: Use the repository's menu file by default</code>](https://github.com/xfce-mirror/garcon/commit/f7a17b69bf2e5abe6e6c04263b0a394f70c39c01)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>bin</code></sub>
 
 #### [libxfce4ui](https://github.com/xfce-mirror/libxfce4ui): [libxfce4ui-4.20.0 → HEAD](https://github.com/xfce-mirror/libxfce4ui/compare/libxfce4ui-4.20.0...HEAD)
 
@@ -1399,6 +1402,8 @@
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
 - [ ] [<code>Fix name of uca thunarx-menu-item (#1934)</code>](https://github.com/xfce-mirror/thunar/commit/375762314bc8ea60aebd24ee712459570fc54262)
+- [ ] [<code>Re-allow character '/' for UCA submenus (#1935)</code>](https://github.com/xfce-mirror/thunar/commit/28f50b43b881c00bc0d010aaed595b129f9b3d88)
+- [ ] [<code>Support file transfer portal targets when dragging files (#1937)</code>](https://github.com/xfce-mirror/thunar/commit/d1a167db9420ac0f5c1c15f81e1942a415a6dd26)
 
 #### [thunar-volman](https://github.com/xfce-mirror/thunar-volman): [thunar-volman-4.20.0 → HEAD](https://github.com/xfce-mirror/thunar-volman/compare/thunar-volman-4.20.0...HEAD)
 
@@ -2085,6 +2090,8 @@
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
 - [ ] [<code>autohide: Fix possible division by zero during animation</code>](https://github.com/xfce-mirror/xfce4-panel/commit/0c743f9ec31acd46b4bddd053f5db1701b6ab9ea)
+- [ ] [<code>autohide: Fix panel not autohiding at startup</code>](https://github.com/xfce-mirror/xfce4-panel/commit/ffa7a34d78f5b2c0692aa466750f8a76709cfd35)
+- [ ] [<code>wayland: Ensure autohide window is shown when hiding the panel</code>](https://github.com/xfce-mirror/xfce4-panel/commit/0ba00f7c3d7e0a030bb1e31a8e40e4eee002d8d8)
 
 #### [xfce4-power-manager](https://github.com/xfce-mirror/xfce4-power-manager): [xfce4-power-manager-4.20.0 → HEAD](https://github.com/xfce-mirror/xfce4-power-manager/compare/xfce4-power-manager-4.20.0...HEAD)
 
