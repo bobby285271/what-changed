@@ -1793,6 +1793,8 @@
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>Upload potfile to transifex if UPLOAD_POTFILE is set</code>](https://github.com/xfce-mirror/xfce4-dev-tools/commit/0807e9d8a8d852e97c339b6fa8658b39e7cbe312)
   - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Find GNU sed & make as such also on GNU/Hurd</code>](https://github.com/xfce-mirror/xfce4-dev-tools/commit/c3edb8b28487b94ab3734a94577c39155c5656e4)
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [xfce4-panel](https://github.com/xfce-mirror/xfce4-panel): [xfce4-panel-4.20.0 → HEAD](https://github.com/xfce-mirror/xfce4-panel/compare/xfce4-panel-4.20.0...HEAD)
 
@@ -2260,6 +2262,7 @@
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>Make power and brightness keys work on Wayland</code>](https://github.com/xfce-mirror/xfce4-power-manager/commit/8460f1d4aa88f89cd3acf17103a52bbd9e1632bc)
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/xfce4-power-manager/commit/73b15bee810a714feff54166701fbdcb02508877)
 
 #### [xfce4-session](https://github.com/xfce-mirror/xfce4-session): [xfce4-session-4.20.0 → HEAD](https://github.com/xfce-mirror/xfce4-session/compare/xfce4-session-4.20.0...HEAD)
 
@@ -2891,6 +2894,8 @@
 - [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/xfconf/commit/f1ae5966b19b2112700d346b67dbce520afdb784)
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
+- [ ] [<code>Rely on path-allocating realpath()</code>](https://github.com/xfce-mirror/xfconf/commit/454f48f59eccfcc7e7691bcc7668137c011dd949)
+- [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/xfconf/commit/363eabbcac924c8132e002eeb5ec095062af0894)
 
 #### [xfdesktop](https://github.com/xfce-mirror/xfdesktop): [xfdesktop-4.20.0 → HEAD](https://github.com/xfce-mirror/xfdesktop/compare/xfdesktop-4.20.0...HEAD)
 
