@@ -68,6 +68,9 @@
 
 - [ ] [<code>window: Don't unstick a window when a transient changes workspace</code>](https://github.com/linuxmint/muffin/commit/b97f3732c3fd35646c79e1520b310f0759b93526)
 - [ ] [<code>x11: Restore monitor size check (#932)</code>](https://github.com/linuxmint/muffin/commit/0941abcaf6e44fa7418608fce6cdfa0cdc529528)
+- [ ] [<code>meta-wayland-input-popup-surface.c: Reposition popup on every commit</code>](https://github.com/linuxmint/muffin/commit/2df58d4febfc6d12498d2698030c5c67abb063a2)
+- [ ] [<code>meta-monitor-manager-xrandr.c: Don't miss hotplugs during a config change</code>](https://github.com/linuxmint/muffin/commit/9a2e40803cd55c3190af0a6ead632fa8859caf6d)
+- [ ] [<code>meta-window-wayland.c: Clear the surface pointer on unmanage</code>](https://github.com/linuxmint/muffin/commit/625dc8337336a017e4339dcf160c33d2cd3bbb0e)
   - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
 #### [nemo](https://github.com/linuxmint/nemo): [6.8.7 → HEAD](https://github.com/linuxmint/nemo/compare/6.8.7...HEAD)
