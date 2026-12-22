@@ -537,6 +537,9 @@
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>command</code></sub>
 - [ ] [<code>Updating release notes.</code>](https://github.com/phase1geo/minder/commit/e1db6b1d8bdc17e22dbb22975408ce82d4fe0cff)
+- [ ] [<code>Add Traditional Chinese (Taiwan) support to Minder</code>](https://github.com/phase1geo/minder/commit/d74132183350f7653b4cf94010eccb9af593a8ad)
+- [ ] [<code>Merge pull request #773 from PeterDaveHello/zh_TW</code>](https://github.com/phase1geo/minder/commit/b573eed67c03bd60cc5149c81d9fc62814f18c30)
+- [ ] [<code>Fixing issues with using layout name in both labels and .minder files</code>](https://github.com/phase1geo/minder/commit/983ae03aad5c9155c4ec9a2fb4421dd3a48b6d54)
 
 #### [pantheon-tweaks](https://github.com/pantheon-tweaks/pantheon-tweaks): [2.6.0 → HEAD](https://github.com/pantheon-tweaks/pantheon-tweaks/compare/2.6.0...HEAD)
 
@@ -703,6 +706,11 @@
 - [ ] [<code>Allow custom colors for projects, labels and sections (#2989)</code>](https://github.com/alainm23/planify/commit/38e4c3557a2de0e4f732b10b48aad2103ac8440c)
   - <sub>Keywords: <code>bin</code></sub>
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/3f54b8961aa97f8bfc8b59df50806ecce921d1f0)
+- [ ] [<code>Redesign the change history as a timeline (#2990)</code>](https://github.com/alainm23/planify/commit/37de68746f0aa7d809c8ef1ab658ac3b42e54699)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>bin</code> <code>exec</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/3ef88c536fab982c6bf714485bfccac639c7b13a)
+- [ ] [<code>fix(caldav): compare absolute reminder trigger instants in UTC (#2991)</code>](https://github.com/alainm23/planify/commit/cdbcef881fc0bd82bafe63d41f35d1b205ecd64f)
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.4 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.4...HEAD)
 
