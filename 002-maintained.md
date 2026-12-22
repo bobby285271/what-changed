@@ -692,6 +692,17 @@
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/cca4db3d10c3147e06d42a6f3e27b8f00f6a2efe)
 - [ ] [<code>Fix project notes not being saved for local projects (#2984)</code>](https://github.com/alainm23/planify/commit/851cde2ec11ae367d66c703659773842e055d4a9)
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/55480336d017c0364b4edcb91c7de2c1d1467d12)
+- [ ] [<code>Choose a section when moving tasks (#2985)</code>](https://github.com/alainm23/planify/commit/2b91e45ba17902e344d4e1c1e796fd30a498336f)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/25f2b4f9a7762037554f6a5d1ebc476be8cedccb)
+- [ ] [<code>Add GitHub Sponsors (#2986)</code>](https://github.com/alainm23/planify/commit/9ebeee1b7f10f4ef358871512347a38a9d982bd7)
+- [ ] [<code>Keep selected subtasks with their parent when moving (#2987)</code>](https://github.com/alainm23/planify/commit/85e11d7d00549e9c890108ae58bc732101cb9b16)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/806eee19d8ca109ba201688d88cebe1c1a630754)
+- [ ] [<code>Improve the contrast of label text on tasks (#2988)</code>](https://github.com/alainm23/planify/commit/01c6a4a28cb98192f026fb7bddce0d546942deec)
+- [ ] [<code>Allow custom colors for projects, labels and sections (#2989)</code>](https://github.com/alainm23/planify/commit/38e4c3557a2de0e4f732b10b48aad2103ac8440c)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/3f54b8961aa97f8bfc8b59df50806ecce921d1f0)
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.4 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.4...HEAD)
 
