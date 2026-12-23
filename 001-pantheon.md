@@ -16,6 +16,9 @@
 - [ ] [<code>Fix duplicate events in agenda view (#979)</code>](https://github.com/elementary/calendar/commit/9c9136ead315e61715fdbe44fd8de24ff538cda9)
   - <sub>Keywords: <code>bin</code></sub>
 - [ ] [<code>CalendarView: handle all popover actions (#990)</code>](https://github.com/elementary/calendar/commit/1c3c2ad68ba2d1bb20e99f3c7bc1b89d9d28d9b9)
+- [ ] [<code>Fix reminder duration parsing (#974)</code>](https://github.com/elementary/calendar/commit/05817d35da8afde371cca698aa3cee1540d03d6a)
+- [ ] [<code>Fix saving recurring events (#976)</code>](https://github.com/elementary/calendar/commit/271328bad954b22fb1cb1095c4ef568e654638f0)
+  - <sub>Keywords: <code>bin</code></sub>
 
 #### [pantheon.elementary-camera](https://github.com/elementary/camera): [9.0.0 → HEAD](https://github.com/elementary/camera/compare/9.0.0...HEAD)
 
