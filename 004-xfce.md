@@ -122,6 +122,7 @@
 - [ ] [<code>tests: Use the repository's menu file by default</code>](https://github.com/xfce-mirror/garcon/commit/f7a17b69bf2e5abe6e6c04263b0a394f70c39c01)
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Rename po/POTFILES.in to po/POTFILES</code>](https://github.com/xfce-mirror/garcon/commit/30c3b686800585ae615480b6f57a3a4e92caa1a2)
 
 #### [libxfce4ui](https://github.com/xfce-mirror/libxfce4ui): [libxfce4ui-4.20.0 → HEAD](https://github.com/xfce-mirror/libxfce4ui/compare/libxfce4ui-4.20.0...HEAD)
 
@@ -1404,6 +1405,10 @@
 - [ ] [<code>Fix name of uca thunarx-menu-item (#1934)</code>](https://github.com/xfce-mirror/thunar/commit/375762314bc8ea60aebd24ee712459570fc54262)
 - [ ] [<code>Re-allow character '/' for UCA submenus (#1935)</code>](https://github.com/xfce-mirror/thunar/commit/28f50b43b881c00bc0d010aaed595b129f9b3d88)
 - [ ] [<code>Support file transfer portal targets when dragging files (#1937)</code>](https://github.com/xfce-mirror/thunar/commit/d1a167db9420ac0f5c1c15f81e1942a415a6dd26)
+- [ ] [<code>Rename po/POTFILES.in to po/POTFILES</code>](https://github.com/xfce-mirror/thunar/commit/82ed75183f85a7947d73d3b767c4923ecceaef56)
+- [ ] [<code>build: Try gexiv2-0.16 before gexiv2</code>](https://github.com/xfce-mirror/thunar/commit/9f4da97eac1b3d976019096459e5e6920ccd5d33)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>dependency</code></sub>
 
 #### [thunar-volman](https://github.com/xfce-mirror/thunar-volman): [thunar-volman-4.20.0 → HEAD](https://github.com/xfce-mirror/thunar-volman/compare/thunar-volman-4.20.0...HEAD)
 
@@ -1447,6 +1452,7 @@
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/thunar-volman/commit/1caa4c8268ddc72b170075fd680ffef251b7b424)
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Rename po/POTFILES.in to po/POTFILES</code>](https://github.com/xfce-mirror/thunar-volman/commit/1c3700e49b752960ad84b2b49cd76a23e38f7c55)
 
 #### [tumbler](https://github.com/xfce-mirror/tumbler): [tumbler-4.20.0 → HEAD](https://github.com/xfce-mirror/tumbler/compare/tumbler-4.20.0...HEAD)
 
@@ -1632,6 +1638,7 @@
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/xfce4-appfinder/commit/b52b9e442824a538f79009ba7d883591dab71f6a)
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Rename po/POTFILES.in to po/POTFILES</code>](https://github.com/xfce-mirror/xfce4-appfinder/commit/6e8b7a8451698aa65ebc9fb537e52e0583c104ef)
 
 #### [xfce4-dev-tools](https://github.com/xfce-mirror/xfce4-dev-tools): [xfce4-dev-tools-4.20.0 → HEAD](https://github.com/xfce-mirror/xfce4-dev-tools/compare/xfce4-dev-tools-4.20.0...HEAD)
 
@@ -2094,6 +2101,9 @@
 - [ ] [<code>autohide: Fix possible division by zero during animation</code>](https://github.com/xfce-mirror/xfce4-panel/commit/0c743f9ec31acd46b4bddd053f5db1701b6ab9ea)
 - [ ] [<code>autohide: Fix panel not autohiding at startup</code>](https://github.com/xfce-mirror/xfce4-panel/commit/ffa7a34d78f5b2c0692aa466750f8a76709cfd35)
 - [ ] [<code>wayland: Ensure autohide window is shown when hiding the panel</code>](https://github.com/xfce-mirror/xfce4-panel/commit/0ba00f7c3d7e0a030bb1e31a8e40e4eee002d8d8)
+- [ ] [<code>autohide: Do not prevent panel from hiding on X11 because of wayland hack</code>](https://github.com/xfce-mirror/xfce4-panel/commit/5b5d9188ebc5095b2ee7e7f72400539d162f44c4)
+- [ ] [<code>wayland: Work around lack of allocation after gtk_widget_queue_resize()</code>](https://github.com/xfce-mirror/xfce4-panel/commit/4cc97656e3ca59080b8caebe154e0d640d9cc5cf)
+- [ ] [<code>wayland: Show/hide autohide window on screen layout change</code>](https://github.com/xfce-mirror/xfce4-panel/commit/6fdff037ada1d1989abdf32b521ee8ce66d2082d)
 
 #### [xfce4-power-manager](https://github.com/xfce-mirror/xfce4-power-manager): [xfce4-power-manager-4.20.0 → HEAD](https://github.com/xfce-mirror/xfce4-power-manager/compare/xfce4-power-manager-4.20.0...HEAD)
 
@@ -2896,6 +2906,7 @@
   - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
 - [ ] [<code>Rely on path-allocating realpath()</code>](https://github.com/xfce-mirror/xfconf/commit/454f48f59eccfcc7e7691bcc7668137c011dd949)
 - [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/xfconf/commit/363eabbcac924c8132e002eeb5ec095062af0894)
+- [ ] [<code>Rename po/POTFILES.in to po/POTFILES</code>](https://github.com/xfce-mirror/xfconf/commit/d436f57949497ce5707d4a88d1cfee632a439bbb)
 
 #### [xfdesktop](https://github.com/xfce-mirror/xfdesktop): [xfdesktop-4.20.0 → HEAD](https://github.com/xfce-mirror/xfdesktop/compare/xfdesktop-4.20.0...HEAD)
 
@@ -3135,3 +3146,4 @@
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/xfwm4/commit/79f10b065d46dc113d8387987e7fdb3d0aacf6e0)
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Rename po/POTFILES.in to po/POTFILES</code>](https://github.com/xfce-mirror/xfwm4/commit/24e2847ffa78172ee86d0a379e2229c053a1ed38)
