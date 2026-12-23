@@ -71,6 +71,7 @@
 - [ ] [<code>meta-wayland-input-popup-surface.c: Reposition popup on every commit</code>](https://github.com/linuxmint/muffin/commit/2df58d4febfc6d12498d2698030c5c67abb063a2)
 - [ ] [<code>meta-monitor-manager-xrandr.c: Don't miss hotplugs during a config change</code>](https://github.com/linuxmint/muffin/commit/9a2e40803cd55c3190af0a6ead632fa8859caf6d)
 - [ ] [<code>meta-window-wayland.c: Clear the surface pointer on unmanage</code>](https://github.com/linuxmint/muffin/commit/625dc8337336a017e4339dcf160c33d2cd3bbb0e)
+- [ ] [<code>debian/control: Depend on xwayland</code>](https://github.com/linuxmint/muffin/commit/47adc78b1c0a9ba12e958af6df85ff9a34f13719)
   - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
 #### [nemo](https://github.com/linuxmint/nemo): [6.8.7 → HEAD](https://github.com/linuxmint/nemo/compare/6.8.7...HEAD)
