@@ -711,6 +711,21 @@
   - <sub>Keywords: <code>bin</code> <code>exec</code></sub>
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/3ef88c536fab982c6bf714485bfccac639c7b13a)
 - [ ] [<code>fix(caldav): compare absolute reminder trigger instants in UTC (#2991)</code>](https://github.com/alainm23/planify/commit/cdbcef881fc0bd82bafe63d41f35d1b205ecd64f)
+- [ ] [<code>Translations update from Hosted Weblate (#2942)</code>](https://github.com/alainm23/planify/commit/1739265483722d0209d209db106762eef187765b)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>Translations update from Hosted Weblate (#2960)</code>](https://github.com/alainm23/planify/commit/fd09479dc4f87d6bf4be7decce400a250d2193d6)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/b57c67bf339a75748618d12e7d84036cd8cdb5d6)
+- [ ] [<code>Fix a crash when a task updates while its description closes (#2998)</code>](https://github.com/alainm23/planify/commit/645c1792d9ceefc2086385c3853695c9403f27bd)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/252e2f16eefce775a139ec4244072f34fa92c233)
+- [ ] [<code>CI: run all test suites on Fedora (#2999)</code>](https://github.com/alainm23/planify/commit/15da0409dec75f1e27a02745a01486f404d2e0b5)
+  - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
+- [ ] [<code>CI: run tests and lint on pull requests only (#3001)</code>](https://github.com/alainm23/planify/commit/27947a7fa0fbcdfc1261384a31a6835a94e584da)
+- [ ] [<code>Fix the selection circle not toggling on board cards (#3002)</code>](https://github.com/alainm23/planify/commit/47f0cec517aa422dae6058d9059e594eac83218f)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/5d7cf09585d6281c244b4b5941725607c8a437dd)
+- [ ] [<code>Release 4.22.0 (#3003)</code>](https://github.com/alainm23/planify/commit/41a3ca198fed79c7ceab6e3c3c21a3c943c27baf)
+  - <sub>Tags: <code>v4.22.0</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.4 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.4...HEAD)
 
