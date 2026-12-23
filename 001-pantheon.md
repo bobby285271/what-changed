@@ -71,6 +71,9 @@
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>Adjust to new gala dbus names (#631)</code>](https://github.com/elementary/dock/commit/8ec68933021c114c141c3241d2eea7cf9e079e12)
 - [ ] [<code>Metainfo: add 9.1.0 (#632)</code>](https://github.com/elementary/dock/commit/a035a7296f044b396c41447f843d5ac6b4da1113)
+- [ ] [<code>Release 9.1.0 (#633)</code>](https://github.com/elementary/dock/commit/787cf7edc05c1d0935b27a58953110e15cd400c5)
+  - <sub>Tags: <code>9.1.0</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [pantheon.elementary-feedback](https://github.com/elementary/feedback): [refs/tags/8.1.1 → HEAD](https://github.com/elementary/feedback/compare/refs/tags/8.1.1...HEAD)
 
@@ -333,6 +336,9 @@
 - [ ] [<code>Update release.yml</code>](https://github.com/elementary/settings-keyboard/commit/151314c9abce7eefebd2e0e799d239e0b7051e89)
 - [ ] [<code>Adjust to new gala dbus name (#583)</code>](https://github.com/elementary/settings-keyboard/commit/284178776b8c83fac2ef9606f78ef6242cb15f1e)
 - [ ] [<code>Metainfo: add 9.1.0 (#584)</code>](https://github.com/elementary/settings-keyboard/commit/762ebe7765d1cdf761ec000119fbb22799bb4826)
+- [ ] [<code>Release 9.1.0 (#585)</code>](https://github.com/elementary/settings-keyboard/commit/76cb85532d380038ebe10996b8fd54610c68f9a7)
+  - <sub>Tags: <code>9.1.0</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [pantheon.switchboard-plug-mouse-touchpad](https://github.com/elementary/settings-mouse-touchpad): [refs/tags/8.1.0 → HEAD](https://github.com/elementary/settings-mouse-touchpad/compare/refs/tags/8.1.0...HEAD)
 
@@ -863,6 +869,8 @@
 - [ ] [<code>Add support for Mutter 51 (#742)</code>](https://github.com/elementary/wingpanel/commit/16a8e884aaae53551ddd40094756f93c1dd00c98)
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>command</code> <code>dependency</code></sub>
+- [ ] [<code>Restore package version, only so version should be 0 (#761)</code>](https://github.com/elementary/wingpanel/commit/c13729dac9bccfefcca4738b5e3a54da58a3506b)
+  - <sub>Files: <code>meson.build</code></sub>
 ## desktop/wingpanel-indicators
 
 #### [pantheon.wingpanel-applications-menu](https://github.com/elementary/applications-menu): [refs/tags/8.0.4 → HEAD](https://github.com/elementary/applications-menu/compare/refs/tags/8.0.4...HEAD)
