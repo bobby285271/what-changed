@@ -431,6 +431,7 @@
 - [ ] [<code>Put XfceShortcutsPortal behind a XfceShortcutsManager facade</code>](https://github.com/xfce-mirror/libxfce4ui/commit/31950b110adacc4b4b1c899686b7022f9508a45e)
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>New API for XfceShortcutsManager, plus improvements to the portal impl</code>](https://github.com/xfce-mirror/libxfce4ui/commit/1fed8a708d7f11474b9fbd60c43e16a36feef39a)
 
 #### [libxfce4util](https://github.com/xfce-mirror/libxfce4util): [libxfce4util-4.20.0 → HEAD](https://github.com/xfce-mirror/libxfce4util/compare/libxfce4util-4.20.0...HEAD)
 
@@ -3094,6 +3095,8 @@
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>do not copy items out of the trash, move them instead</code>](https://github.com/xfce-mirror/xfdesktop/commit/9c7ae04a7293dd24b7b2b7dd8b6444cbbe03e161)
 - [ ] [<code>Keep the icon alignment for files renamed from a hidden name</code>](https://github.com/xfce-mirror/xfdesktop/commit/b91a8aae1c27668609025ac5202b699ea3fee1ed)
+- [ ] [<code>Timestamps are signed, not unsigned</code>](https://github.com/xfce-mirror/xfdesktop/commit/4d1110020056693aae1748f6418631d753dfece2)
+- [ ] [<code>Avoid losing icon position during temp-file-based atomic save</code>](https://github.com/xfce-mirror/xfdesktop/commit/daa8e27c78654bb9751cfe2cbdf52a33b08a18e4)
 
 #### [xfwm4](https://github.com/xfce-mirror/xfwm4): [xfwm4-4.20.0 → HEAD](https://github.com/xfce-mirror/xfwm4/compare/xfwm4-4.20.0...HEAD)
 
