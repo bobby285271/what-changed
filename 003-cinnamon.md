@@ -106,13 +106,8 @@
 - [ ] [<code>xapp-status-icon.c: Cancel pending async calls on dispose</code>](https://github.com/linuxmint/xapp/commit/d5324577bf84c32b47f932df48e3c1449b5f68e2)
   - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
-#### [xreader](https://github.com/linuxmint/xreader): [4.8.0 → HEAD](https://github.com/linuxmint/xreader/compare/4.8.0...HEAD)
+#### [xreader](https://github.com/linuxmint/xreader): [4.8.1 → HEAD](https://github.com/linuxmint/xreader/compare/4.8.1...HEAD)
 
-- [ ] [<code>ev-print-operation.c: Reject page ranges outside the document (#734)</code>](https://github.com/linuxmint/xreader/commit/8f8fbcbae45ea1fe54e307b2f719ec5362723615)
-- [ ] [<code>dvi: Fix heap overflow when loading PK fonts</code>](https://github.com/linuxmint/xreader/commit/33feae14d5c3e817d8b3ab87e4effc86dd98e851)
-- [ ] [<code>4.8.1</code>](https://github.com/linuxmint/xreader/commit/e45493f810f71229fe672b8ca30a96efb5eb0ef3)
-  - <sub>Tags: <code>4.8.1</code> <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
-  - <sub>Files: <code>meson.build</code></sub>
 
 #### [xviewer](https://github.com/linuxmint/xviewer): [3.4.21 → HEAD](https://github.com/linuxmint/xviewer/compare/3.4.21...HEAD)
 
