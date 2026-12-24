@@ -726,6 +726,18 @@
 - [ ] [<code>Release 4.22.0 (#3003)</code>](https://github.com/alainm23/planify/commit/41a3ca198fed79c7ceab6e3c3c21a3c943c27baf)
   - <sub>Tags: <code>v4.22.0</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Keep the window minimum width with large text (#3006)</code>](https://github.com/alainm23/planify/commit/2fe6a6438ffadfd4ee2781fcf3c6dce421d745a3)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/6946a555d8192616e7a88d08643337ebdbff1404)
+- [ ] [<code>Store: avoid registering persisted reminders twice (#2993)</code>](https://github.com/alainm23/planify/commit/92ef90d1ad5b207ebb88a8e234d2b053c041cb4f)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/4736321c171c50bdf9d2398cebd5cbe6601991ff)
+- [ ] [<code>CalDAV: respect a date-only selection on an imported standalone deadline (#2994)</code>](https://github.com/alainm23/planify/commit/8104e288f210d7618e8e30a08eacc6b72a5d6a55)
+  - <sub>Keywords: <code>bin</code> <code>subprocess</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/a7680b0ec6a7a083e824c0bfa1e351f3b1ed66e8)
+- [ ] [<code>Fix Todoist sync: duplicated tasks, folded sections, nameless projects (#3004)</code>](https://github.com/alainm23/planify/commit/37a6fe42cc385a30ba6c2119f05ab060c51fe6cb)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/95adeae522c299ed4c0e1b2a10fd2a7731de7679)
+- [ ] [<code>perf: speed up sorting tasks by name (#3005)</code>](https://github.com/alainm23/planify/commit/bb9f600d7d662451c0a25252eb0bffb7087d4840)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/2c0f21d56d01514fb499166ff9f336eafb2f083b)
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.4 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.4...HEAD)
 
