@@ -227,6 +227,8 @@
 - [ ] [<code>Fix issues with the height measure (#588)</code>](https://github.com/elementary/monitor/commit/f06d1770fe4dbda67d5ed8dde7ab60a526c6d5ec)
 - [ ] [<code>Update release.yml</code>](https://github.com/elementary/monitor/commit/38851d4f374e54aaab58afadc447c5565f16ce49)
 - [ ] [<code>Metainfo: add 9.0.0 (#590)</code>](https://github.com/elementary/monitor/commit/90a5274e92825da836fd92d2c380b8b04852a189)
+- [ ] [<code>Add support for NVIDIA GPUs in System > Graphics under Wayland (#589)</code>](https://github.com/elementary/monitor/commit/2e05fe4bbaf3ff1cc6500cae140b4876ba28b311)
+  - <sub>Files: <code>meson.build</code> <code>meson_options.txt</code></sub>
 
 #### [pantheon.elementary-music](https://github.com/elementary/music): [9.0.0 → HEAD](https://github.com/elementary/music/compare/9.0.0...HEAD)
 
