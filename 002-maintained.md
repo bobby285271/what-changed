@@ -741,6 +741,9 @@
 - [ ] [<code>fix overflow in preferences (Fixes #3008) (#3009)</code>](https://github.com/alainm23/planify/commit/6c691f62d34d504d75a42bd5f24201b953c354fe)
 - [ ] [<code>Translations update from Hosted Weblate (#2997)</code>](https://github.com/alainm23/planify/commit/d9a02e5e2aee049d2b4cf07475eb306fd1c05fc4)
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/3deaefc4e2bf3675c2a817b9416f499499a2644f)
+- [ ] [<code>Release 4.22.1 (#3011)</code>](https://github.com/alainm23/planify/commit/b65cdf8057333cd71832dcb742504b06759f399f)
+  - <sub>Tags: <code>v4.22.1</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.4 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.4...HEAD)
 
