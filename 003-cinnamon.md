@@ -13,8 +13,9 @@
   - <sub>Keywords: <code>usr</code></sub>
 - [ ] [<code>backgrounds: Don't drop slideshow rotations when connectors are renamed</code>](https://github.com/linuxmint/cinnamon/commit/fea4cc29dd283efbb124e4dd4b5b68c3d3b6fb3b)
 - [ ] [<code>cs_default.py: Don't 'apply' existing values when loading the view</code>](https://github.com/linuxmint/cinnamon/commit/9da20f268f4b72c822e7bbaf2317d065443d0bd6)
-  - <sub>Tags: <code>master.lmde7</code> <code>master.mint27</code></sub>
   - <sub>Keywords: <code>usr</code></sub>
+- [ ] [<code>placesManager.js: Pass a callback when ejecting or unmounting</code>](https://github.com/linuxmint/cinnamon/commit/8e123101a08df2dffbc07ecc3503d09f8836f46f)
+  - <sub>Tags: <code>master.lmde7</code> <code>master.mint27</code></sub>
 
 #### [cinnamon-control-center](https://github.com/linuxmint/cinnamon-control-center): [refs/tags/6.8.1 → HEAD](https://github.com/linuxmint/cinnamon-control-center/compare/refs/tags/6.8.1...HEAD)
 
@@ -75,6 +76,8 @@
 - [ ] [<code>meta-monitor-manager-xrandr.c: Don't miss hotplugs during a config change</code>](https://github.com/linuxmint/muffin/commit/9a2e40803cd55c3190af0a6ead632fa8859caf6d)
 - [ ] [<code>meta-window-wayland.c: Clear the surface pointer on unmanage</code>](https://github.com/linuxmint/muffin/commit/625dc8337336a017e4339dcf160c33d2cd3bbb0e)
 - [ ] [<code>debian/control: Depend on xwayland</code>](https://github.com/linuxmint/muffin/commit/47adc78b1c0a9ba12e958af6df85ff9a34f13719)
+- [ ] [<code>meta-wayland-layer-shell.c: Use the namespace as the window class</code>](https://github.com/linuxmint/muffin/commit/287b895a1a5a4f0efe10d7f405d682d430f45947)
+- [ ] [<code>meta-wayland-layer-shell.c: Focus on-demand surfaces when they map</code>](https://github.com/linuxmint/muffin/commit/686342799ae0a04491a5e50092e2bd47684c4bdf)
   - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
 #### [nemo](https://github.com/linuxmint/nemo): [6.8.7 → HEAD](https://github.com/linuxmint/nemo/compare/6.8.7...HEAD)
