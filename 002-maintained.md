@@ -738,6 +738,9 @@
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/95adeae522c299ed4c0e1b2a10fd2a7731de7679)
 - [ ] [<code>perf: speed up sorting tasks by name (#3005)</code>](https://github.com/alainm23/planify/commit/bb9f600d7d662451c0a25252eb0bffb7087d4840)
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/2c0f21d56d01514fb499166ff9f336eafb2f083b)
+- [ ] [<code>fix overflow in preferences (Fixes #3008) (#3009)</code>](https://github.com/alainm23/planify/commit/6c691f62d34d504d75a42bd5f24201b953c354fe)
+- [ ] [<code>Translations update from Hosted Weblate (#2997)</code>](https://github.com/alainm23/planify/commit/d9a02e5e2aee049d2b4cf07475eb306fd1c05fc4)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/3deaefc4e2bf3675c2a817b9416f499499a2644f)
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.4 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.4...HEAD)
 
