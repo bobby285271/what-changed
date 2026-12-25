@@ -432,6 +432,10 @@
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>dependency</code></sub>
 - [ ] [<code>New API for XfceShortcutsManager, plus improvements to the portal impl</code>](https://github.com/xfce-mirror/libxfce4ui/commit/1fed8a708d7f11474b9fbd60c43e16a36feef39a)
+- [ ] [<code>docs: Fix warnings</code>](https://github.com/xfce-mirror/libxfce4ui/commit/d19116cc4392468ea57412768ee76d6ac4f17e3a)
+- [ ] [<code>gobject-linter: Fix use_g_set_str</code>](https://github.com/xfce-mirror/libxfce4ui/commit/c220412dd756e2d0756ef518fff56cd1541a5fba)
+- [ ] [<code>gobject-linter: Fix use_clear_functions</code>](https://github.com/xfce-mirror/libxfce4ui/commit/a645c89f54f0de6a19ef30ff53ad8fc90bc2b789)
+- [ ] [<code>gobject-linter: Fix use_g_steal_pointer</code>](https://github.com/xfce-mirror/libxfce4ui/commit/d4ff343fabb003876919e2afdb9ba57cef53a8fd)
 
 #### [libxfce4util](https://github.com/xfce-mirror/libxfce4util): [libxfce4util-4.20.0 → HEAD](https://github.com/xfce-mirror/libxfce4util/compare/libxfce4util-4.20.0...HEAD)
 
@@ -2274,6 +2278,7 @@
 - [ ] [<code>Make power and brightness keys work on Wayland</code>](https://github.com/xfce-mirror/xfce4-power-manager/commit/8460f1d4aa88f89cd3acf17103a52bbd9e1632bc)
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/xfce4-power-manager/commit/73b15bee810a714feff54166701fbdcb02508877)
+- [ ] [<code>Fix smooth scroll on the panel button and the menu sliders</code>](https://github.com/xfce-mirror/xfce4-power-manager/commit/2294f6776f9e22b84b29ca9ec0756d632ddbe2d8)
 
 #### [xfce4-session](https://github.com/xfce-mirror/xfce4-session): [xfce4-session-4.20.0 → HEAD](https://github.com/xfce-mirror/xfce4-session/compare/xfce4-session-4.20.0...HEAD)
 
@@ -2773,6 +2778,9 @@
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>command</code></sub>
 - [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/xfce4-settings/commit/9275ad84fce582da4248975ba2c78b00c824545f)
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>xfsettingsd: pointers: Restore settings when a device is enabled</code>](https://github.com/xfce-mirror/xfce4-settings/commit/b1683792fa378892e8fb684569632cfcca34ac24)
+- [ ] [<code>build: Group dialogs subdirs in one place</code>](https://github.com/xfce-mirror/xfce4-settings/commit/239e1b8e1538e8df84ac98d9cefeca3c21cfee4b)
   - <sub>Files: <code>meson.build</code></sub>
 
 #### [xfconf](https://github.com/xfce-mirror/xfconf): [xfconf-4.20.0 → HEAD](https://github.com/xfce-mirror/xfconf/compare/xfconf-4.20.0...HEAD)
