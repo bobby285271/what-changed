@@ -2279,6 +2279,9 @@
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/xfce4-power-manager/commit/73b15bee810a714feff54166701fbdcb02508877)
 - [ ] [<code>Fix smooth scroll on the panel button and the menu sliders</code>](https://github.com/xfce-mirror/xfce4-power-manager/commit/2294f6776f9e22b84b29ca9ec0756d632ddbe2d8)
+- [ ] [<code>Use xfce_panel_gtk_show_about_dialog</code>](https://github.com/xfce-mirror/xfce4-power-manager/commit/f0b343721188d56dbce179d466fb0ad2d00aecd8)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>dependency</code></sub>
 
 #### [xfce4-session](https://github.com/xfce-mirror/xfce4-session): [xfce4-session-4.20.0 → HEAD](https://github.com/xfce-mirror/xfce4-session/compare/xfce4-session-4.20.0...HEAD)
 
