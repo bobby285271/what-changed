@@ -332,6 +332,9 @@
   - <sub>Keywords: <code>dependency</code></sub>
 - [ ] [<code>Metainfo: Add 9.0.0 (#463)</code>](https://github.com/elementary/settings-display/commit/14fd50089685fd3dcd86e8f85db40110ab7dff2d)
 - [ ] [<code>Hide Night Light on unsupported hardware (#457)</code>](https://github.com/elementary/settings-display/commit/5d51c8fb0144e062108d87687574fb1e09660033)
+- [ ] [<code>Release 9.0.0 (#464)</code>](https://github.com/elementary/settings-display/commit/566ebd7e519b5bc0241b4f5582c71ec0d2e24865)
+  - <sub>Tags: <code>9.0.0</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [pantheon.switchboard-plug-keyboard](https://github.com/elementary/settings-keyboard): [9.0.0 → HEAD](https://github.com/elementary/settings-keyboard/compare/9.0.0...HEAD)
 
@@ -355,6 +358,9 @@
   - <sub>Keywords: <code>usr</code></sub>
 - [ ] [<code>Metainfo: add 9.0.0 (#285)</code>](https://github.com/elementary/settings-mouse-touchpad/commit/bb65b1c5c6a021c063a81c62acdb0e4c82666645)
 - [ ] [<code>Update release.yml</code>](https://github.com/elementary/settings-mouse-touchpad/commit/5218506c27e2bc9426a60142657fced0706be7be)
+- [ ] [<code>Release 9.0.0 (#286)</code>](https://github.com/elementary/settings-mouse-touchpad/commit/00fdf0505526c1e8d9534fd00fa9366717ab3a52)
+  - <sub>Tags: <code>9.0.0</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [pantheon.switchboard-plug-network](https://github.com/elementary/switchboard-plug-network): [8.2.0 → HEAD](https://github.com/elementary/switchboard-plug-network/compare/8.2.0...HEAD)
 
