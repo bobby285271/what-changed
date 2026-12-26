@@ -544,6 +544,11 @@
 #### [pantheon-tweaks](https://github.com/pantheon-tweaks/pantheon-tweaks): [2.6.0 → HEAD](https://github.com/pantheon-tweaks/pantheon-tweaks/compare/2.6.0...HEAD)
 
 - [ ] [<code>README: DRY supported table</code>](https://github.com/pantheon-tweaks/pantheon-tweaks/commit/e0097ab84be58964ffe40f14956b4eeea24e67c9)
+- [ ] [<code>Rewrite using libadwaita instead of libswitchboard-3 (#380)</code>](https://github.com/pantheon-tweaks/pantheon-tweaks/commit/10cde64b4b14d538d12eed005e23c99df46ee34f)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>bin</code> <code>command</code> <code>dependency</code></sub>
+- [ ] [<code>Support mobile device (#381)</code>](https://github.com/pantheon-tweaks/pantheon-tweaks/commit/e51b38daca1476f4470c4ef0928fadd4d9978d02)
+- [ ] [<code>MainWindow: Consider XDG_CURRENT_DESKTOP can be null</code>](https://github.com/pantheon-tweaks/pantheon-tweaks/commit/8967a5e4513366218ad1d4e43b40b60f29e555f4)
 
 #### [planify](https://github.com/alainm23/planify): [refs/tags/v4.21.3 → HEAD](https://github.com/alainm23/planify/compare/refs/tags/v4.21.3...HEAD)
 
@@ -743,6 +748,19 @@
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/3deaefc4e2bf3675c2a817b9416f499499a2644f)
 - [ ] [<code>Release 4.22.1 (#3011)</code>](https://github.com/alainm23/planify/commit/b65cdf8057333cd71832dcb742504b06759f399f)
   - <sub>Tags: <code>v4.22.1</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>fix: count only msgid lines in translation progress (#3014)</code>](https://github.com/alainm23/planify/commit/79af65ce6800cb69193c4f93781bc753999b7fe9)
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Show tasks in a Gtk.ListView (#3012)</code>](https://github.com/alainm23/planify/commit/96789aa1825831ef03fb0a7979c48513dec564ab)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>bin</code> <code>command</code> <code>exec</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/6376c6e3650d4fa8d2ddebb29c00cc096961634a)
+- [ ] [<code>Ignore dropping a subtask onto its current parent (#3016)</code>](https://github.com/alainm23/planify/commit/f5f57923dd64b721fdb2b9ef575b29526e0b82db)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/76191c7253a156a045a3ef596c67f47231ff832f)
+- [ ] [<code>Don't open the task menu during multi-selection (#3017)</code>](https://github.com/alainm23/planify/commit/cab6b6beac54a6e5d745c71dfbeabd666804301c)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/e3542722ff0d8737fc1a4bf8f707703e0e13b579)
+- [ ] [<code>Add tests for ordering and moving tasks (#3018)</code>](https://github.com/alainm23/planify/commit/bd72ce434205c4d0e4c52a9323b5e7c069370af8)
   - <sub>Files: <code>meson.build</code></sub>
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.4 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.4...HEAD)
