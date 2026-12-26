@@ -2782,6 +2782,7 @@
 - [ ] [<code>xfsettingsd: pointers: Restore settings when a device is enabled</code>](https://github.com/xfce-mirror/xfce4-settings/commit/b1683792fa378892e8fb684569632cfcca34ac24)
 - [ ] [<code>build: Group dialogs subdirs in one place</code>](https://github.com/xfce-mirror/xfce4-settings/commit/239e1b8e1538e8df84ac98d9cefeca3c21cfee4b)
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/xfce4-settings/commit/6596193132cfc78f77a78a44fc8c7fd6e13643eb)
 
 #### [xfconf](https://github.com/xfce-mirror/xfconf): [xfconf-4.20.0 → HEAD](https://github.com/xfce-mirror/xfconf/compare/xfconf-4.20.0...HEAD)
 
