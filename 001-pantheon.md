@@ -229,6 +229,7 @@
 - [ ] [<code>Metainfo: add 9.0.0 (#590)</code>](https://github.com/elementary/monitor/commit/90a5274e92825da836fd92d2c380b8b04852a189)
 - [ ] [<code>Add support for NVIDIA GPUs in System > Graphics under Wayland (#589)</code>](https://github.com/elementary/monitor/commit/2e05fe4bbaf3ff1cc6500cae140b4876ba28b311)
   - <sub>Files: <code>meson.build</code> <code>meson_options.txt</code></sub>
+- [ ] [<code>Fix unsigned int underflow for logical volumes (#592)</code>](https://github.com/elementary/monitor/commit/ccab3ba6dab714fefad797a2941b2957c8902031)
 
 #### [pantheon.elementary-music](https://github.com/elementary/music): [9.0.0 → HEAD](https://github.com/elementary/music/compare/9.0.0...HEAD)
 
