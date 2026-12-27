@@ -880,6 +880,7 @@
   - <sub>Keywords: <code>command</code> <code>dependency</code></sub>
 - [ ] [<code>Restore package version, only so version should be 0 (#761)</code>](https://github.com/elementary/wingpanel/commit/c13729dac9bccfefcca4738b5e3a54da58a3506b)
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>README: Don't include archived indicators (#763)</code>](https://github.com/elementary/wingpanel/commit/c002b252d26c493828c31a73c7e8360d336d9a9e)
 ## desktop/wingpanel-indicators
 
 #### [pantheon.wingpanel-applications-menu](https://github.com/elementary/applications-menu): [refs/tags/8.0.4 → HEAD](https://github.com/elementary/applications-menu/compare/refs/tags/8.0.4...HEAD)
