@@ -1414,6 +1414,7 @@
 - [ ] [<code>build: Try gexiv2-0.16 before gexiv2</code>](https://github.com/xfce-mirror/thunar/commit/9f4da97eac1b3d976019096459e5e6920ccd5d33)
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>No underline in icon view (#1036) (Closes #1036)</code>](https://github.com/xfce-mirror/thunar/commit/5604b44542d9cdae45fd0d1b5142069f552d2d87)
 
 #### [thunar-volman](https://github.com/xfce-mirror/thunar-volman): [thunar-volman-4.20.0 → HEAD](https://github.com/xfce-mirror/thunar-volman/compare/thunar-volman-4.20.0...HEAD)
 
@@ -2282,6 +2283,7 @@
 - [ ] [<code>Use xfce_panel_gtk_show_about_dialog</code>](https://github.com/xfce-mirror/xfce4-power-manager/commit/f0b343721188d56dbce179d466fb0ad2d00aecd8)
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>Set translation domain earlier</code>](https://github.com/xfce-mirror/xfce4-power-manager/commit/387b4f4c5cd0d097e2f567686036a267c371cd74)
 
 #### [xfce4-session](https://github.com/xfce-mirror/xfce4-session): [xfce4-session-4.20.0 → HEAD](https://github.com/xfce-mirror/xfce4-session/compare/xfce4-session-4.20.0...HEAD)
 
