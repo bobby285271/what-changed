@@ -15,7 +15,12 @@
 - [ ] [<code>cs_default.py: Don't 'apply' existing values when loading the view</code>](https://github.com/linuxmint/cinnamon/commit/9da20f268f4b72c822e7bbaf2317d065443d0bd6)
   - <sub>Keywords: <code>usr</code></sub>
 - [ ] [<code>placesManager.js: Pass a callback when ejecting or unmounting</code>](https://github.com/linuxmint/cinnamon/commit/8e123101a08df2dffbc07ecc3503d09f8836f46f)
+- [ ] [<code>screenSaver.js: Report showing, not locked, for GetActive</code>](https://github.com/linuxmint/cinnamon/commit/d56b05673de74b4ccca4595e0cd0d4968b7d038b)
+- [ ] [<code>backgrounds: Ignore hidden files in the slideshow and settings view</code>](https://github.com/linuxmint/cinnamon/commit/551988eb21d22297fc3d588e37a77f7c2f1ec83d)
+  - <sub>Keywords: <code>usr</code></sub>
+- [ ] [<code>printers@cinnamon.org: Don't add printers on PrinterStopped</code>](https://github.com/linuxmint/cinnamon/commit/37aa93dde0978fb3ad34fd4ba7308eabfa0f0999)
   - <sub>Tags: <code>master.lmde7</code> <code>master.mint27</code></sub>
+  - <sub>Keywords: <code>usr</code></sub>
 
 #### [cinnamon-control-center](https://github.com/linuxmint/cinnamon-control-center): [refs/tags/6.8.1 → HEAD](https://github.com/linuxmint/cinnamon-control-center/compare/refs/tags/6.8.1...HEAD)
 
