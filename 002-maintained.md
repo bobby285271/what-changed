@@ -539,12 +539,30 @@
 - [ ] [<code>Updating release notes.</code>](https://github.com/phase1geo/minder/commit/e1db6b1d8bdc17e22dbb22975408ce82d4fe0cff)
 - [ ] [<code>Add Traditional Chinese (Taiwan) support to Minder</code>](https://github.com/phase1geo/minder/commit/d74132183350f7653b4cf94010eccb9af593a8ad)
 - [ ] [<code>Merge pull request #773 from PeterDaveHello/zh_TW</code>](https://github.com/phase1geo/minder/commit/b573eed67c03bd60cc5149c81d9fc62814f18c30)
+- [ ] [<code>Checkpointing.</code>](https://github.com/phase1geo/minder/commit/0dc4bf04af7a4ce227264595c415d7b51ebdc35e)
+  - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>Fixing issues with using layout name in both labels and .minder files</code>](https://github.com/phase1geo/minder/commit/983ae03aad5c9155c4ec9a2fb4421dd3a48b6d54)
 - [ ] [<code>Fix command line conversion deleting the file that is imported</code>](https://github.com/phase1geo/minder/commit/69bd88cce388fe609504ad49ab67ce4bc87f9fc8)
   - <sub>Keywords: <code>command</code></sub>
 - [ ] [<code>Fixing issues with Markdown syntax in URLs.</code>](https://github.com/phase1geo/minder/commit/fabf8746079059d47a4d464d2bdb2dba68fae01a)
 - [ ] [<code>Fixing OPML expansionState issues and adding support for tags.</code>](https://github.com/phase1geo/minder/commit/07aa2609109cc0b859e92d2f71f555f7d3f92685)
 - [ ] [<code>Merge pull request #777 from Claniel/import-keeps-input-file</code>](https://github.com/phase1geo/minder/commit/e6d0abc3d11378207fdbf26c3ac2b7e6fce4d8f9)
+- [ ] [<code>Fixing issues with importing and exporting Outliner files.</code>](https://github.com/phase1geo/minder/commit/c3c45c55581dc0487cafb6cc6708346e43e110a1)
+- [ ] [<code>Merge remote-tracking branch 'origin/master'</code>](https://github.com/phase1geo/minder/commit/797e146a8bdc0a80c6158839218fb667e881644f)
+- [ ] [<code>Adding message dialog when there is an import/export issue.</code>](https://github.com/phase1geo/minder/commit/1bb6af91307d9070f18ba2d1b9a178db1d97d1f8)
+- [ ] [<code>Fixing issues with changing connections.</code>](https://github.com/phase1geo/minder/commit/9033c3ff30638d977e24a08be465098cccad906f)
+- [ ] [<code>Merge branch 'connection-fix'</code>](https://github.com/phase1geo/minder/commit/fef44cb854bde7b49e50905a7b821b56d02d7a27)
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Add Turkish language support to LINGUAS</code>](https://github.com/phase1geo/minder/commit/9ef0134d8f826826f41d0991936878da5c6a5a49)
+- [ ] [<code>Updating 3.1.1 release notes.</code>](https://github.com/phase1geo/minder/commit/85ea65014986dddc63923df4be20ebdaf5cb6d1e)
+  - <sub>Keywords: <code>command</code> <code>dependency</code></sub>
+- [ ] [<code>Minor fixes.</code>](https://github.com/phase1geo/minder/commit/539d01da5867ab111f10a2f50d634bf0d51ee70b)
+- [ ] [<code>Clean up.</code>](https://github.com/phase1geo/minder/commit/287ce690017ac354eb99989741472bd6df6cb53f)
+- [ ] [<code>Turkish translate</code>](https://github.com/phase1geo/minder/commit/1e94c37eab622b9d3d130ad75e5dd5c081f15603)
+  - <sub>Keywords: <code>command</code> <code>dependency</code></sub>
+- [ ] [<code>Add Turkish language support to LINGUAS</code>](https://github.com/phase1geo/minder/commit/414d66e473ef6cb4a19ce2495a5a53f8422e77a3)
+- [ ] [<code>Turkish translate</code>](https://github.com/phase1geo/minder/commit/05fe19f009c21eac2c4a746802788391cf506166)
+- [ ] [<code>Merge pull request #778 from umitsolmz/master</code>](https://github.com/phase1geo/minder/commit/961ef90c5b1783d542dfd11100f3e6a5a1c5e344)
 
 #### [pantheon-tweaks](https://github.com/pantheon-tweaks/pantheon-tweaks): [2.6.0 → HEAD](https://github.com/pantheon-tweaks/pantheon-tweaks/compare/2.6.0...HEAD)
 
