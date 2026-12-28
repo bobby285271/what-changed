@@ -540,6 +540,11 @@
 - [ ] [<code>Add Traditional Chinese (Taiwan) support to Minder</code>](https://github.com/phase1geo/minder/commit/d74132183350f7653b4cf94010eccb9af593a8ad)
 - [ ] [<code>Merge pull request #773 from PeterDaveHello/zh_TW</code>](https://github.com/phase1geo/minder/commit/b573eed67c03bd60cc5149c81d9fc62814f18c30)
 - [ ] [<code>Fixing issues with using layout name in both labels and .minder files</code>](https://github.com/phase1geo/minder/commit/983ae03aad5c9155c4ec9a2fb4421dd3a48b6d54)
+- [ ] [<code>Fix command line conversion deleting the file that is imported</code>](https://github.com/phase1geo/minder/commit/69bd88cce388fe609504ad49ab67ce4bc87f9fc8)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>Fixing issues with Markdown syntax in URLs.</code>](https://github.com/phase1geo/minder/commit/fabf8746079059d47a4d464d2bdb2dba68fae01a)
+- [ ] [<code>Fixing OPML expansionState issues and adding support for tags.</code>](https://github.com/phase1geo/minder/commit/07aa2609109cc0b859e92d2f71f555f7d3f92685)
+- [ ] [<code>Merge pull request #777 from Claniel/import-keeps-input-file</code>](https://github.com/phase1geo/minder/commit/e6d0abc3d11378207fdbf26c3ac2b7e6fce4d8f9)
 
 #### [pantheon-tweaks](https://github.com/pantheon-tweaks/pantheon-tweaks): [2.6.0 → HEAD](https://github.com/pantheon-tweaks/pantheon-tweaks/compare/2.6.0...HEAD)
 
@@ -762,6 +767,9 @@
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/e3542722ff0d8737fc1a4bf8f707703e0e13b579)
 - [ ] [<code>Add tests for ordering and moving tasks (#3018)</code>](https://github.com/alainm23/planify/commit/bd72ce434205c4d0e4c52a9323b5e7c069370af8)
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>fix: show the title of the opened task in the details sidebar instead of the previous one (#3021)</code>](https://github.com/alainm23/planify/commit/0c204f6d379025ea91f04a9b461245c2af89f1d6)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/bbbab2108db2fbda353567f19d8159b832d0b2c6)
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.4 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.4...HEAD)
 
