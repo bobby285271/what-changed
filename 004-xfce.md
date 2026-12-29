@@ -2295,6 +2295,8 @@
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>dependency</code></sub>
 - [ ] [<code>Set translation domain earlier</code>](https://github.com/xfce-mirror/xfce4-power-manager/commit/387b4f4c5cd0d097e2f567686036a267c371cd74)
+- [ ] [<code>Adapt shortcuts management to new API</code>](https://github.com/xfce-mirror/xfce4-power-manager/commit/b4bdf6b4046c28249733c894bcfb1707f960e7dd)
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [xfce4-session](https://github.com/xfce-mirror/xfce4-session): [xfce4-session-4.20.0 → HEAD](https://github.com/xfce-mirror/xfce4-session/compare/xfce4-session-4.20.0...HEAD)
 
