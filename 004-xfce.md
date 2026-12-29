@@ -436,6 +436,17 @@
 - [ ] [<code>gobject-linter: Fix use_g_set_str</code>](https://github.com/xfce-mirror/libxfce4ui/commit/c220412dd756e2d0756ef518fff56cd1541a5fba)
 - [ ] [<code>gobject-linter: Fix use_clear_functions</code>](https://github.com/xfce-mirror/libxfce4ui/commit/a645c89f54f0de6a19ef30ff53ad8fc90bc2b789)
 - [ ] [<code>gobject-linter: Fix use_g_steal_pointer</code>](https://github.com/xfce-mirror/libxfce4ui/commit/d4ff343fabb003876919e2afdb9ba57cef53a8fd)
+- [ ] [<code>Add xx-hotkey-v1 support as a XfceShortcutsManager backend</code>](https://github.com/xfce-mirror/libxfce4ui/commit/4bb4f6414e0d9c2949da90f0e1e4df5772453257)
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Add global shortcuts test app</code>](https://github.com/xfce-mirror/libxfce4ui/commit/1a5480554f646b7db4b3f8f52f1c0417c4feb746)
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Updates for release</code>](https://github.com/xfce-mirror/libxfce4ui/commit/b86ea24205d7869288bbaedbe26b7e3e3b2f5cd0)
+  - <sub>Tags: <code>libxfce4ui-4.21.12</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
+- [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/libxfce4ui/commit/b709bcaa03a961cab2e67956a0928d362a9501c4)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
 
 #### [libxfce4util](https://github.com/xfce-mirror/libxfce4util): [libxfce4util-4.20.0 → HEAD](https://github.com/xfce-mirror/libxfce4util/compare/libxfce4util-4.20.0...HEAD)
 
