@@ -563,6 +563,13 @@
 - [ ] [<code>Add Turkish language support to LINGUAS</code>](https://github.com/phase1geo/minder/commit/414d66e473ef6cb4a19ce2495a5a53f8422e77a3)
 - [ ] [<code>Turkish translate</code>](https://github.com/phase1geo/minder/commit/05fe19f009c21eac2c4a746802788391cf506166)
 - [ ] [<code>Merge pull request #778 from umitsolmz/master</code>](https://github.com/phase1geo/minder/commit/961ef90c5b1783d542dfd11100f3e6a5a1c5e344)
+- [ ] [<code>Enabling line wrap in empty inspector window.</code>](https://github.com/phase1geo/minder/commit/0c382f358b17d01a97ed285a1d7d7dbc188b034c)
+- [ ] [<code>Removing newline in empty inspector label.</code>](https://github.com/phase1geo/minder/commit/5f222e9236d997b19b89dcd8e14ef3d7b2f9e4cc)
+- [ ] [<code>Updating translations and release notes.</code>](https://github.com/phase1geo/minder/commit/83c0997e3755cdc3bef69e3e41df2c435a914f4f)
+  - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>Updating release notes.</code>](https://github.com/phase1geo/minder/commit/c999518d8022c6dcd96c0cd252b53edf3bb60a21)
+- [ ] [<code>Updating release date.</code>](https://github.com/phase1geo/minder/commit/45240ce975d6f08731042ecf5b7f42fd861dc6af)
+  - <sub>Tags: <code>3.1.1</code></sub>
 
 #### [pantheon-tweaks](https://github.com/pantheon-tweaks/pantheon-tweaks): [2.6.0 → HEAD](https://github.com/pantheon-tweaks/pantheon-tweaks/compare/2.6.0...HEAD)
 
