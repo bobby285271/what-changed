@@ -570,6 +570,8 @@
 - [ ] [<code>Updating release notes.</code>](https://github.com/phase1geo/minder/commit/c999518d8022c6dcd96c0cd252b53edf3bb60a21)
 - [ ] [<code>Updating release date.</code>](https://github.com/phase1geo/minder/commit/45240ce975d6f08731042ecf5b7f42fd861dc6af)
   - <sub>Tags: <code>3.1.1</code></sub>
+- [ ] [<code>Fix doubled text of bold and italic nodes in FreeMind and Freeplane import</code>](https://github.com/phase1geo/minder/commit/b2ea9b916d329c5636b3ca41a0c0b511bf0c47cf)
+- [ ] [<code>Merge pull request #779 from Claniel/fix-freemind-bold-import</code>](https://github.com/phase1geo/minder/commit/1472aa0b0d5ed307f998072ff4c171be0e33d4ee)
 
 #### [pantheon-tweaks](https://github.com/pantheon-tweaks/pantheon-tweaks): [2.6.0 → HEAD](https://github.com/pantheon-tweaks/pantheon-tweaks/compare/2.6.0...HEAD)
 
