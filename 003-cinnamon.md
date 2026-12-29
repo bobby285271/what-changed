@@ -28,8 +28,9 @@
 #### [cinnamon-desktop](https://github.com/linuxmint/cinnamon-desktop): [refs/tags/6.8.4 → HEAD](https://github.com/linuxmint/cinnamon-desktop/compare/refs/tags/6.8.4...HEAD)
 
 - [ ] [<code>org.cinnamon.desktop.screensaver: Mark unused keys</code>](https://github.com/linuxmint/cinnamon-desktop/commit/b950fefa1b672332ed064c17c8eb044b54bb4c94)
-  - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
   - <sub>Keywords: <code>command</code></sub>
+- [ ] [<code>background schema: Clear picture-uri default</code>](https://github.com/linuxmint/cinnamon-desktop/commit/e86a7cbdf3d12d5d429dd7db3acbef43256f1298)
+  - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
 #### [cinnamon-menus](https://github.com/linuxmint/cinnamon-menus): [refs/tags/6.8.0 → HEAD](https://github.com/linuxmint/cinnamon-menus/compare/refs/tags/6.8.0...HEAD)
 
