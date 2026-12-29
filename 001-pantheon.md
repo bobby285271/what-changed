@@ -881,6 +881,13 @@
 - [ ] [<code>Restore package version, only so version should be 0 (#761)</code>](https://github.com/elementary/wingpanel/commit/c13729dac9bccfefcca4738b5e3a54da58a3506b)
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>README: Don't include archived indicators (#763)</code>](https://github.com/elementary/wingpanel/commit/c002b252d26c493828c31a73c7e8360d336d9a9e)
+- [ ] [<code>meson: Require gtk4 >= 4.22 (#766)</code>](https://github.com/elementary/wingpanel/commit/9ff849f4124d096306b3ee67b8be21084c09eb41)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>Actions: Remove unused libgirepository1.0-dev from dependencies (#765)</code>](https://github.com/elementary/wingpanel/commit/4593f52ef5c7d4fe937b37a290f6c9facdadf229)
+- [ ] [<code>Release 9.0.0 (#751)</code>](https://github.com/elementary/wingpanel/commit/7f54a2d2d2a949efdb134ffc40a5b0ebde444857)
+  - <sub>Tags: <code>9.0.0</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 ## desktop/wingpanel-indicators
 
 #### [pantheon.wingpanel-applications-menu](https://github.com/elementary/applications-menu): [refs/tags/8.0.4 → HEAD](https://github.com/elementary/applications-menu/compare/refs/tags/8.0.4...HEAD)
