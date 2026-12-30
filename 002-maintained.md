@@ -810,6 +810,17 @@
   - <sub>Keywords: <code>bin</code> <code>usr</code> <code>command</code></sub>
 - [ ] [<code>remove comments (#3028)</code>](https://github.com/alainm23/planify/commit/f60a7ce62b50c8c3810a79960c7634f1dd08439e)
   - <sub>Keywords: <code>bin</code> <code>usr</code> <code>command</code></sub>
+- [ ] [<code>Fix the 4.22.1 release date in the metainfo (#3030)</code>](https://github.com/alainm23/planify/commit/7df55ad11c8784fc0e55d6c887a214e43350f1e9)
+- [ ] [<code>Translations update from Hosted Weblate (#3010)</code>](https://github.com/alainm23/planify/commit/e265f98324da917b3dc81dce3865f7c8781d6abe)
+- [ ] [<code>Translations update from Hosted Weblate (#3029)</code>](https://github.com/alainm23/planify/commit/e631c9352627903b3413413777324e774ec5c0a8)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/332947171c3369321b8dffba369cc17bf2d41ccd)
+- [ ] [<code>Show the git commit in the version of development builds (#3032)</code>](https://github.com/alainm23/planify/commit/6b0c8c6f2af594ebc1f41eafdfced1f02fdceb42)
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/71a3aa022de289d550af47bf59bdc239d33a933a)
+- [ ] [<code>Link to the website from the Donate row in Preferences (#3033)</code>](https://github.com/alainm23/planify/commit/ae0d03359e52104dc98be1a201adfde854a942e7)
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/6999293234e7aeb4eedebbc5300b6c18ed8883a1)
+- [ ] [<code>Add AGENTS.md and SECURITY.md (#3034)</code>](https://github.com/alainm23/planify/commit/fbb8b999b6aabb3a32569103646656c62d7f4e36)
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.4 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.4...HEAD)
 
