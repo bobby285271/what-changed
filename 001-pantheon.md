@@ -1320,6 +1320,9 @@
 - [ ] [<code>Use new ServerType enum (#157)</code>](https://github.com/elementary/quick-settings/commit/425729a4fdc5ec80b355e14c1095a5a004240180)
 - [ ] [<code>Actions: Update gettext-template (#159)</code>](https://github.com/elementary/quick-settings/commit/fb721d4b5640a2a25ae011370c8fe8aaff8d93f4)
 - [ ] [<code>Metainfo: add 9.0.0 (#164)</code>](https://github.com/elementary/quick-settings/commit/4b4385356ec423f5630116f7201cadaf955d930c)
+- [ ] [<code>Release 9.0.0 (#165)</code>](https://github.com/elementary/quick-settings/commit/3ff19aca3c8d70709f3e8103efb6b996be8f5989)
+  - <sub>Tags: <code>9.0.0</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 ## libraries
 
 #### [pantheon.granite7](https://github.com/elementary/granite): [refs/tags/7.8.1 → HEAD](https://github.com/elementary/granite/compare/refs/tags/7.8.1...HEAD)
