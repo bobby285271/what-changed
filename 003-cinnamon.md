@@ -84,6 +84,7 @@
 - [ ] [<code>debian/control: Depend on xwayland</code>](https://github.com/linuxmint/muffin/commit/47adc78b1c0a9ba12e958af6df85ff9a34f13719)
 - [ ] [<code>meta-wayland-layer-shell.c: Use the namespace as the window class</code>](https://github.com/linuxmint/muffin/commit/287b895a1a5a4f0efe10d7f405d682d430f45947)
 - [ ] [<code>meta-wayland-layer-shell.c: Focus on-demand surfaces when they map</code>](https://github.com/linuxmint/muffin/commit/686342799ae0a04491a5e50092e2bd47684c4bdf)
+- [ ] [<code>meta-window-wayland.c: Don't repeat a configure the client already</code>](https://github.com/linuxmint/muffin/commit/e62dadc4a36bb73ead6e359e1e355072c7119d7f)
   - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
 #### [nemo](https://github.com/linuxmint/nemo): [6.8.7 → HEAD](https://github.com/linuxmint/nemo/compare/6.8.7...HEAD)
