@@ -591,6 +591,8 @@
 - [ ] [<code>Resource caps and numlock icons (#924)</code>](https://github.com/elementary/greeter/commit/e3aee05f53ff6d8b00d9ed3da7743a5260cb9859)
 - [ ] [<code>Adjust to new gala dbus name (#926)</code>](https://github.com/elementary/greeter/commit/90bcf5b1a5d9ad817f0768bf28d6fab795191cfd)
   - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Metainfo: add 9.0.0 (#927)</code>](https://github.com/elementary/greeter/commit/fd1eac6939725d682d2c4f06fb197602ddca6996)
+- [ ] [<code>Update release.yml</code>](https://github.com/elementary/greeter/commit/f67c22259d301dd1f6360c20926d2d113ab2b145)
 
 #### [pantheon.elementary-onboarding](https://github.com/elementary/onboarding): [8.1.0 → HEAD](https://github.com/elementary/onboarding/compare/8.1.0...HEAD)
 
@@ -919,6 +921,10 @@
 - [ ] [<code>Indicator: use Granite.Box for display widget (#727)</code>](https://github.com/elementary/applications-menu/commit/cd14bd318e57620972e7bede719dc926337b1019)
 - [ ] [<code>Fix keyboard navigation and focus handling in GridView (#723)</code>](https://github.com/elementary/applications-menu/commit/1d24efd1bf6c12e63f4567bd66d8b25ca908780b)
 - [ ] [<code>Serialize Zeitgeist relevancy queries (#722)</code>](https://github.com/elementary/applications-menu/commit/31fb53c8a1f3e81cec4fcb74bbbe3d8c4423c873)
+- [ ] [<code> Metainfo: add 9.0.0 (#732)</code>](https://github.com/elementary/applications-menu/commit/7316cc86626475a67eaae33cb994055693faf4c6)
+- [ ] [<code>Release 9.0.0 (#733)</code>](https://github.com/elementary/applications-menu/commit/4f6b773a7ae59955b4b9041d27c544d376e2cca1)
+  - <sub>Tags: <code>9.0.0</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [pantheon.wingpanel-indicator-a11y](https://github.com/elementary/wingpanel-indicator-a11y): [1.0.2 → HEAD](https://github.com/elementary/wingpanel-indicator-a11y/compare/1.0.2...HEAD)
 
@@ -1313,6 +1319,7 @@
 - [ ] [<code>Fix criticals (#155)</code>](https://github.com/elementary/quick-settings/commit/34d4538176b751dc4fe2266e7cd646d26b927a46)
 - [ ] [<code>Use new ServerType enum (#157)</code>](https://github.com/elementary/quick-settings/commit/425729a4fdc5ec80b355e14c1095a5a004240180)
 - [ ] [<code>Actions: Update gettext-template (#159)</code>](https://github.com/elementary/quick-settings/commit/fb721d4b5640a2a25ae011370c8fe8aaff8d93f4)
+- [ ] [<code>Metainfo: add 9.0.0 (#164)</code>](https://github.com/elementary/quick-settings/commit/4b4385356ec423f5630116f7201cadaf955d930c)
 ## libraries
 
 #### [pantheon.granite7](https://github.com/elementary/granite): [refs/tags/7.8.1 → HEAD](https://github.com/elementary/granite/compare/refs/tags/7.8.1...HEAD)
@@ -1451,6 +1458,10 @@
 - [ ] [<code>Styles: adjust header margins (#1106)</code>](https://github.com/elementary/granite/commit/2b7239eadbb7838409d3daf44747f14ee79dfa3a)
 - [ ] [<code>Build: allow building as a subproject</code>](https://github.com/elementary/granite/commit/fb86248e18291c21bcfc9d6efff5ac2505112190)
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Metainfo: add 9.0.0 (#1121)</code>](https://github.com/elementary/granite/commit/5024d2abcc5cb3ee79e6848e771066908710321a)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update release.yml</code>](https://github.com/elementary/granite/commit/cb8b3509883bcdf9f318ba029ec455e941139d36)
+- [ ] [<code>Metainfo: Fix empty li tag (#1124)</code>](https://github.com/elementary/granite/commit/f45daff06113db62feaf9db1bddba27a1f736d74)
 
 #### [pantheon.pantheon-wayland](https://github.com/elementary/pantheon-wayland): [9.0.0 → HEAD](https://github.com/elementary/pantheon-wayland/compare/9.0.0...HEAD)
 
@@ -1542,6 +1553,7 @@
 - [ ] [<code>Release 9.0.0 (#210)</code>](https://github.com/elementary/portals/commit/feebeab40e13c9d3f23c20ec0750ebf6a0ba6b7e)
   - <sub>Tags: <code>9.0.0</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Metainfo: Fix typo: 'data' → 'date' (#212)</code>](https://github.com/elementary/portals/commit/52cd38c04731f8c30a53d8627b5a4f4ee1f47599)
 ## repos
 
 #### [os](https://github.com/elementary/os): [8.0.0-rc3 → HEAD](https://github.com/elementary/os/compare/8.0.0-rc3...HEAD)
