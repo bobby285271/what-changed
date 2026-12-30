@@ -1426,6 +1426,10 @@
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>dependency</code></sub>
 - [ ] [<code>No underline in icon view (#1036) (Closes #1036)</code>](https://github.com/xfce-mirror/thunar/commit/5604b44542d9cdae45fd0d1b5142069f552d2d87)
+- [ ] [<code>Do not search submenus by "id (#1935) (Closes #1935)</code>](https://github.com/xfce-mirror/thunar/commit/7d3095b8d69b87f2e6d5146c8425a25f68b46789)
+- [ ] [<code>Revert "Re-allow character '/' for UCA submenus (#1935)"</code>](https://github.com/xfce-mirror/thunar/commit/bbb7424e51e2fa0ea4cf30d740fb7cf8c190e7e2)
+- [ ] [<code>Show delete in ctx menu, if trash is not supported</code>](https://github.com/xfce-mirror/thunar/commit/acd033b7a33da43acb785f52ff95d1a516117405)
+- [ ] [<code>Migrate "/misc-show-delete-action"</code>](https://github.com/xfce-mirror/thunar/commit/b18c4ba271f2f50f7bc6de2b0c1e42a84c5415e0)
 
 #### [thunar-volman](https://github.com/xfce-mirror/thunar-volman): [thunar-volman-4.20.0 → HEAD](https://github.com/xfce-mirror/thunar-volman/compare/thunar-volman-4.20.0...HEAD)
 
@@ -2935,6 +2939,8 @@
 - [ ] [<code>Rely on path-allocating realpath()</code>](https://github.com/xfce-mirror/xfconf/commit/454f48f59eccfcc7e7691bcc7668137c011dd949)
 - [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/xfconf/commit/363eabbcac924c8132e002eeb5ec095062af0894)
 - [ ] [<code>Rename po/POTFILES.in to po/POTFILES</code>](https://github.com/xfce-mirror/xfconf/commit/d436f57949497ce5707d4a88d1cfee632a439bbb)
+- [ ] [<code>gsettings-backend: Do not use g_value_get_string() on non-string value</code>](https://github.com/xfce-mirror/xfconf/commit/3611b9faedc9a249e9dc7d167cb255df651295d7)
+- [ ] [<code>gsettings-backend: Fix memory leak</code>](https://github.com/xfce-mirror/xfconf/commit/dc61ba1aa6f468fedec9c16ca2e4968560ab1468)
 
 #### [xfdesktop](https://github.com/xfce-mirror/xfdesktop): [xfdesktop-4.20.0 → HEAD](https://github.com/xfce-mirror/xfdesktop/compare/xfdesktop-4.20.0...HEAD)
 
