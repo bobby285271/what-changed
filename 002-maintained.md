@@ -572,6 +572,8 @@
   - <sub>Tags: <code>3.1.1</code></sub>
 - [ ] [<code>Fix doubled text of bold and italic nodes in FreeMind and Freeplane import</code>](https://github.com/phase1geo/minder/commit/b2ea9b916d329c5636b3ca41a0c0b511bf0c47cf)
 - [ ] [<code>Merge pull request #779 from Claniel/fix-freemind-bold-import</code>](https://github.com/phase1geo/minder/commit/1472aa0b0d5ed307f998072ff4c171be0e33d4ee)
+- [ ] [<code>Fixing Freeplane import issues</code>](https://github.com/phase1geo/minder/commit/57bdae59a549f710e81774d33493585260fc0bb4)
+- [ ] [<code>Fixing font styling issues in Freemind import.</code>](https://github.com/phase1geo/minder/commit/88542a2499693374d775c777ca9f1b6345fdeacf)
 
 #### [pantheon-tweaks](https://github.com/pantheon-tweaks/pantheon-tweaks): [2.6.0 → HEAD](https://github.com/pantheon-tweaks/pantheon-tweaks/compare/2.6.0...HEAD)
 
@@ -797,6 +799,17 @@
 - [ ] [<code>fix: show the title of the opened task in the details sidebar instead of the previous one (#3021)</code>](https://github.com/alainm23/planify/commit/0c204f6d379025ea91f04a9b461245c2af89f1d6)
   - <sub>Keywords: <code>bin</code></sub>
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/bbbab2108db2fbda353567f19d8159b832d0b2c6)
+- [ ] [<code>CalDAV: read a task with the same DTSTART and DUE as a date only (#3024)</code>](https://github.com/alainm23/planify/commit/387ca3a71f1d4780d738373e772eeca913f4e9cf)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/e60b0a36f431b1a514e056d195d753e2f3544217)
+- [ ] [<code>[verified] fix(store): delete reminders by ID without loading the cache (#3019)</code>](https://github.com/alainm23/planify/commit/672f4bab4818b04e470cc53b44f5fa4dd0fa73f4)
+- [ ] [<code>Add D-Bus activation support (#3007)</code>](https://github.com/alainm23/planify/commit/98c9ce97d1ceca97344a5c02d79358f09c5177a2)
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>add nightly flatpak repo (#3025)</code>](https://github.com/alainm23/planify/commit/93853d7bffa516cb91c2fc8f1f8b9be8164eba29)
+- [ ] [<code>Use the flathub-infra image for the nightly build (#3026)</code>](https://github.com/alainm23/planify/commit/1da3bbbab61fd6c96d918862abca15ed44092dc1)
+- [ ] [<code>Provide gpg2 for signing the nightly repository (#3027)</code>](https://github.com/alainm23/planify/commit/380ac90a13dca2461ed8356847c03d5cf8ab0a89)
+  - <sub>Keywords: <code>bin</code> <code>usr</code> <code>command</code></sub>
+- [ ] [<code>remove comments (#3028)</code>](https://github.com/alainm23/planify/commit/f60a7ce62b50c8c3810a79960c7634f1dd08439e)
+  - <sub>Keywords: <code>bin</code> <code>usr</code> <code>command</code></sub>
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.4 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.4...HEAD)
 
