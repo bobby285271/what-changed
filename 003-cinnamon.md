@@ -149,6 +149,7 @@
 
 #### [superlight](https://github.com/xapp-project/superlight): [refs/tags/1.0.11 → HEAD](https://github.com/xapp-project/superlight/compare/refs/tags/1.0.11...HEAD)
 
+- [ ] [<code>page_apps.py: Notice when new apps are installed</code>](https://github.com/xapp-project/superlight/commit/0f8a92cd56890fa1b2b464594f2f509f0bd1d1c1)
 
 #### [unfold](https://github.com/xapp-project/unfold): [refs/tags/1.0.8 → HEAD](https://github.com/xapp-project/unfold/compare/refs/tags/1.0.8...HEAD)
 
