@@ -257,6 +257,8 @@
 - [ ] [<code>Rename RDNN to io.elementary.contractor (#835)</code>](https://github.com/elementary/photos/commit/3361854b254d365ed3f4ab826d4c1a61cbd574ee)
 - [ ] [<code>Add Send via Email feature (#848)</code>](https://github.com/elementary/photos/commit/61f734bf4aa1250cc72d7acc68f11e5fc11a08cb)
 - [ ] [<code>plugins: Avoid 'using' (#862)</code>](https://github.com/elementary/photos/commit/e057217626ac2a61f4b0d7bb30e2e2a67209bbe7)
+- [ ] [<code>Metainfo: Fix 'invalid-iso8601-date' validation warning</code>](https://github.com/elementary/photos/commit/b3026021cc9471d7c859c1777c082345de200d2e)
+- [ ] [<code>Metainfo: Add content_rating tag</code>](https://github.com/elementary/photos/commit/390739d43e2fc490aa665d0d5fbc8d33aea455ca)
 
 #### [pantheon.elementary-screenshot](https://github.com/elementary/screenshot): [9.0.0 → HEAD](https://github.com/elementary/screenshot/compare/9.0.0...HEAD)
 
@@ -611,6 +613,7 @@
 - [ ] [<code>Use Granite 9 (#280)</code>](https://github.com/elementary/onboarding/commit/4bf50374282635eb80b3ad42040c8686c95588e2)
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>Metainfo: Fix empty p tag</code>](https://github.com/elementary/onboarding/commit/b15a3bc7f756f954553714bd2cb5c22f0e3d993c)
 
 #### [pantheon.elementary-print-shim](https://github.com/elementary/print): [0.1.3 → HEAD](https://github.com/elementary/print/compare/0.1.3...HEAD)
 
@@ -647,6 +650,10 @@
   - <sub>Tags: <code>9.1.0</code></sub>
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>Update POTFILES</code>](https://github.com/elementary/session-settings/commit/12e795ab2b3ab899f8249207df99fc462c1f67c2)
+- [ ] [<code>Actually remove autostarts now (#116)</code>](https://github.com/elementary/session-settings/commit/ea5c23a30d1e17cf2aaf1d86dd11ff0d2fa72576)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>bin</code> <code>command</code> <code>dependency</code></sub>
+- [ ] [<code>CI: remove unused dependencies (#120)</code>](https://github.com/elementary/session-settings/commit/aadb81a19dc7119cd426be20a40d8af7abfc5dfe)
 
 #### [pantheon.elementary-shortcut-overlay](https://github.com/elementary/shortcut-overlay): [8.1.0 → HEAD](https://github.com/elementary/shortcut-overlay/compare/8.1.0...HEAD)
 
@@ -1554,6 +1561,7 @@
 
 - [ ] [<code>Gcr: Correct order of texts in dialogs (#120)</code>](https://github.com/elementary/pantheon-agent-polkit/commit/398972c8b41efa85c540ce6358d4f215d488e11c)
 - [ ] [<code>PolkitDialog: Focus on entry after authentication failure animation (#118)</code>](https://github.com/elementary/pantheon-agent-polkit/commit/0417c127ab98a0ae4a12e0b9dd7649edecc14da7)
+- [ ] [<code>Metainfo: Fix 'invalid-iso8601-date' validation warning (#123)</code>](https://github.com/elementary/pantheon-agent-polkit/commit/b8f4abb73eedf6a0167ebcc3eca738a1d2852925)
 
 #### [pantheon.xdg-desktop-portal-pantheon](https://github.com/elementary/portals): [refs/tags/8.3.0 → HEAD](https://github.com/elementary/portals/compare/refs/tags/8.3.0...HEAD)
 
