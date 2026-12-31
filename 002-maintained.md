@@ -821,6 +821,22 @@
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/6999293234e7aeb4eedebbc5300b6c18ed8883a1)
 - [ ] [<code>Add AGENTS.md and SECURITY.md (#3034)</code>](https://github.com/alainm23/planify/commit/fbb8b999b6aabb3a32569103646656c62d7f4e36)
+- [ ] [<code>Docs/agents security (#3035)</code>](https://github.com/alainm23/planify/commit/856730f68ede5bddbfe59b281b84ee8ea99282c8)
+- [ ] [<code>Keep a note as a note when its title or description is edited (#3036)</code>](https://github.com/alainm23/planify/commit/85c4cdc880b45d1c8bec26e723e200f8b4f0ff5e)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/41a129250c8f362dac1933be0f37232d050ec4fb)
+- [ ] [<code>Reuse the Flatpak build cache between CI runs (#3038)</code>](https://github.com/alainm23/planify/commit/ee3ae51b4836c39216518cf6d50ba60fc3e41dab)
+- [ ] [<code>Turn selected tasks into notes, also with N (#3037)</code>](https://github.com/alainm23/planify/commit/ddc7a806e47420eb2adfcfc2f410a6d426f0da31)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/8de6beb9ffa1f9ff93545e4218d0625cb89bb3fd)
+- [ ] [<code>Ci/flatpak cache key (#3039)</code>](https://github.com/alainm23/planify/commit/147fa2d36ec68cc0b82e8b76633cec68daeba561)
+- [ ] [<code>Detect dates in English when the system language isn't supported (#3040)</code>](https://github.com/alainm23/planify/commit/2432501b9dd786980c32ec283f37c27e3f1a5e5e)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/67781492ca23a5c48c7f82dd74f08972a056864b)
+- [ ] [<code>Don't keep the next date of a repeating task when the server rejects it (#3041)</code>](https://github.com/alainm23/planify/commit/88c35556cfd41fd352ee26bd9c39a5f6cb02c932)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/3acd653762de1ff8e70fc405abff9ad03a5f6d56)
+- [ ] [<code>Remember whether the sidebar is hidden across restarts (#3042)</code>](https://github.com/alainm23/planify/commit/23d126a8b5086f514415e393a9d8d2564675f725)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/cde3353cbcea5609c0a79afbec4c189de72327fa)
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.4 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.4...HEAD)
 
