@@ -446,6 +446,9 @@
 
 #### [pantheon.switchboard-plug-security-privacy](https://github.com/elementary/settings-security-privacy): [refs/tags/8.0.3 → HEAD](https://github.com/elementary/settings-security-privacy/compare/refs/tags/8.0.3...HEAD)
 
+- [ ] [<code>Make Zeitgeist support optional</code>](https://github.com/elementary/settings-security-privacy/commit/639237402173286791a08a533c9a959e91d97cec)
+  - <sub>Files: <code>meson.build</code> <code>meson_options.txt</code></sub>
+  - <sub>Keywords: <code>dependency</code></sub>
 
 #### [pantheon.switchboard-plug-sharing](https://github.com/elementary/settings-sharing): [refs/tags/8.0.3 → HEAD](https://github.com/elementary/settings-sharing/compare/refs/tags/8.0.3...HEAD)
 
@@ -593,6 +596,7 @@
   - <sub>Keywords: <code>bin</code></sub>
 - [ ] [<code>Metainfo: add 9.0.0 (#927)</code>](https://github.com/elementary/greeter/commit/fd1eac6939725d682d2c4f06fb197602ddca6996)
 - [ ] [<code>Update release.yml</code>](https://github.com/elementary/greeter/commit/f67c22259d301dd1f6360c20926d2d113ab2b145)
+- [ ] [<code>Metainfo: Fix empty p tag (#929)</code>](https://github.com/elementary/greeter/commit/20b71d6edd1634b89fa3596a4427d7d42e75f141)
 
 #### [pantheon.elementary-onboarding](https://github.com/elementary/onboarding): [8.1.0 → HEAD](https://github.com/elementary/onboarding/compare/8.1.0...HEAD)
 
@@ -1465,6 +1469,8 @@
   - <sub>Keywords: <code>bin</code></sub>
 - [ ] [<code>Update release.yml</code>](https://github.com/elementary/granite/commit/cb8b3509883bcdf9f318ba029ec455e941139d36)
 - [ ] [<code>Metainfo: Fix empty li tag (#1124)</code>](https://github.com/elementary/granite/commit/f45daff06113db62feaf9db1bddba27a1f736d74)
+- [ ] [<code>Hard code so version (#1126)</code>](https://github.com/elementary/granite/commit/cf4e7a5742c00295bf53fbf5136ca601ed2f1bc9)
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [pantheon.pantheon-wayland](https://github.com/elementary/pantheon-wayland): [9.0.0 → HEAD](https://github.com/elementary/pantheon-wayland/compare/9.0.0...HEAD)
 
