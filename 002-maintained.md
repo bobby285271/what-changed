@@ -837,6 +837,25 @@
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/3acd653762de1ff8e70fc405abff9ad03a5f6d56)
 - [ ] [<code>Remember whether the sidebar is hidden across restarts (#3042)</code>](https://github.com/alainm23/planify/commit/23d126a8b5086f514415e393a9d8d2564675f725)
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/cde3353cbcea5609c0a79afbec4c189de72327fa)
+- [ ] [<code>Arrange tasks in Today in a custom order (#3043)</code>](https://github.com/alainm23/planify/commit/a4953a6b642a1f9955ac0748c60026ab1c8ce6f1)
+  - <sub>Keywords: <code>bin</code> <code>exec</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/63db859fb5fc11677aa272f4b106bb87f1ab9ddd)
+- [ ] [<code>Select several tasks in Today (#3044)</code>](https://github.com/alainm23/planify/commit/ac51355560e0b98c370cda9b3e8c65f2e3bdc81c)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/f2c4bf0c63a33d957f1fac47f0a889c27371ae02)
+- [ ] [<code>Select all tasks in Today with Ctrl+A (#3046)</code>](https://github.com/alainm23/planify/commit/337b0e4aec69d3f68986ee58229f1bc3f31e47b9)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/0a00db973e1525e8469ff72935126aba06ed5f36)
+- [ ] [<code>Keep the typed time when a suggested date is clicked (#3045)</code>](https://github.com/alainm23/planify/commit/fc4933ad7ae30e3fd4e316e41528b7bae37ff9f4)
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/743f0b664b851462e02a2129e5f72939037b74a4)
+- [ ] [<code>feat/label-multi-select (#3047)</code>](https://github.com/alainm23/planify/commit/056911493c2287d5eeeb8ecdb431fcaa6c5e951b)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/287f4842874306338d28a6b5ded1340b2a451d86)
+- [ ] [<code>Only show the (No Section) board column for tasks without a section (#3048)</code>](https://github.com/alainm23/planify/commit/e14a1a2375d5a6af361436d34202ebbc82a951e3)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/ee0b736256477da0e5d137c7f579637079e0ba50)
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.4 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.4...HEAD)
 
