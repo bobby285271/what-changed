@@ -574,6 +574,9 @@
 - [ ] [<code>Merge pull request #779 from Claniel/fix-freemind-bold-import</code>](https://github.com/phase1geo/minder/commit/1472aa0b0d5ed307f998072ff4c171be0e33d4ee)
 - [ ] [<code>Fixing Freeplane import issues</code>](https://github.com/phase1geo/minder/commit/57bdae59a549f710e81774d33493585260fc0bb4)
 - [ ] [<code>Fixing font styling issues in Freemind import.</code>](https://github.com/phase1geo/minder/commit/88542a2499693374d775c777ca9f1b6345fdeacf)
+- [ ] [<code>Checkpointing initial work.</code>](https://github.com/phase1geo/minder/commit/50fa3f796a449f78a2a99c8d4adb5e19efe86a8f)
+- [ ] [<code>Improvements to the previous implementation.</code>](https://github.com/phase1geo/minder/commit/e7c2f820836ea1f0eb5afb59ac1da4fbb965b41c)
+- [ ] [<code>Unfolding folded node with arrow keys.</code>](https://github.com/phase1geo/minder/commit/39ffba6d0436ed8af11cccc8cfbdcdec7ab67189)
 
 #### [pantheon-tweaks](https://github.com/pantheon-tweaks/pantheon-tweaks): [2.6.0 → HEAD](https://github.com/pantheon-tweaks/pantheon-tweaks/compare/2.6.0...HEAD)
 
@@ -856,6 +859,13 @@
 - [ ] [<code>Only show the (No Section) board column for tasks without a section (#3048)</code>](https://github.com/alainm23/planify/commit/e14a1a2375d5a6af361436d34202ebbc82a951e3)
   - <sub>Keywords: <code>bin</code></sub>
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/ee0b736256477da0e5d137c7f579637079e0ba50)
+- [ ] [<code>Add a Started date filter to hide tasks that haven't started (#3049)</code>](https://github.com/alainm23/planify/commit/5878b2211e045b86f327b8bcef99ca5069a0f4d4)
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/07a595680e860b4fa60212c60c5f2dc1c9b99865)
+- [ ] [<code>Pin labels to the sidebar as favorites (#3050)</code>](https://github.com/alainm23/planify/commit/e5a67008438e9557907541f06aeac4af09950f82)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/8095e48889325fe537465dce996fb9922a9ae5bc)
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.4 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.4...HEAD)
 
