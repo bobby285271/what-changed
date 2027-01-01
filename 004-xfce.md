@@ -447,6 +447,7 @@
 - [ ] [<code>Back to development</code>](https://github.com/xfce-mirror/libxfce4ui/commit/b709bcaa03a961cab2e67956a0928d362a9501c4)
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
+- [ ] [<code>spawn: always set _DO_NOT_REAP_CHILD and handle it ourselves</code>](https://github.com/xfce-mirror/libxfce4ui/commit/538ca926f08e542d1a2a1e2256f65cf40371c4f6)
 
 #### [libxfce4util](https://github.com/xfce-mirror/libxfce4util): [libxfce4util-4.20.0 → HEAD](https://github.com/xfce-mirror/libxfce4util/compare/libxfce4util-4.20.0...HEAD)
 
@@ -1430,6 +1431,11 @@
 - [ ] [<code>Revert "Re-allow character '/' for UCA submenus (#1935)"</code>](https://github.com/xfce-mirror/thunar/commit/bbb7424e51e2fa0ea4cf30d740fb7cf8c190e7e2)
 - [ ] [<code>Show delete in ctx menu, if trash is not supported</code>](https://github.com/xfce-mirror/thunar/commit/acd033b7a33da43acb785f52ff95d1a516117405)
 - [ ] [<code>Migrate "/misc-show-delete-action"</code>](https://github.com/xfce-mirror/thunar/commit/b18c4ba271f2f50f7bc6de2b0c1e42a84c5415e0)
+- [ ] [<code>build: use _GNU_SOURCE instead of _XOPEN_SOURCE</code>](https://github.com/xfce-mirror/thunar/commit/f35d8cb9365127c7ab62ffa0b951a64e654c0840)
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Fix compilation warning as a result of enabling _GNU_SOURCE by adding a required cast</code>](https://github.com/xfce-mirror/thunar/commit/750935b0f5a08904c051382aeb055c6ed0b95c31)
+- [ ] [<code>Regression: Show sumup on file copy (#1928) (Closes #1928)</code>](https://github.com/xfce-mirror/thunar/commit/6948032920eda5f2d4342b8b8bc05d0475afb6d4)
+- [ ] [<code>Suppress completion sound when no files have been copied/moved (#1930)</code>](https://github.com/xfce-mirror/thunar/commit/c0a0a2001e435ab091b16bf0a19cf89e7d9fe2a3)
 
 #### [thunar-volman](https://github.com/xfce-mirror/thunar-volman): [thunar-volman-4.20.0 → HEAD](https://github.com/xfce-mirror/thunar-volman/compare/thunar-volman-4.20.0...HEAD)
 
