@@ -293,6 +293,8 @@
 - [ ] [<code>Bump actions/checkout from 6 to 7 (#185)</code>](https://github.com/elementary/sideload/commit/31bce54d1862f555ae580535f2339f9e094dbaf0)
 - [ ] [<code>Actions: Update gettext-template (#186)</code>](https://github.com/elementary/sideload/commit/24d818a7bdc356cec5a25aeeacbda3efb35a5c3c)
 - [ ] [<code>Actions: Migrate to ubuntu-latest (#187)</code>](https://github.com/elementary/sideload/commit/f8b89be464a3a6c3748d4a6a97e4a243d97dcc60)
+- [ ] [<code>Desktop: Add main category</code>](https://github.com/elementary/sideload/commit/1f95e380bedff447050c4a0ddf97165d63cb82c2)
+- [ ] [<code>Metainfo: Fix missing launchable (#191)</code>](https://github.com/elementary/sideload/commit/bc2a84eda76da8287b1e8c709e3998b96e58e30e)
 
 #### [pantheon.switchboard](https://github.com/elementary/switchboard): [9.0.0 → HEAD](https://github.com/elementary/switchboard/compare/9.0.0...HEAD)
 
@@ -475,6 +477,7 @@
 - [ ] [<code>Actions: Update gettext-template (#1357)</code>](https://github.com/elementary/stylesheet/commit/0eeadadde091c44c3f9e2fd6e0f63c0ddea08b91)
 - [ ] [<code>menubutton: Fix default icon (#1356)</code>](https://github.com/elementary/stylesheet/commit/a6e19988a11f3e70e728d4951ab29e080660b31c)
 - [ ] [<code>Export correct theme_selected_bg_color to third party apps (#1358)</code>](https://github.com/elementary/stylesheet/commit/17a60e20bb4785db40d368c1e057c6a9cc13bf49)
+- [ ] [<code>Metainfo: Use the project_license notation recommended for runtimes (#1360)</code>](https://github.com/elementary/stylesheet/commit/c77370990ffa85fc7fe3e37463c9533b1d9176bf)
 
 #### [pantheon.elementary-icon-theme](https://github.com/elementary/icons): [refs/tags/9.0.0 → HEAD](https://github.com/elementary/icons/compare/refs/tags/9.0.0...HEAD)
 
@@ -511,6 +514,7 @@
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>usr</code></sub>
 - [ ] [<code>control: Add meson to Build-Depends (#29)</code>](https://github.com/elementary/fonts/commit/d45f566eeddb840c6ad9d74b7bd3b8daf83c066a)
+- [ ] [<code>Use debhelper-compat instead of debian/compat</code>](https://github.com/elementary/fonts/commit/292853625e658f70290ca6ab09904574ea8e812f)
 
 #### [pantheon.elementary-sound-theme](https://github.com/elementary/sound-theme): [1.1.0 → HEAD](https://github.com/elementary/sound-theme/compare/1.1.0...HEAD)
 
@@ -654,6 +658,7 @@
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>bin</code> <code>command</code> <code>dependency</code></sub>
 - [ ] [<code>CI: remove unused dependencies (#120)</code>](https://github.com/elementary/session-settings/commit/aadb81a19dc7119cd426be20a40d8af7abfc5dfe)
+- [ ] [<code>Actions: Replace pkg-config with pkgconf (#122)</code>](https://github.com/elementary/session-settings/commit/e3adf0f8e29cad6b541ea44b2b2d0cfcc21d9f77)
 
 #### [pantheon.elementary-shortcut-overlay](https://github.com/elementary/shortcut-overlay): [8.1.0 → HEAD](https://github.com/elementary/shortcut-overlay/compare/8.1.0...HEAD)
 
@@ -669,6 +674,7 @@
 - [ ] [<code>Build with Granite 9 (#167)</code>](https://github.com/elementary/shortcut-overlay/commit/e00a2b94615a50f0912c5c5ca38125c3fad09b8b)
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>Metainfo: Fix empty p tag (#172)</code>](https://github.com/elementary/shortcut-overlay/commit/7bbf11437ae2535a62561a0303a1864d3b6e23ae)
 
 #### [pantheon.file-roller-contract](https://github.com/elementary/file-roller-contract): [cf001d84a7e2ddcfbee2cfdb19885798a869833e → HEAD](https://github.com/elementary/file-roller-contract/compare/cf001d84a7e2ddcfbee2cfdb19885798a869833e...HEAD)
 
@@ -1478,6 +1484,7 @@
 - [ ] [<code>Metainfo: Fix empty li tag (#1124)</code>](https://github.com/elementary/granite/commit/f45daff06113db62feaf9db1bddba27a1f736d74)
 - [ ] [<code>Hard code so version (#1126)</code>](https://github.com/elementary/granite/commit/cf4e7a5742c00295bf53fbf5136ca601ed2f1bc9)
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>GraniteDemo: Use readable and unified variable names (#1128)</code>](https://github.com/elementary/granite/commit/31e1fd9391edd8546afbbedb6ac004efb1d05477)
 
 #### [pantheon.pantheon-wayland](https://github.com/elementary/pantheon-wayland): [9.0.0 → HEAD](https://github.com/elementary/pantheon-wayland/compare/9.0.0...HEAD)
 
