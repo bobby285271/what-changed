@@ -2805,6 +2805,7 @@
 - [ ] [<code>build: Group dialogs subdirs in one place</code>](https://github.com/xfce-mirror/xfce4-settings/commit/239e1b8e1538e8df84ac98d9cefeca3c21cfee4b)
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>I18n: Update po/LINGUAS list</code>](https://github.com/xfce-mirror/xfce4-settings/commit/6596193132cfc78f77a78a44fc8c7fd6e13643eb)
+- [ ] [<code>x11: displays: Disable removed outputs before applying a profile</code>](https://github.com/xfce-mirror/xfce4-settings/commit/6dd4130543edfd3cfce851a8dbb01b6ece005023)
 
 #### [xfconf](https://github.com/xfce-mirror/xfconf): [xfconf-4.20.0 → HEAD](https://github.com/xfce-mirror/xfconf/compare/xfconf-4.20.0...HEAD)
 
