@@ -1728,6 +1728,7 @@
   - <sub>Keywords: <code>bin</code> <code>usr</code></sub>
 - [ ] [<code>Add alsa factory symlink (#946)</code>](https://github.com/elementary/os/commit/bb03ae11347f53a68c36f01afd10a5a109198bd0)
   - <sub>Keywords: <code>usr</code></sub>
+- [ ] [<code>Remove prefs provided by os-overlay (#955)</code>](https://github.com/elementary/os/commit/a51ac147e2c065c79cb7497d58df8e17c989fa72)
 
 #### [seeds](https://github.com/elementary/seeds): [f235eee19c539d3ff73a8872ad5be98c81e8516b → HEAD](https://github.com/elementary/seeds/compare/f235eee19c539d3ff73a8872ad5be98c81e8516b...HEAD)
 
