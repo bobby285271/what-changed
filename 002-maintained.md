@@ -577,6 +577,8 @@
 - [ ] [<code>Checkpointing initial work.</code>](https://github.com/phase1geo/minder/commit/50fa3f796a449f78a2a99c8d4adb5e19efe86a8f)
 - [ ] [<code>Improvements to the previous implementation.</code>](https://github.com/phase1geo/minder/commit/e7c2f820836ea1f0eb5afb59ac1da4fbb965b41c)
 - [ ] [<code>Unfolding folded node with arrow keys.</code>](https://github.com/phase1geo/minder/commit/39ffba6d0436ed8af11cccc8cfbdcdec7ab67189)
+- [ ] [<code>Updating release notes</code>](https://github.com/phase1geo/minder/commit/959d909ef510bf26bf85a67cf3ff62c2e2e45af5)
+  - <sub>Keywords: <code>dependency</code></sub>
 
 #### [pantheon-tweaks](https://github.com/pantheon-tweaks/pantheon-tweaks): [2.6.0 → HEAD](https://github.com/pantheon-tweaks/pantheon-tweaks/compare/2.6.0...HEAD)
 
@@ -586,6 +588,7 @@
   - <sub>Keywords: <code>bin</code> <code>command</code> <code>dependency</code></sub>
 - [ ] [<code>Support mobile device (#381)</code>](https://github.com/pantheon-tweaks/pantheon-tweaks/commit/e51b38daca1476f4470c4ef0928fadd4d9978d02)
 - [ ] [<code>MainWindow: Consider XDG_CURRENT_DESKTOP can be null</code>](https://github.com/pantheon-tweaks/pantheon-tweaks/commit/8967a5e4513366218ad1d4e43b40b60f29e555f4)
+- [ ] [<code>Update copyright to 2027</code>](https://github.com/pantheon-tweaks/pantheon-tweaks/commit/bdf249c921379dec7fb5e251d52bbb71117800d3)
 
 #### [planify](https://github.com/alainm23/planify): [refs/tags/v4.21.3 → HEAD](https://github.com/alainm23/planify/compare/refs/tags/v4.21.3...HEAD)
 
@@ -866,6 +869,8 @@
   - <sub>Files: <code>meson.build</code></sub>
   - <sub>Keywords: <code>bin</code></sub>
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/8095e48889325fe537465dce996fb9922a9ae5bc)
+- [ ] [<code>Support Nextcloud Deck when Nextcloud is installed in a folder (#3051)</code>](https://github.com/alainm23/planify/commit/104c46372e5c37a20d9058463b4bbc3e964e20eb)
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.4 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.4...HEAD)
 
