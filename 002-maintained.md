@@ -579,6 +579,12 @@
 - [ ] [<code>Unfolding folded node with arrow keys.</code>](https://github.com/phase1geo/minder/commit/39ffba6d0436ed8af11cccc8cfbdcdec7ab67189)
 - [ ] [<code>Updating release notes</code>](https://github.com/phase1geo/minder/commit/959d909ef510bf26bf85a67cf3ff62c2e2e45af5)
   - <sub>Keywords: <code>dependency</code></sub>
+- [ ] [<code>Bug fixing</code>](https://github.com/phase1geo/minder/commit/4ece6a6cec5eb1cd0f2cc8a28010ab557a4866d9)
+- [ ] [<code>Adding connections to Markdown export/import.</code>](https://github.com/phase1geo/minder/commit/2ad94e264e025cc7f5be22006d5edd89bc642598)
+- [ ] [<code>Adding export option in Markdown to include connections.</code>](https://github.com/phase1geo/minder/commit/09ae6017ddb5be0dc1677621db54484363118cdf)
+- [ ] [<code>Separating open/save directory from export directory in gsettings</code>](https://github.com/phase1geo/minder/commit/e66390181547109746158dc62e5888e50d5ad070)
+  - <sub>Tags: <code>3.1.2</code></sub>
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [pantheon-tweaks](https://github.com/pantheon-tweaks/pantheon-tweaks): [2.6.0 → HEAD](https://github.com/pantheon-tweaks/pantheon-tweaks/compare/2.6.0...HEAD)
 
@@ -871,6 +877,8 @@
 - [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/8095e48889325fe537465dce996fb9922a9ae5bc)
 - [ ] [<code>Support Nextcloud Deck when Nextcloud is installed in a folder (#3051)</code>](https://github.com/alainm23/planify/commit/104c46372e5c37a20d9058463b4bbc3e964e20eb)
   - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Bump actions/deploy-pages from 4 to 5 (#3052)</code>](https://github.com/alainm23/planify/commit/07838518775909acf5b11cba853dd88ec4322662)
+- [ ] [<code>Bump crazy-max/ghaction-import-gpg from 6 to 7 (#3053)</code>](https://github.com/alainm23/planify/commit/6b2c47f652daba64ef7f1f95a8fc422f0c6054ca)
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.4 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.4...HEAD)
 
