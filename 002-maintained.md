@@ -879,6 +879,18 @@
   - <sub>Files: <code>meson.build</code></sub>
 - [ ] [<code>Bump actions/deploy-pages from 4 to 5 (#3052)</code>](https://github.com/alainm23/planify/commit/07838518775909acf5b11cba853dd88ec4322662)
 - [ ] [<code>Bump crazy-max/ghaction-import-gpg from 6 to 7 (#3053)</code>](https://github.com/alainm23/planify/commit/6b2c47f652daba64ef7f1f95a8fc422f0c6054ca)
+- [ ] [<code>Keep the link style on the first character in descriptions (#3055)</code>](https://github.com/alainm23/planify/commit/7018533de488ff1bb5efad6c92e194e22e474c95)
+  - <sub>Files: <code>meson.build</code></sub>
+  - <sub>Keywords: <code>bin</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/2f68dfcbf9ec2e7fafb84e61ef4e0013d4360dc5)
+- [ ] [<code>Copy sections when duplicating a CalDAV project (#3056)</code>](https://github.com/alainm23/planify/commit/4361b76af0f4e05946bd961edfb935b0615a152c)
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/01925d7c11dbe1d78df14cbf156cd4b1d155e47b)
+- [ ] [<code>Preserve CalDAV start-only dates on save (#3057)</code>](https://github.com/alainm23/planify/commit/5f47953224a42353ba7b4972217c5697d52eb572)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/35fb067d700080e259c5e801dd3b653b4fb870b7)
+- [ ] [<code>Keep IN-PROCESS and treat CANCELLED as closed for CalDAV tasks (#3058)</code>](https://github.com/alainm23/planify/commit/2a023d2d61d3bff401f99e941e2006418ad477ee)
+- [ ] [<code>Update translations</code>](https://github.com/alainm23/planify/commit/a8d804297d84ff6f55555c0326ca44810b92a957)
+- [ ] [<code>Shrink text views that were measured taller than their text (#3059)</code>](https://github.com/alainm23/planify/commit/16341a2c3d5dab1a564cc5089c1feae8ae156d38)
 
 #### [snippetpixie](https://github.com/ianmjones/snippetpixie): [1.5.4 → HEAD](https://github.com/ianmjones/snippetpixie/compare/1.5.4...HEAD)
 
