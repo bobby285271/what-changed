@@ -3,6 +3,8 @@
 
 #### [pantheon.appcenter](https://github.com/elementary/appcenter): [refs/tags/8.5.0 → HEAD](https://github.com/elementary/appcenter/compare/refs/tags/8.5.0...HEAD)
 
+- [ ] [<code>Memory leak: Application views + screenshots never release memory to the system (#2437)</code>](https://github.com/elementary/appcenter/commit/beceb241ac77eccd3dec04938461d6c1c94a6c0c)
+  - <sub>Keywords: <code>bin</code></sub>
 
 #### [pantheon.elementary-calculator](https://github.com/elementary/calculator): [9.0.0 → HEAD](https://github.com/elementary/calculator/compare/9.0.0...HEAD)
 
