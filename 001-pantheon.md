@@ -230,6 +230,12 @@
 - [ ] [<code>Add support for NVIDIA GPUs in System > Graphics under Wayland (#589)</code>](https://github.com/elementary/monitor/commit/2e05fe4bbaf3ff1cc6500cae140b4876ba28b311)
   - <sub>Files: <code>meson.build</code> <code>meson_options.txt</code></sub>
 - [ ] [<code>Fix unsigned int underflow for logical volumes (#592)</code>](https://github.com/elementary/monitor/commit/ccab3ba6dab714fefad797a2941b2957c8902031)
+- [ ] [<code>Compile src/Resources/GPU/GPUNvidia.vala only if option nvidia is enabled</code>](https://github.com/elementary/monitor/commit/ff61e8fba40eda0f8709c694983693257f56188d)
+  - <sub>Files: <code>meson.build</code></sub>
+- [ ] [<code>Only try to access GPUNvidia if NVIDIA_SUPPORT is set</code>](https://github.com/elementary/monitor/commit/09eb6471490be963d51947fb54c0543dd226277d)
+- [ ] [<code>Update Resources.vala</code>](https://github.com/elementary/monitor/commit/fbaf34759ae99c1b06b2d96dd28e224d49b76733)
+- [ ] [<code>Move NVIDIA_SUPPORT guard from meson.build into GPUNvidia.vala</code>](https://github.com/elementary/monitor/commit/fb131cc64edd743e6b0a9d2e9498694812eb8ca8)
+  - <sub>Files: <code>meson.build</code></sub>
 
 #### [pantheon.elementary-music](https://github.com/elementary/music): [9.0.0 → HEAD](https://github.com/elementary/music/compare/9.0.0...HEAD)
 
