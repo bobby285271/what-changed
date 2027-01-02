@@ -30,6 +30,7 @@
 - [ ] [<code>org.cinnamon.desktop.screensaver: Mark unused keys</code>](https://github.com/linuxmint/cinnamon-desktop/commit/b950fefa1b672332ed064c17c8eb044b54bb4c94)
   - <sub>Keywords: <code>command</code></sub>
 - [ ] [<code>background schema: Clear picture-uri default</code>](https://github.com/linuxmint/cinnamon-desktop/commit/e86a7cbdf3d12d5d429dd7db3acbef43256f1298)
+- [ ] [<code>gnome-desktop-thumbnail.c: Fix good thumbs being marked as failed</code>](https://github.com/linuxmint/cinnamon-desktop/commit/b7ac40600a3ef7edc77772e0271cb31c344cb937)
   - <sub>Tags: <code>master.lmde7</code> <code>master.mint22</code> <code>master.mint27</code></sub>
 
 #### [cinnamon-menus](https://github.com/linuxmint/cinnamon-menus): [refs/tags/6.8.0 → HEAD](https://github.com/linuxmint/cinnamon-menus/compare/refs/tags/6.8.0...HEAD)
